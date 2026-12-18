@@ -1,0 +1,3244 @@
+[
+ {
+  "key": "Amb.JungleJour",
+  "files": [
+   "Amb/S_Amb_JungleJour_00.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.55,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #737513 « Amazon Jungle in the Morning at Rainforest Tambopata National Reserve » par alberto_cendra_woodman (CC0) https://freesound.org/people/alberto_cendra_woodman/sounds/737513/",
+  "desc": "jungle de jour : bourdon, cigales, oiseaux",
+  "fileSources": [
+   "Freesound #737513 « Amazon Jungle in the Morning at Rainforest Tambopata National Reserve » par alberto_cendra_woodman (CC0) https://freesound.org/people/alberto_cendra_woodman/sounds/737513/"
+  ]
+ },
+ {
+  "key": "Amb.JungleNuit",
+  "files": [
+   "Amb/S_Amb_JungleNuit_00.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.6,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #868987 « Night Frogs and Crickets - Rorota Trail, French Guiana » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/868987/",
+  "desc": "jungle de nuit : grillons, grenouilles, insectes",
+  "fileSources": [
+   "Freesound #868987 « Night Frogs and Crickets - Rorota Trail, French Guiana » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/868987/"
+  ]
+ },
+ {
+  "key": "Amb.PluieLegere",
+  "files": [
+   "Amb/S_Amb_PluieLegere_00.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.5,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #523391 « Forest, light rain.wav » par Anya_Media (CC0) https://freesound.org/people/Anya_Media/sounds/523391/",
+  "desc": "pluie legere sur les feuilles",
+  "fileSources": [
+   "Freesound #523391 « Forest, light rain.wav » par Anya_Media (CC0) https://freesound.org/people/Anya_Media/sounds/523391/"
+  ]
+ },
+ {
+  "key": "Amb.PluieForte",
+  "files": [
+   "Amb/S_Amb_PluieForte_00.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.65,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #673957 « Rain in a village, miner camp, drops on a tarp, bird, distant radio music, pedestrian passing sometimes, recorded in Playa Blanca in Amazon rainforest » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/673957/",
+  "desc": "averse forte",
+  "fileSources": [
+   "Freesound #673957 « Rain in a village, miner camp, drops on a tarp, bird, distant radio music, pedestrian passing sometimes, recorded in Playa Blanca in Amazon rainforest » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/673957/"
+  ]
+ },
+ {
+  "key": "Amb.PluieAbri",
+  "files": [
+   "Amb/S_Amb_PluieAbri_00.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.6,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #592996 « heavy rain on a small tent hq » par Petrosilia (CC0) https://freesound.org/people/Petrosilia/sounds/592996/",
+  "desc": "pluie sur un toit de bois/palmes",
+  "fileSources": [
+   "Freesound #592996 « heavy rain on a small tent hq » par Petrosilia (CC0) https://freesound.org/people/Petrosilia/sounds/592996/"
+  ]
+ },
+ {
+  "key": "Amb.Vent",
+  "files": [
+   "Amb/S_Amb_Vent_00.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.45,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #669113 « LateSummer quiet woods and Leaves and Wind SEPTEMBER 13 2022.WAV » par kvgarlic (CC0) https://freesound.org/people/kvgarlic/sounds/669113/",
+  "desc": "vent dans la canopee",
+  "fileSources": [
+   "Freesound #669113 « LateSummer quiet woods and Leaves and Wind SEPTEMBER 13 2022.WAV » par kvgarlic (CC0) https://freesound.org/people/kvgarlic/sounds/669113/"
+  ]
+ },
+ {
+  "key": "Amb.Grotte",
+  "files": [
+   "Amb/S_Amb_Grotte_00.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.5,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #476318 « Quarry Tunnel Ambience 1, Large Splash » par ecfike (CC0) https://freesound.org/people/ecfike/sounds/476318/",
+  "desc": "grotte : grondement sourd, gouttes, echo",
+  "fileSources": [
+   "Freesound #476318 « Quarry Tunnel Ambience 1, Large Splash » par ecfike (CC0) https://freesound.org/people/ecfike/sounds/476318/"
+  ]
+ },
+ {
+  "key": "Amb.Riviere",
+  "files": [
+   "Amb/S_Amb_Riviere_00.wav",
+   "Amb/S_Amb_Riviere_01.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "Riviere",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.7,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Rain Forest Pack (Kaizen Digital Interactive, Fab, licence Fab Standard, achat du 8 dec. 2026) : A_Stream_Forest.uasset ; Freesound #721616 « Creek Ambience » par SduggySounds (CC0) https://freesound.org/people/SduggySounds/sounds/721616/",
+  "desc": "riviere, eau courante",
+  "fileSources": [
+   "Rain Forest Pack (Kaizen Digital Interactive, Fab, licence Fab Standard, achat du 8 dec. 2026) : A_Stream_Forest.uasset",
+   "Freesound #721616 « Creek Ambience » par SduggySounds (CC0) https://freesound.org/people/SduggySounds/sounds/721616/"
+  ]
+ },
+ {
+  "key": "Amb.Cascade",
+  "files": [
+   "Amb/S_Amb_Cascade_00.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "Cascade",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.9,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #468241 « Thailand Phangan Jungle Waterfall 2 » par Archos (CC0) https://freesound.org/people/Archos/sounds/468241/",
+  "desc": "cascade d'environ 50 m",
+  "fileSources": [
+   "Freesound #468241 « Thailand Phangan Jungle Waterfall 2 » par Archos (CC0) https://freesound.org/people/Archos/sounds/468241/"
+  ]
+ },
+ {
+  "key": "Amb.Feu",
+  "files": [
+   "Amb/S_Amb_Feu_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.6,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #868895 « Fireplace_Outside_Fire_3 » par SMKoski02 (CC0) https://freesound.org/people/SMKoski02/sounds/868895/",
+  "desc": "feu de camp : crepitements",
+  "fileSources": [
+   "Freesound #868895 « Fireplace_Outside_Fire_3 » par SMKoski02 (CC0) https://freesound.org/people/SMKoski02/sounds/868895/"
+  ]
+ },
+ {
+  "key": "Amb.Goutte",
+  "files": [
+   "Amb/S_Amb_Goutte_00.wav",
+   "Amb/S_Amb_Goutte_01.wav",
+   "Amb/S_Amb_Goutte_02.wav",
+   "Amb/S_Amb_Goutte_03.wav",
+   "Amb/S_Amb_Goutte_04.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 0.85,
+  "pitchMax": 1.15,
+  "provisoire": false,
+  "source": "Freesound #249806 « Dripping Water.wav » par spookymodem (CC0) https://freesound.org/people/spookymodem/sounds/249806/",
+  "desc": "goutte d'eau en grotte",
+  "fileSources": [
+   "Freesound #249806 « Dripping Water.wav » par spookymodem (CC0) https://freesound.org/people/spookymodem/sounds/249806/",
+   "Freesound #249806 « Dripping Water.wav » par spookymodem (CC0) https://freesound.org/people/spookymodem/sounds/249806/",
+   "Freesound #249806 « Dripping Water.wav » par spookymodem (CC0) https://freesound.org/people/spookymodem/sounds/249806/",
+   "Freesound #249806 « Dripping Water.wav » par spookymodem (CC0) https://freesound.org/people/spookymodem/sounds/249806/",
+   "Freesound #249806 « Dripping Water.wav » par spookymodem (CC0) https://freesound.org/people/spookymodem/sounds/249806/"
+  ]
+ },
+ {
+  "key": "Amb.OiseauJour",
+  "files": [
+   "Amb/S_Amb_OiseauJour_00.wav",
+   "Amb/S_Amb_OiseauJour_01.wav",
+   "Amb/S_Amb_OiseauJour_02.wav",
+   "Amb/S_Amb_OiseauJour_03.wav",
+   "Amb/S_Amb_OiseauJour_04.wav",
+   "Amb/S_Amb_OiseauJour_05.wav",
+   "Amb/S_Amb_OiseauJour_06.wav",
+   "Amb/S_Amb_OiseauJour_07.wav",
+   "Amb/S_Amb_OiseauJour_08.wav",
+   "Amb/S_Amb_OiseauJour_09.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 0.85,
+  "pitchMax": 1.15,
+  "provisoire": false,
+  "source": "Freesound #737513 « Amazon Jungle in the Morning at Rainforest Tambopata National Reserve » par alberto_cendra_woodman (CC0) https://freesound.org/people/alberto_cendra_woodman/sounds/737513/",
+  "desc": "chant d'oiseau ponctuel",
+  "fileSources": [
+   "Freesound #737513 « Amazon Jungle in the Morning at Rainforest Tambopata National Reserve » par alberto_cendra_woodman (CC0) https://freesound.org/people/alberto_cendra_woodman/sounds/737513/",
+   "Freesound #737513 « Amazon Jungle in the Morning at Rainforest Tambopata National Reserve » par alberto_cendra_woodman (CC0) https://freesound.org/people/alberto_cendra_woodman/sounds/737513/",
+   "Freesound #737513 « Amazon Jungle in the Morning at Rainforest Tambopata National Reserve » par alberto_cendra_woodman (CC0) https://freesound.org/people/alberto_cendra_woodman/sounds/737513/",
+   "Freesound #737513 « Amazon Jungle in the Morning at Rainforest Tambopata National Reserve » par alberto_cendra_woodman (CC0) https://freesound.org/people/alberto_cendra_woodman/sounds/737513/",
+   "Freesound #737513 « Amazon Jungle in the Morning at Rainforest Tambopata National Reserve » par alberto_cendra_woodman (CC0) https://freesound.org/people/alberto_cendra_woodman/sounds/737513/",
+   "Freesound #737513 « Amazon Jungle in the Morning at Rainforest Tambopata National Reserve » par alberto_cendra_woodman (CC0) https://freesound.org/people/alberto_cendra_woodman/sounds/737513/",
+   "Freesound #737513 « Amazon Jungle in the Morning at Rainforest Tambopata National Reserve » par alberto_cendra_woodman (CC0) https://freesound.org/people/alberto_cendra_woodman/sounds/737513/",
+   "Freesound #737513 « Amazon Jungle in the Morning at Rainforest Tambopata National Reserve » par alberto_cendra_woodman (CC0) https://freesound.org/people/alberto_cendra_woodman/sounds/737513/",
+   "Freesound #737513 « Amazon Jungle in the Morning at Rainforest Tambopata National Reserve » par alberto_cendra_woodman (CC0) https://freesound.org/people/alberto_cendra_woodman/sounds/737513/",
+   "Freesound #737513 « Amazon Jungle in the Morning at Rainforest Tambopata National Reserve » par alberto_cendra_woodman (CC0) https://freesound.org/people/alberto_cendra_woodman/sounds/737513/"
+  ]
+ },
+ {
+  "key": "Pas.Terre",
+  "files": [
+   "Pas/S_Pas_Terre_00.wav",
+   "Pas/S_Pas_Terre_01.wav",
+   "Pas/S_Pas_Terre_02.wav",
+   "Pas/S_Pas_Terre_03.wav",
+   "Pas/S_Pas_Terre_04.wav",
+   "Pas/S_Pas_Terre_05.wav",
+   "Pas/S_Pas_Terre_06.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Pas",
+  "concurrency": "Pas",
+  "loop": false,
+  "volume": 0.55,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - STEPS Dirt & Gravel/PM_SDNG_Single_Step_Footstep_19.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - STEPS Dirt & Gravel/PM_SDNG_Single_Step_Footstep_46.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Levan Nadashvili - Civilian Footsteps/FS Ground Civilian Walk N03.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Levan Nadashvili - Civilian Footsteps/FS Ground Civilian Walk N05.wav ; Freesound #487862 « Footsteps_Dirt_Single_05.wav » par BenDrain (CC0) https://freesound.org/people/BenDrain/sounds/487862/ ; Freesound #487869 « Footsteps_Dirt_Single_04.wav » par BenDrain (CC0) https://freesound.org/people/BenDrain/sounds/487869/ ; Freesound #487863 « Footsteps_Dirt_Single_06.wav » par BenDrain (CC0) https://freesound.org/people/BenDrain/sounds/487863/",
+  "desc": "pas sur terre",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - STEPS Dirt & Gravel/PM_SDNG_Single_Step_Footstep_19.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - STEPS Dirt & Gravel/PM_SDNG_Single_Step_Footstep_46.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Levan Nadashvili - Civilian Footsteps/FS Ground Civilian Walk N03.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Levan Nadashvili - Civilian Footsteps/FS Ground Civilian Walk N05.wav",
+   "Freesound #487862 « Footsteps_Dirt_Single_05.wav » par BenDrain (CC0) https://freesound.org/people/BenDrain/sounds/487862/",
+   "Freesound #487869 « Footsteps_Dirt_Single_04.wav » par BenDrain (CC0) https://freesound.org/people/BenDrain/sounds/487869/",
+   "Freesound #487863 « Footsteps_Dirt_Single_06.wav » par BenDrain (CC0) https://freesound.org/people/BenDrain/sounds/487863/"
+  ]
+ },
+ {
+  "key": "Pas.Herbe",
+  "files": [
+   "Pas/S_Pas_Herbe_00.wav",
+   "Pas/S_Pas_Herbe_01.wav",
+   "Pas/S_Pas_Herbe_02.wav",
+   "Pas/S_Pas_Herbe_03.wav",
+   "Pas/S_Pas_Herbe_04.wav",
+   "Pas/S_Pas_Herbe_05.wav",
+   "Pas/S_Pas_Herbe_06.wav",
+   "Pas/S_Pas_Herbe_07.wav",
+   "Pas/S_Pas_Herbe_08.wav",
+   "Pas/S_Pas_Herbe_09.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Pas",
+  "concurrency": "Pas",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - STEPS Dry Grass & Shrubs/PM_SDGS_113 Footstep Step Dry Grass Shrubs Pine Needles Meadow .wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - STEPS Dry Grass & Shrubs/PM_SDGS_14 Footstep Step Dry Grass Shrubs Pine Needles Meadow .wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - STEPS Dry Grass & Shrubs/PM_SDGS_186 Footstep Step Dry Grass Shrubs Pine Needles Meadow .wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : RYK-Sounds - Footstep/grass 3 single step 3.wav ; Freesound #488074 « Footsteps_Grass_Single_03.wav » par BenDrain (CC0) https://freesound.org/people/BenDrain/sounds/488074/ ; Freesound #421135 « Footstep_Grass_5.wav » par GiocoSound (CC0) https://freesound.org/people/GiocoSound/sounds/421135/ ; Freesound #487858 « Footsteps_Grass_Single_01.wav » par BenDrain (CC0) https://freesound.org/people/BenDrain/sounds/487858/ ; Freesound #390760 « FX_001_footstep_grass_l.wav » par d00121058 (CC0) https://freesound.org/people/d00121058/sounds/390760/ ; Freesound #842187 « Footstep Leaves 2 » par AardsReal (CC0) https://freesound.org/people/AardsReal/sounds/842187/ ; Freesound #517143 « Footsteps_Leaves_4.wav » par Wdomino (CC0) https://freesound.org/people/Wdomino/sounds/517143/",
+  "desc": "pas dans l'herbe et les feuilles",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - STEPS Dry Grass & Shrubs/PM_SDGS_113 Footstep Step Dry Grass Shrubs Pine Needles Meadow .wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - STEPS Dry Grass & Shrubs/PM_SDGS_14 Footstep Step Dry Grass Shrubs Pine Needles Meadow .wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - STEPS Dry Grass & Shrubs/PM_SDGS_186 Footstep Step Dry Grass Shrubs Pine Needles Meadow .wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : RYK-Sounds - Footstep/grass 3 single step 3.wav",
+   "Freesound #488074 « Footsteps_Grass_Single_03.wav » par BenDrain (CC0) https://freesound.org/people/BenDrain/sounds/488074/",
+   "Freesound #421135 « Footstep_Grass_5.wav » par GiocoSound (CC0) https://freesound.org/people/GiocoSound/sounds/421135/",
+   "Freesound #487858 « Footsteps_Grass_Single_01.wav » par BenDrain (CC0) https://freesound.org/people/BenDrain/sounds/487858/",
+   "Freesound #390760 « FX_001_footstep_grass_l.wav » par d00121058 (CC0) https://freesound.org/people/d00121058/sounds/390760/",
+   "Freesound #842187 « Footstep Leaves 2 » par AardsReal (CC0) https://freesound.org/people/AardsReal/sounds/842187/",
+   "Freesound #517143 « Footsteps_Leaves_4.wav » par Wdomino (CC0) https://freesound.org/people/Wdomino/sounds/517143/"
+  ]
+ },
+ {
+  "key": "Pas.Boue",
+  "files": [
+   "Pas/S_Pas_Boue_00.wav",
+   "Pas/S_Pas_Boue_01.wav",
+   "Pas/S_Pas_Boue_02.wav",
+   "Pas/S_Pas_Boue_03.wav",
+   "Pas/S_Pas_Boue_04.wav",
+   "Pas/S_Pas_Boue_05.wav",
+   "Pas/S_Pas_Boue_06.wav",
+   "Pas/S_Pas_Boue_07.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Pas",
+  "concurrency": "Pas",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Freesound #488082 « Footsteps_Mud_Single_03.wav » par BenDrain (CC0) https://freesound.org/people/BenDrain/sounds/488082/ ; Freesound #703678 « Squishy Foot Steps.wav » par newagesoup (CC0) https://freesound.org/people/newagesoup/sounds/703678/ ; Freesound #505160 « Foot_mud_sand_1.wav » par mitchanary (CC0) https://freesound.org/people/mitchanary/sounds/505160/ ; Freesound #730197 « mudsteps » par saha213131 (CC0) https://freesound.org/people/saha213131/sounds/730197/",
+  "desc": "pas dans la boue",
+  "fileSources": [
+   "Freesound #488082 « Footsteps_Mud_Single_03.wav » par BenDrain (CC0) https://freesound.org/people/BenDrain/sounds/488082/",
+   "Freesound #703678 « Squishy Foot Steps.wav » par newagesoup (CC0) https://freesound.org/people/newagesoup/sounds/703678/",
+   "Freesound #703678 « Squishy Foot Steps.wav » par newagesoup (CC0) https://freesound.org/people/newagesoup/sounds/703678/",
+   "Freesound #703678 « Squishy Foot Steps.wav » par newagesoup (CC0) https://freesound.org/people/newagesoup/sounds/703678/",
+   "Freesound #703678 « Squishy Foot Steps.wav » par newagesoup (CC0) https://freesound.org/people/newagesoup/sounds/703678/",
+   "Freesound #505160 « Foot_mud_sand_1.wav » par mitchanary (CC0) https://freesound.org/people/mitchanary/sounds/505160/",
+   "Freesound #730197 « mudsteps » par saha213131 (CC0) https://freesound.org/people/saha213131/sounds/730197/",
+   "Freesound #730197 « mudsteps » par saha213131 (CC0) https://freesound.org/people/saha213131/sounds/730197/"
+  ]
+ },
+ {
+  "key": "Pas.Eau",
+  "files": [
+   "Pas/S_Pas_Eau_00.wav",
+   "Pas/S_Pas_Eau_01.wav",
+   "Pas/S_Pas_Eau_02.wav",
+   "Pas/S_Pas_Eau_03.wav",
+   "Pas/S_Pas_Eau_04.wav",
+   "Pas/S_Pas_Eau_05.wav",
+   "Pas/S_Pas_Eau_06.wav",
+   "Pas/S_Pas_Eau_07.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Pas",
+  "concurrency": "Pas",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Freesound #672205 « Footsteps_05.wav » par RomanKolachnik (CC0) https://freesound.org/people/RomanKolachnik/sounds/672205/ ; Freesound #393494 « Slosh A.wav » par samuelcable (CC0) https://freesound.org/people/samuelcable/sounds/393494/ ; Freesound #478705 « Small Water Splash 1_1 » par Joao_Janz (CC0) https://freesound.org/people/Joao_Janz/sounds/478705/ ; Freesound #861370 « Splashing Stomps Impacts Shallow Water » par ChristopherJngs (CC0) https://freesound.org/people/ChristopherJngs/sounds/861370/",
+  "desc": "pas dans l'eau peu profonde",
+  "fileSources": [
+   "Freesound #672205 « Footsteps_05.wav » par RomanKolachnik (CC0) https://freesound.org/people/RomanKolachnik/sounds/672205/",
+   "Freesound #393494 « Slosh A.wav » par samuelcable (CC0) https://freesound.org/people/samuelcable/sounds/393494/",
+   "Freesound #478705 « Small Water Splash 1_1 » par Joao_Janz (CC0) https://freesound.org/people/Joao_Janz/sounds/478705/",
+   "Freesound #861370 « Splashing Stomps Impacts Shallow Water » par ChristopherJngs (CC0) https://freesound.org/people/ChristopherJngs/sounds/861370/",
+   "Freesound #861370 « Splashing Stomps Impacts Shallow Water » par ChristopherJngs (CC0) https://freesound.org/people/ChristopherJngs/sounds/861370/",
+   "Freesound #861370 « Splashing Stomps Impacts Shallow Water » par ChristopherJngs (CC0) https://freesound.org/people/ChristopherJngs/sounds/861370/",
+   "Freesound #861370 « Splashing Stomps Impacts Shallow Water » par ChristopherJngs (CC0) https://freesound.org/people/ChristopherJngs/sounds/861370/",
+   "Freesound #861370 « Splashing Stomps Impacts Shallow Water » par ChristopherJngs (CC0) https://freesound.org/people/ChristopherJngs/sounds/861370/"
+  ]
+ },
+ {
+  "key": "Pas.Roche",
+  "files": [
+   "Pas/S_Pas_Roche_00.wav",
+   "Pas/S_Pas_Roche_01.wav",
+   "Pas/S_Pas_Roche_02.wav",
+   "Pas/S_Pas_Roche_03.wav",
+   "Pas/S_Pas_Roche_04.wav",
+   "Pas/S_Pas_Roche_05.wav",
+   "Pas/S_Pas_Roche_06.wav",
+   "Pas/S_Pas_Roche_07.wav",
+   "Pas/S_Pas_Roche_08.wav",
+   "Pas/S_Pas_Roche_09.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Pas",
+  "concurrency": "Pas",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Freesound #197781 « Footstep on Stone 4 » par sgossner (CC0) https://freesound.org/people/sgossner/sounds/197781/ ; Freesound #505135 « Foot_Stone1.wav » par mitchanary (CC0) https://freesound.org/people/mitchanary/sounds/505135/ ; Freesound #390764 « FX_005_footstep_stone_l.wav » par d00121058 (CC0) https://freesound.org/people/d00121058/sounds/390764/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Levan Nadashvili - Soldier Footsteps/FS Concrete Soldier Crouch N02.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Levan Nadashvili - Soldier Footsteps/FS Concrete Soldier Crouch N05.wav ; Kenney footstep_concrete_000.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney footstep_concrete_001.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney footstep_concrete_002.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney footstep_concrete_003.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney footstep_concrete_004.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+  "desc": "pas sur la roche",
+  "fileSources": [
+   "Freesound #197781 « Footstep on Stone 4 » par sgossner (CC0) https://freesound.org/people/sgossner/sounds/197781/",
+   "Freesound #505135 « Foot_Stone1.wav » par mitchanary (CC0) https://freesound.org/people/mitchanary/sounds/505135/",
+   "Freesound #390764 « FX_005_footstep_stone_l.wav » par d00121058 (CC0) https://freesound.org/people/d00121058/sounds/390764/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Levan Nadashvili - Soldier Footsteps/FS Concrete Soldier Crouch N02.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Levan Nadashvili - Soldier Footsteps/FS Concrete Soldier Crouch N05.wav",
+   "Kenney footstep_concrete_000.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney footstep_concrete_001.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney footstep_concrete_002.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney footstep_concrete_003.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney footstep_concrete_004.ogg (CC0) https://kenney.nl/assets/impact-sounds"
+  ]
+ },
+ {
+  "key": "Pas.Bois",
+  "files": [
+   "Pas/S_Pas_Bois_00.wav",
+   "Pas/S_Pas_Bois_01.wav",
+   "Pas/S_Pas_Bois_02.wav",
+   "Pas/S_Pas_Bois_03.wav",
+   "Pas/S_Pas_Bois_04.wav",
+   "Pas/S_Pas_Bois_05.wav",
+   "Pas/S_Pas_Bois_06.wav",
+   "Pas/S_Pas_Bois_07.wav",
+   "Pas/S_Pas_Bois_08.wav",
+   "Pas/S_Pas_Bois_09.wav",
+   "Pas/S_Pas_Bois_10.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Pas",
+  "concurrency": "Pas",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Kenney footstep_wood_000.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney footstep_wood_001.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney footstep_wood_002.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney footstep_wood_003.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney footstep_wood_004.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Levan Nadashvili - Civilian Footsteps/FS Wood Civilian Crouch N03.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Levan Nadashvili - Civilian Footsteps/FS Wood Civilian Crouch N05.wav ; Kenney footstep00.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects ; Kenney footstep01.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects ; Kenney footstep02.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects ; Kenney footstep03.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+  "desc": "pas sur plancher de bois",
+  "fileSources": [
+   "Kenney footstep_wood_000.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney footstep_wood_001.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney footstep_wood_002.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney footstep_wood_003.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney footstep_wood_004.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Levan Nadashvili - Civilian Footsteps/FS Wood Civilian Crouch N03.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Levan Nadashvili - Civilian Footsteps/FS Wood Civilian Crouch N05.wav",
+   "Kenney footstep00.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+   "Kenney footstep01.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+   "Kenney footstep02.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+   "Kenney footstep03.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects"
+  ]
+ },
+ {
+  "key": "Pas.Sable",
+  "files": [
+   "Pas/S_Pas_Sable_00.wav",
+   "Pas/S_Pas_Sable_01.wav",
+   "Pas/S_Pas_Sable_02.wav",
+   "Pas/S_Pas_Sable_03.wav",
+   "Pas/S_Pas_Sable_04.wav",
+   "Pas/S_Pas_Sable_05.wav",
+   "Pas/S_Pas_Sable_06.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Pas",
+  "concurrency": "Pas",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Freesound #778568 « Steps_Fine_Snow_Or_Sand_Strong_29 » par BlondPanda (CC0) https://freesound.org/people/BlondPanda/sounds/778568/ ; Freesound #464699 « sandwalking_step1.wav » par BranndyBottle (CC0) https://freesound.org/people/BranndyBottle/sounds/464699/ ; Freesound #505160 « Foot_mud_sand_1.wav » par mitchanary (CC0) https://freesound.org/people/mitchanary/sounds/505160/ ; Freesound #543699 « Heavy sand impacts.wav » par 200221-WeanBekker (CC0) https://freesound.org/people/200221-WeanBekker/sounds/543699/",
+  "desc": "pas sur le sable",
+  "fileSources": [
+   "Freesound #778568 « Steps_Fine_Snow_Or_Sand_Strong_29 » par BlondPanda (CC0) https://freesound.org/people/BlondPanda/sounds/778568/",
+   "Freesound #464699 « sandwalking_step1.wav » par BranndyBottle (CC0) https://freesound.org/people/BranndyBottle/sounds/464699/",
+   "Freesound #505160 « Foot_mud_sand_1.wav » par mitchanary (CC0) https://freesound.org/people/mitchanary/sounds/505160/",
+   "Freesound #543699 « Heavy sand impacts.wav » par 200221-WeanBekker (CC0) https://freesound.org/people/200221-WeanBekker/sounds/543699/",
+   "Freesound #543699 « Heavy sand impacts.wav » par 200221-WeanBekker (CC0) https://freesound.org/people/200221-WeanBekker/sounds/543699/",
+   "Freesound #543699 « Heavy sand impacts.wav » par 200221-WeanBekker (CC0) https://freesound.org/people/200221-WeanBekker/sounds/543699/",
+   "Freesound #543699 « Heavy sand impacts.wav » par 200221-WeanBekker (CC0) https://freesound.org/people/200221-WeanBekker/sounds/543699/"
+  ]
+ },
+ {
+  "key": "Pas.Saut",
+  "files": [
+   "Pas/S_Pas_Saut_00.wav",
+   "Pas/S_Pas_Saut_01.wav",
+   "Pas/S_Pas_Saut_02.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Pas",
+  "concurrency": "Pas",
+  "loop": false,
+  "volume": 0.4,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Shapeforms - Hit & Punch/CLOTHING_MATERIAL_MOVEMENT_08.wav ; Freesound #494797 « Jacket/Cloth Rustle 9 » par brandondelehoy (CC0) https://freesound.org/people/brandondelehoy/sounds/494797/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Footstep and Foley Sounds/foley_soldier_gear_equipment_metal_cloth_heavy_movement_light_08.wav",
+  "desc": "impulsion de saut (souffle + vetement)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Shapeforms - Hit & Punch/CLOTHING_MATERIAL_MOVEMENT_08.wav",
+   "Freesound #494797 « Jacket/Cloth Rustle 9 » par brandondelehoy (CC0) https://freesound.org/people/brandondelehoy/sounds/494797/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Footstep and Foley Sounds/foley_soldier_gear_equipment_metal_cloth_heavy_movement_light_08.wav"
+  ]
+ },
+ {
+  "key": "Pas.Atterrissage",
+  "files": [
+   "Pas/S_Pas_Atterrissage_00.wav",
+   "Pas/S_Pas_Atterrissage_01.wav",
+   "Pas/S_Pas_Atterrissage_02.wav",
+   "Pas/S_Pas_Atterrissage_03.wav",
+   "Pas/S_Pas_Atterrissage_04.wav",
+   "Pas/S_Pas_Atterrissage_05.wav",
+   "Pas/S_Pas_Atterrissage_06.wav",
+   "Pas/S_Pas_Atterrissage_07.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Pas",
+  "concurrency": "Pas",
+  "loop": false,
+  "volume": 0.8,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Freesound #422754 « Landing_Stone_2.wav » par KieranKeegan (CC0) https://freesound.org/people/KieranKeegan/sounds/422754/ ; Freesound #827435 « Dog Jumps Off Tree On Grass » par qubodup (CC0) https://freesound.org/people/qubodup/sounds/827435/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Shapeforms - Hit & Punch/IMPACT_LOW_THUD_10.wav ; Kenney impactSoft_heavy_000.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactSoft_heavy_001.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactSoft_heavy_002.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactSoft_heavy_003.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactSoft_heavy_004.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+  "desc": "atterrissage lourd",
+  "fileSources": [
+   "Freesound #422754 « Landing_Stone_2.wav » par KieranKeegan (CC0) https://freesound.org/people/KieranKeegan/sounds/422754/",
+   "Freesound #827435 « Dog Jumps Off Tree On Grass » par qubodup (CC0) https://freesound.org/people/qubodup/sounds/827435/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Shapeforms - Hit & Punch/IMPACT_LOW_THUD_10.wav",
+   "Kenney impactSoft_heavy_000.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactSoft_heavy_001.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactSoft_heavy_002.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactSoft_heavy_003.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactSoft_heavy_004.ogg (CC0) https://kenney.nl/assets/impact-sounds"
+  ]
+ },
+ {
+  "key": "Arbre.Hache",
+  "files": [
+   "Arbre/S_Arbre_Hache_00.wav",
+   "Arbre/S_Arbre_Hache_01.wav",
+   "Arbre/S_Arbre_Hache_02.wav",
+   "Arbre/S_Arbre_Hache_03.wav",
+   "Arbre/S_Arbre_Hache_04.wav",
+   "Arbre/S_Arbre_Hache_05.wav",
+   "Arbre/S_Arbre_Hache_06.wav",
+   "Arbre/S_Arbre_Hache_07.wav",
+   "Arbre/S_Arbre_Hache_08.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Impact",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #536736 « Chop.ogg » par egomassive (CC0) https://freesound.org/people/egomassive/sounds/536736/ ; Freesound #537434 « Wood Chop 9.wav » par wavecal22 (CC0) https://freesound.org/people/wavecal22/sounds/537434/ ; Freesound #386224 « Wood - Chopping 1 snappy » par ldezem (CC0) https://freesound.org/people/ldezem/sounds/386224/ ; Freesound #386223 « Wood - Chopping 1 » par ldezem (CC0) https://freesound.org/people/ldezem/sounds/386223/ ; Freesound #847818 « chopping wood_medium [459] » par ElSchorscho (CC0) https://freesound.org/people/ElSchorscho/sounds/847818/ ; Kenney chop.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+  "desc": "coup de hache dans le tronc",
+  "fileSources": [
+   "Freesound #536736 « Chop.ogg » par egomassive (CC0) https://freesound.org/people/egomassive/sounds/536736/",
+   "Freesound #537434 « Wood Chop 9.wav » par wavecal22 (CC0) https://freesound.org/people/wavecal22/sounds/537434/",
+   "Freesound #386224 « Wood - Chopping 1 snappy » par ldezem (CC0) https://freesound.org/people/ldezem/sounds/386224/",
+   "Freesound #386223 « Wood - Chopping 1 » par ldezem (CC0) https://freesound.org/people/ldezem/sounds/386223/",
+   "Freesound #847818 « chopping wood_medium [459] » par ElSchorscho (CC0) https://freesound.org/people/ElSchorscho/sounds/847818/",
+   "Freesound #847818 « chopping wood_medium [459] » par ElSchorscho (CC0) https://freesound.org/people/ElSchorscho/sounds/847818/",
+   "Freesound #847818 « chopping wood_medium [459] » par ElSchorscho (CC0) https://freesound.org/people/ElSchorscho/sounds/847818/",
+   "Freesound #847818 « chopping wood_medium [459] » par ElSchorscho (CC0) https://freesound.org/people/ElSchorscho/sounds/847818/",
+   "Kenney chop.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects"
+  ]
+ },
+ {
+  "key": "Arbre.Craque",
+  "files": [
+   "Arbre/S_Arbre_Craque_00.wav",
+   "Arbre/S_Arbre_Craque_01.wav",
+   "Arbre/S_Arbre_Craque_02.wav",
+   "Arbre/S_Arbre_Craque_03.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Loin",
+  "concurrency": "",
+  "loop": false,
+  "volume": 1.0,
+  "pitchMin": 0.9,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #797994 « tree_creak_4 » par Comradar (CC0) https://freesound.org/people/Comradar/sounds/797994/ ; Freesound #797992 « tree_creak_2 » par Comradar (CC0) https://freesound.org/people/Comradar/sounds/797992/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Forest Textures/Bluezone_BC0279_forest_tree_wood_texture_creaking_016.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Bluezone - Forest Creature Sound Effects/Bluezone_BC0269_creature_wood_texture_crack_heavy_rumble_006.wav",
+  "desc": "tronc qui craque avant la chute",
+  "fileSources": [
+   "Freesound #797994 « tree_creak_4 » par Comradar (CC0) https://freesound.org/people/Comradar/sounds/797994/",
+   "Freesound #797992 « tree_creak_2 » par Comradar (CC0) https://freesound.org/people/Comradar/sounds/797992/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Forest Textures/Bluezone_BC0279_forest_tree_wood_texture_creaking_016.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Bluezone - Forest Creature Sound Effects/Bluezone_BC0269_creature_wood_texture_crack_heavy_rumble_006.wav"
+  ]
+ },
+ {
+  "key": "Arbre.Chute",
+  "files": [
+   "Arbre/S_Arbre_Chute_00.wav",
+   "Arbre/S_Arbre_Chute_01.wav",
+   "Arbre/S_Arbre_Chute_02.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Loin",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #670300 « tree cut down.wav » par bruno.auzet (CC0) https://freesound.org/people/bruno.auzet/sounds/670300/ ; Freesound #543699 « Heavy sand impacts.wav » par 200221-WeanBekker (CC0) https://freesound.org/people/200221-WeanBekker/sounds/543699/ ; Freesound #422963 « SFXFallingLeaves.wav » par WakuWakuWakuWaku (CC0) https://freesound.org/people/WakuWakuWakuWaku/sounds/422963/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Bluezone - Forest Creature Sound Effects/Bluezone_BC0269_ambience_wind_blowing_short_texture_tree_falling_002.wav",
+  "desc": "arbre qui tombe (souffle et feuillage)",
+  "fileSources": [
+   "Freesound #670300 « tree cut down.wav » par bruno.auzet (CC0) https://freesound.org/people/bruno.auzet/sounds/670300/",
+   "Freesound #670300 « tree cut down.wav » par bruno.auzet (CC0) https://freesound.org/people/bruno.auzet/sounds/670300/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Bluezone - Forest Creature Sound Effects/Bluezone_BC0269_ambience_wind_blowing_short_texture_tree_falling_002.wav"
+  ]
+ },
+ {
+  "key": "Arbre.Impact",
+  "files": [
+   "Arbre/S_Arbre_Impact_00.wav",
+   "Arbre/S_Arbre_Impact_01.wav",
+   "Arbre/S_Arbre_Impact_02.wav",
+   "Arbre/S_Arbre_Impact_03.wav",
+   "Arbre/S_Arbre_Impact_04.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Loin",
+  "concurrency": "Impact",
+  "loop": false,
+  "volume": 1.0,
+  "pitchMin": 0.9,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Forest Textures/Bluezone_BC0279_forest_wood_log_debris_falling_3_007.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Bluezone - Forest Creature Sound Effects/Bluezone_BC0269_creature_wood_attack_impact_dust_006.wav ; Kenney impactWood_heavy_000.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactWood_heavy_001.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactWood_heavy_002.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+  "desc": "tronc qui frappe le sol",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Forest Textures/Bluezone_BC0279_forest_wood_log_debris_falling_3_007.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Bluezone - Forest Creature Sound Effects/Bluezone_BC0269_creature_wood_attack_impact_dust_006.wav",
+   "Kenney impactWood_heavy_000.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactWood_heavy_001.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactWood_heavy_002.ogg (CC0) https://kenney.nl/assets/impact-sounds"
+  ]
+ },
+ {
+  "key": "Buche.Ramasse",
+  "files": [
+   "Buche/S_Buche_Ramasse_00.wav",
+   "Buche/S_Buche_Ramasse_01.wav",
+   "Buche/S_Buche_Ramasse_02.wav",
+   "Buche/S_Buche_Ramasse_03.wav",
+   "Buche/S_Buche_Ramasse_04.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODMvmt_FoleyMovement01_InMotionAudio_Wood.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Punch and Combat Sounds/foley_object_grab_pickup_04.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Footstep and Foley Sounds/foley_sports_bag_grab_pickup_catch_04.wav",
+  "desc": "buche ramassee",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODMvmt_FoleyMovement01_InMotionAudio_Wood.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODMvmt_FoleyMovement01_InMotionAudio_Wood.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODMvmt_FoleyMovement01_InMotionAudio_Wood.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Punch and Combat Sounds/foley_object_grab_pickup_04.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Footstep and Foley Sounds/foley_sports_bag_grab_pickup_catch_04.wav"
+  ]
+ },
+ {
+  "key": "Buche.Pose",
+  "files": [
+   "Buche/S_Buche_Pose_00.wav",
+   "Buche/S_Buche_Pose_01.wav",
+   "Buche/S_Buche_Pose_02.wav",
+   "Buche/S_Buche_Pose_03.wav",
+   "Buche/S_Buche_Pose_04.wav",
+   "Buche/S_Buche_Pose_05.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Impact",
+  "loop": false,
+  "volume": 0.8,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODImpt_Drops20_InMotionAudio_Wood.wav ; Kenney impactPlank_medium_000.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactPlank_medium_001.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactPlank_medium_002.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactWood_medium_000.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactWood_medium_001.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+  "desc": "buche posee ou lachee",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODImpt_Drops20_InMotionAudio_Wood.wav",
+   "Kenney impactPlank_medium_000.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactPlank_medium_001.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactPlank_medium_002.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactWood_medium_000.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactWood_medium_001.ogg (CC0) https://kenney.nl/assets/impact-sounds"
+  ]
+ },
+ {
+  "key": "Constr.Plan",
+  "files": [
+   "Constr/S_Constr_Plan_00.wav",
+   "Constr/S_Constr_Plan_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODFric_Scrapes09_InMotionAudio_Wood.wav ; Kenney impactWood_light_000.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+  "desc": "plan pose (fantome valide)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODFric_Scrapes09_InMotionAudio_Wood.wav",
+   "Kenney impactWood_light_000.ogg (CC0) https://kenney.nl/assets/impact-sounds"
+  ]
+ },
+ {
+  "key": "Constr.Depot",
+  "files": [
+   "Constr/S_Constr_Depot_00.wav",
+   "Constr/S_Constr_Depot_01.wav",
+   "Constr/S_Constr_Depot_02.wav",
+   "Constr/S_Constr_Depot_03.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.8,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Kenney impactPlank_medium_003.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactPlank_medium_004.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactWood_heavy_003.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactWood_heavy_004.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+  "desc": "ressource deposee sur le chantier",
+  "fileSources": [
+   "Kenney impactPlank_medium_003.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactPlank_medium_004.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactWood_heavy_003.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactWood_heavy_004.ogg (CC0) https://kenney.nl/assets/impact-sounds"
+  ]
+ },
+ {
+  "key": "Constr.Piece",
+  "files": [
+   "Constr/S_Constr_Piece_00.wav",
+   "Constr/S_Constr_Piece_01.wav",
+   "Constr/S_Constr_Piece_02.wav",
+   "Constr/S_Constr_Piece_03.wav",
+   "Constr/S_Constr_Piece_04.wav",
+   "Constr/S_Constr_Piece_05.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Impact",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The Sound Pack Tree - Construction & Tools/176403 - Nail Hammering 03.wav ; Freesound #707525 « Hammer hitting nail.wav » par LiezelDippenaar (CC0) https://freesound.org/people/LiezelDippenaar/sounds/707525/ ; Freesound #707864 « Hammer on Wood » par L.i.Z.e.L.l.E_+ (CC0) https://freesound.org/people/L.i.Z.e.L.l.E_+/sounds/707864/ ; Freesound #342542 « Outside Hammer » par sgrowe (CC0) https://freesound.org/people/sgrowe/sounds/342542/",
+  "desc": "piece qui se construit (coups de maillet)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The Sound Pack Tree - Construction & Tools/176403 - Nail Hammering 03.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The Sound Pack Tree - Construction & Tools/176403 - Nail Hammering 03.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The Sound Pack Tree - Construction & Tools/176403 - Nail Hammering 03.wav",
+   "Freesound #707525 « Hammer hitting nail.wav » par LiezelDippenaar (CC0) https://freesound.org/people/LiezelDippenaar/sounds/707525/",
+   "Freesound #707864 « Hammer on Wood » par L.i.Z.e.L.l.E_+ (CC0) https://freesound.org/people/L.i.Z.e.L.l.E_+/sounds/707864/",
+   "Freesound #342542 « Outside Hammer » par sgrowe (CC0) https://freesound.org/people/sgrowe/sounds/342542/"
+  ]
+ },
+ {
+  "key": "Constr.Fini",
+  "files": [
+   "Constr/S_Constr_Fini_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The Sound Pack Tree - Construction & Tools/176403 - Nail Hammering 03.wav",
+  "desc": "structure terminee",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The Sound Pack Tree - Construction & Tools/176403 - Nail Hammering 03.wav"
+  ]
+ },
+ {
+  "key": "Constr.Annule",
+  "files": [
+   "Constr/S_Constr_Annule_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.7,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODBrk_Snap09_InMotionAudio_Wood.wav",
+  "desc": "plan annule / demonte",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODBrk_Snap09_InMotionAudio_Wood.wav"
+  ]
+ },
+ {
+  "key": "Craft.Fabrique",
+  "files": [
+   "Craft/S_Craft_Fabrique_00.wav",
+   "Craft/S_Craft_Fabrique_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.7,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODMvmt_FoleyMovement01_InMotionAudio_Wood.wav ; Kenney clothBelt.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+  "desc": "objet fabrique (froissement + noeud)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODMvmt_FoleyMovement01_InMotionAudio_Wood.wav",
+   "Kenney clothBelt.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects"
+  ]
+ },
+ {
+  "key": "Manger",
+  "files": [
+   "Manger/S_Manger_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #718593 « Crispy bite » par JoMungus (CC0) https://freesound.org/people/JoMungus/sounds/718593/",
+  "desc": "mastication",
+  "fileSources": [
+   "Freesound #718593 « Crispy bite » par JoMungus (CC0) https://freesound.org/people/JoMungus/sounds/718593/"
+  ]
+ },
+ {
+  "key": "Boire",
+  "files": [
+   "Boire/S_Boire_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #528182 « Drink, gulp, and sigh » par fthgurdy (CC0) https://freesound.org/people/fthgurdy/sounds/528182/",
+  "desc": "gorgees d'eau",
+  "fileSources": [
+   "Freesound #528182 « Drink, gulp, and sigh » par fthgurdy (CC0) https://freesound.org/people/fthgurdy/sounds/528182/"
+  ]
+ },
+ {
+  "key": "Cuisson",
+  "files": [
+   "Cuisson/S_Cuisson_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.5,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #593182 « Bacon Sizzling.wav » par dannydandanshababaloo (CC0) https://freesound.org/people/dannydandanshababaloo/sounds/593182/",
+  "desc": "viande qui grille (boucle)",
+  "fileSources": [
+   "Freesound #593182 « Bacon Sizzling.wav » par dannydandanshababaloo (CC0) https://freesound.org/people/dannydandanshababaloo/sounds/593182/"
+  ]
+ },
+ {
+  "key": "Feu.Allume",
+  "files": [
+   "Feu/S_Feu_Allume_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.8,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #256799 « Match Ignition 8 » par HunteR4708 (CC0) https://freesound.org/people/HunteR4708/sounds/256799/",
+  "desc": "feu qui prend",
+  "fileSources": [
+   "Freesound #256799 « Match Ignition 8 » par HunteR4708 (CC0) https://freesound.org/people/HunteR4708/sounds/256799/"
+  ]
+ },
+ {
+  "key": "Objet.Ramasse",
+  "files": [
+   "Objet/S_Objet_Ramasse_00.wav",
+   "Objet/S_Objet_Ramasse_01.wav",
+   "Objet/S_Objet_Ramasse_02.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Kenney handleSmallLeather.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects ; Kenney handleSmallLeather2.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects ; Kenney dropLeather.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+  "desc": "objet ramasse",
+  "fileSources": [
+   "Kenney handleSmallLeather.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+   "Kenney handleSmallLeather2.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+   "Kenney dropLeather.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects"
+  ]
+ },
+ {
+  "key": "Sac.Ouvre",
+  "files": [
+   "Sac/S_Sac_Ouvre_00.wav",
+   "Sac/S_Sac_Ouvre_01.wav",
+   "Sac/S_Sac_Ouvre_02.wav"
+  ],
+  "soundClass": "UI",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 0.97,
+  "pitchMax": 1.03,
+  "provisoire": false,
+  "source": "Kenney cloth1.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects ; Kenney cloth2.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects ; Kenney clothBelt.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+  "desc": "sac ouvert (tissu)",
+  "fileSources": [
+   "Kenney cloth1.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+   "Kenney cloth2.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+   "Kenney clothBelt.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects"
+  ]
+ },
+ {
+  "key": "Sac.Ferme",
+  "files": [
+   "Sac/S_Sac_Ferme_00.wav",
+   "Sac/S_Sac_Ferme_01.wav",
+   "Sac/S_Sac_Ferme_02.wav"
+  ],
+  "soundClass": "UI",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.45,
+  "pitchMin": 0.97,
+  "pitchMax": 1.03,
+  "provisoire": false,
+  "source": "Kenney cloth3.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects ; Kenney cloth4.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects ; Kenney clothBelt2.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+  "desc": "sac ferme",
+  "fileSources": [
+   "Kenney cloth3.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+   "Kenney cloth4.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+   "Kenney clothBelt2.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects"
+  ]
+ },
+ {
+  "key": "UI.Clic",
+  "files": [
+   "UI/S_UI_Clic_00.wav",
+   "UI/S_UI_Clic_01.wav",
+   "UI/S_UI_Clic_02.wav",
+   "UI/S_UI_Clic_03.wav",
+   "UI/S_UI_Clic_04.wav"
+  ],
+  "soundClass": "UI",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.4,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Kenney click_001.ogg (CC0) https://opengameart.org/content/interface-sounds ; Kenney click_002.ogg (CC0) https://opengameart.org/content/interface-sounds ; Kenney click_003.ogg (CC0) https://opengameart.org/content/interface-sounds ; Kenney click_004.ogg (CC0) https://opengameart.org/content/interface-sounds ; Kenney click_005.ogg (CC0) https://opengameart.org/content/interface-sounds",
+  "desc": "clic d'interface (bois)",
+  "fileSources": [
+   "Kenney click_001.ogg (CC0) https://opengameart.org/content/interface-sounds",
+   "Kenney click_002.ogg (CC0) https://opengameart.org/content/interface-sounds",
+   "Kenney click_003.ogg (CC0) https://opengameart.org/content/interface-sounds",
+   "Kenney click_004.ogg (CC0) https://opengameart.org/content/interface-sounds",
+   "Kenney click_005.ogg (CC0) https://opengameart.org/content/interface-sounds"
+  ]
+ },
+ {
+  "key": "UI.Survol",
+  "files": [
+   "UI/S_UI_Survol_00.wav",
+   "UI/S_UI_Survol_01.wav",
+   "UI/S_UI_Survol_02.wav"
+  ],
+  "soundClass": "UI",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.2,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Kenney tick_001.ogg (CC0) https://opengameart.org/content/interface-sounds ; Kenney tick_002.ogg (CC0) https://opengameart.org/content/interface-sounds ; Kenney tick_004.ogg (CC0) https://opengameart.org/content/interface-sounds",
+  "desc": "survol d'interface",
+  "fileSources": [
+   "Kenney tick_001.ogg (CC0) https://opengameart.org/content/interface-sounds",
+   "Kenney tick_002.ogg (CC0) https://opengameart.org/content/interface-sounds",
+   "Kenney tick_004.ogg (CC0) https://opengameart.org/content/interface-sounds"
+  ]
+ },
+ {
+  "key": "UI.Ouvre",
+  "files": [
+   "UI/S_UI_Ouvre_00.wav",
+   "UI/S_UI_Ouvre_01.wav",
+   "UI/S_UI_Ouvre_02.wav",
+   "UI/S_UI_Ouvre_03.wav"
+  ],
+  "soundClass": "UI",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.4,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Kenney open_001.ogg (CC0) https://opengameart.org/content/interface-sounds ; Kenney open_002.ogg (CC0) https://opengameart.org/content/interface-sounds ; Kenney open_003.ogg (CC0) https://opengameart.org/content/interface-sounds ; Kenney open_004.ogg (CC0) https://opengameart.org/content/interface-sounds",
+  "desc": "ouverture d'un menu",
+  "fileSources": [
+   "Kenney open_001.ogg (CC0) https://opengameart.org/content/interface-sounds",
+   "Kenney open_002.ogg (CC0) https://opengameart.org/content/interface-sounds",
+   "Kenney open_003.ogg (CC0) https://opengameart.org/content/interface-sounds",
+   "Kenney open_004.ogg (CC0) https://opengameart.org/content/interface-sounds"
+  ]
+ },
+ {
+  "key": "UI.Carte",
+  "files": [
+   "UI/S_UI_Carte_00.wav",
+   "UI/S_UI_Carte_01.wav",
+   "UI/S_UI_Carte_02.wav"
+  ],
+  "soundClass": "UI",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 0.97,
+  "pitchMax": 1.03,
+  "provisoire": false,
+  "source": "Kenney bookFlip1.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects ; Kenney bookFlip2.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects ; Kenney bookFlip3.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+  "desc": "carte GPS / papier",
+  "fileSources": [
+   "Kenney bookFlip1.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+   "Kenney bookFlip2.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+   "Kenney bookFlip3.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects"
+  ]
+ },
+ {
+  "key": "UI.Refus",
+  "files": [
+   "UI/S_UI_Refus_00.wav",
+   "UI/S_UI_Refus_01.wav",
+   "UI/S_UI_Refus_02.wav"
+  ],
+  "soundClass": "UI",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.45,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Kenney error_001.ogg (CC0) https://opengameart.org/content/interface-sounds ; Kenney error_002.ogg (CC0) https://opengameart.org/content/interface-sounds ; Kenney error_003.ogg (CC0) https://opengameart.org/content/interface-sounds",
+  "desc": "action refusee",
+  "fileSources": [
+   "Kenney error_001.ogg (CC0) https://opengameart.org/content/interface-sounds",
+   "Kenney error_002.ogg (CC0) https://opengameart.org/content/interface-sounds",
+   "Kenney error_003.ogg (CC0) https://opengameart.org/content/interface-sounds"
+  ]
+ },
+ {
+  "key": "Melee.Swing",
+  "files": [
+   "Melee/S_Melee_Swing_00.wav",
+   "Melee/S_Melee_Swing_01.wav",
+   "Melee/S_Melee_Swing_02.wav",
+   "Melee/S_Melee_Swing_03.wav",
+   "Melee/S_Melee_Swing_04.wav",
+   "Melee/S_Melee_Swing_05.wav",
+   "Melee/S_Melee_Swing_06.wav",
+   "Melee/S_Melee_Swing_07.wav",
+   "Melee/S_Melee_Swing_08.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Impact",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Weapon Sounds - Weapon Swings/MeleeSwingsPack_96khz_Stereo_HighSwings15.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Weapon Sounds - Weapon Swings/MeleeSwingsPack_96khz_Stereo_NormalSwings39.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Weapon Sounds - Weapon Swings/MeleeSwingsPack_96khz_Mono_DesignedSwings12.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Punch and Combat Sounds/whoosh_weapon_knife_swing_04.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - metal knife swing - 4.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - metal knife swing - 5.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - metal knife swing - 17.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Melee Weapons Sound Effects Pack 1/SWSH_Swing 3 Large 03_DDUMAIS_NONE.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : NoizBoy - Hong Kong Action Kit - Hit Kit #2/HKAP2 Spin Whoosh 2a.wav",
+  "desc": "coup leger dans le vide",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Weapon Sounds - Weapon Swings/MeleeSwingsPack_96khz_Stereo_HighSwings15.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Weapon Sounds - Weapon Swings/MeleeSwingsPack_96khz_Stereo_NormalSwings39.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Weapon Sounds - Weapon Swings/MeleeSwingsPack_96khz_Mono_DesignedSwings12.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Punch and Combat Sounds/whoosh_weapon_knife_swing_04.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - metal knife swing - 4.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - metal knife swing - 5.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - metal knife swing - 17.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Melee Weapons Sound Effects Pack 1/SWSH_Swing 3 Large 03_DDUMAIS_NONE.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : NoizBoy - Hong Kong Action Kit - Hit Kit #2/HKAP2 Spin Whoosh 2a.wav"
+  ]
+ },
+ {
+  "key": "Melee.SwingLourd",
+  "files": [
+   "Melee/S_Melee_SwingLourd_00.wav",
+   "Melee/S_Melee_SwingLourd_01.wav",
+   "Melee/S_Melee_SwingLourd_02.wav",
+   "Melee/S_Melee_SwingLourd_03.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Impact",
+  "loop": false,
+  "volume": 0.75,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Weapon Sounds - Weapon Swings/MeleeSwingsPack_96khz_Stereo_LowSwings31.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : NoizBoy - Hong Kong Action Kit - Hit Kit #2/HKAP2 Seq1.2 Whoosh 5.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Mechanical Wave - Hits Whoosh/Action Swirl Whoosh_HW 04.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SmartSoundFX - Impacts, Hits & Whooshes/WHOOSH AIR Steady Smooth_02.wav",
+  "desc": "coup lourd / charge",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Weapon Sounds - Weapon Swings/MeleeSwingsPack_96khz_Stereo_LowSwings31.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : NoizBoy - Hong Kong Action Kit - Hit Kit #2/HKAP2 Seq1.2 Whoosh 5.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Mechanical Wave - Hits Whoosh/Action Swirl Whoosh_HW 04.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SmartSoundFX - Impacts, Hits & Whooshes/WHOOSH AIR Steady Smooth_02.wav"
+  ]
+ },
+ {
+  "key": "Impact.Chair",
+  "files": [
+   "Impact/S_Impact_Chair_00.wav",
+   "Impact/S_Impact_Chair_01.wav",
+   "Impact/S_Impact_Chair_02.wav",
+   "Impact/S_Impact_Chair_03.wav",
+   "Impact/S_Impact_Chair_04.wav",
+   "Impact/S_Impact_Chair_05.wav",
+   "Impact/S_Impact_Chair_06.wav",
+   "Impact/S_Impact_Chair_07.wav",
+   "Impact/S_Impact_Chair_08.wav",
+   "Impact/S_Impact_Chair_09.wav",
+   "Impact/S_Impact_Chair_10.wav",
+   "Impact/S_Impact_Chair_11.wav",
+   "Impact/S_Impact_Chair_12.wav",
+   "Impact/S_Impact_Chair_13.wav",
+   "Impact/S_Impact_Chair_14.wav",
+   "Impact/S_Impact_Chair_15.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Impact",
+  "loop": false,
+  "volume": 0.85,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - wood beating flesh wet blood splat - medium - 11.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - wood beating flesh wet blood splat - soft - 14.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - wood beating flesh wet blood splat - soft - 4.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - crunchy flesh impact and blood squirt - hard -  8.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio -  Punch Sound Pack/punch_general_body_impact_03.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio -  Punch Sound Pack/punch_grit_wet_impact_05.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Justsoundeffects - Melee Weapons/WEAPAxe_Long Two-Handed Axe Flesh Hit_JSE_MW.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sound Spark LLC – Gore/Melee_Deep_Wound_05.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Gore/EFX SD GORE Chop 02 C.M.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Shapeforms - Hit & Punch/PUNCH_PERCUSSIVE_HEAVY_06.wav ; Kenney impactPunch_heavy_000.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactPunch_heavy_001.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactPunch_heavy_002.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+  "desc": "impact dans la chair",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - wood beating flesh wet blood splat - medium - 11.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - wood beating flesh wet blood splat - soft - 14.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - wood beating flesh wet blood splat - soft - 4.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - crunchy flesh impact and blood squirt - hard -  8.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio -  Punch Sound Pack/punch_general_body_impact_03.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio -  Punch Sound Pack/punch_grit_wet_impact_05.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Justsoundeffects - Melee Weapons/WEAPAxe_Long Two-Handed Axe Flesh Hit_JSE_MW.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Justsoundeffects - Melee Weapons/WEAPAxe_Long Two-Handed Axe Flesh Hit_JSE_MW.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Justsoundeffects - Melee Weapons/WEAPAxe_Long Two-Handed Axe Flesh Hit_JSE_MW.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Justsoundeffects - Melee Weapons/WEAPAxe_Long Two-Handed Axe Flesh Hit_JSE_MW.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sound Spark LLC – Gore/Melee_Deep_Wound_05.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Gore/EFX SD GORE Chop 02 C.M.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Shapeforms - Hit & Punch/PUNCH_PERCUSSIVE_HEAVY_06.wav",
+   "Kenney impactPunch_heavy_000.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactPunch_heavy_001.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactPunch_heavy_002.ogg (CC0) https://kenney.nl/assets/impact-sounds"
+  ]
+ },
+ {
+  "key": "Impact.Bois",
+  "files": [
+   "Impact/S_Impact_Bois_00.wav",
+   "Impact/S_Impact_Bois_01.wav",
+   "Impact/S_Impact_Bois_02.wav",
+   "Impact/S_Impact_Bois_03.wav",
+   "Impact/S_Impact_Bois_04.wav",
+   "Impact/S_Impact_Bois_05.wav",
+   "Impact/S_Impact_Bois_06.wav",
+   "Impact/S_Impact_Bois_07.wav",
+   "Impact/S_Impact_Bois_08.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Impact",
+  "loop": false,
+  "volume": 0.8,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The AudioVille - Wooden Staffs and Sword Fight/STICK HIT-07 - DEFEND.M.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The AudioVille - Wooden Staffs and Sword Fight/STICK HIT-13 - WILD.M.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The AudioVille - Wooden Staffs and Sword Fight/WOODEN SWORD HIT-11.M.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Melee Weapons Sound Effects Pack 1/WOODImpt_Impact Wood 23_DDUMAIS_NONE.wav ; Kenney impactWood_medium_002.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactWood_medium_003.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactWood_medium_004.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactPlank_medium_000.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactPlank_medium_001.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+  "desc": "impact sur bois",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The AudioVille - Wooden Staffs and Sword Fight/STICK HIT-07 - DEFEND.M.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The AudioVille - Wooden Staffs and Sword Fight/STICK HIT-13 - WILD.M.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The AudioVille - Wooden Staffs and Sword Fight/WOODEN SWORD HIT-11.M.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Melee Weapons Sound Effects Pack 1/WOODImpt_Impact Wood 23_DDUMAIS_NONE.wav",
+   "Kenney impactWood_medium_002.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactWood_medium_003.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactWood_medium_004.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactPlank_medium_000.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactPlank_medium_001.ogg (CC0) https://kenney.nl/assets/impact-sounds"
+  ]
+ },
+ {
+  "key": "Impact.Pierre",
+  "files": [
+   "Impact/S_Impact_Pierre_00.wav",
+   "Impact/S_Impact_Pierre_01.wav",
+   "Impact/S_Impact_Pierre_02.wav",
+   "Impact/S_Impact_Pierre_03.wav",
+   "Impact/S_Impact_Pierre_04.wav",
+   "Impact/S_Impact_Pierre_05.wav",
+   "Impact/S_Impact_Pierre_06.wav",
+   "Impact/S_Impact_Pierre_07.wav",
+   "Impact/S_Impact_Pierre_08.wav",
+   "Impact/S_Impact_Pierre_09.wav",
+   "Impact/S_Impact_Pierre_10.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Impact",
+  "loop": false,
+  "volume": 0.8,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Stone Impact/Bluezone_BC0297_stone_impact_015.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Stone Impact/Bluezone_BC0297_stone_impact_041.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Stone Impact/Bluezone_BC0297_stone_impact_hammer_015.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - Rocky Impacts/PM_RI_Source_53 Rocks Impact Hit Single Stone.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - Rocky Impacts/PM_RI_Source_92 Rocks Impact Hit Single Stone.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sonic Bat - Videogame Foley Essentials Vol. II/SBvfe2_Medium Rock Dropping 011.wav ; Kenney impactMining_000.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactMining_001.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactMining_002.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactMining_003.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactMining_004.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+  "desc": "impact sur pierre",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Stone Impact/Bluezone_BC0297_stone_impact_015.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Stone Impact/Bluezone_BC0297_stone_impact_041.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Stone Impact/Bluezone_BC0297_stone_impact_hammer_015.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - Rocky Impacts/PM_RI_Source_53 Rocks Impact Hit Single Stone.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - Rocky Impacts/PM_RI_Source_92 Rocks Impact Hit Single Stone.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sonic Bat - Videogame Foley Essentials Vol. II/SBvfe2_Medium Rock Dropping 011.wav",
+   "Kenney impactMining_000.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactMining_001.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactMining_002.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactMining_003.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactMining_004.ogg (CC0) https://kenney.nl/assets/impact-sounds"
+  ]
+ },
+ {
+  "key": "Melee.Blocage",
+  "files": [
+   "Melee/S_Melee_Blocage_00.wav",
+   "Melee/S_Melee_Blocage_01.wav",
+   "Melee/S_Melee_Blocage_02.wav",
+   "Melee/S_Melee_Blocage_03.wav",
+   "Melee/S_Melee_Blocage_04.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Impact",
+  "loop": false,
+  "volume": 0.85,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio -  Punch Sound Pack/punch_blocked_02.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The AudioVille - Wooden Staffs and Sword Fight/STICK-07 - SLIDE.M.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Justsoundeffects - Melee Weapons/WEAPArmr_Metal Shield Block Hits_JSE_MW.wav",
+  "desc": "coup bloque",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio -  Punch Sound Pack/punch_blocked_02.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The AudioVille - Wooden Staffs and Sword Fight/STICK-07 - SLIDE.M.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Justsoundeffects - Melee Weapons/WEAPArmr_Metal Shield Block Hits_JSE_MW.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Justsoundeffects - Melee Weapons/WEAPArmr_Metal Shield Block Hits_JSE_MW.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Justsoundeffects - Melee Weapons/WEAPArmr_Metal Shield Block Hits_JSE_MW.wav"
+  ]
+ },
+ {
+  "key": "Melee.GardeBrisee",
+  "files": [
+   "Melee/S_Melee_GardeBrisee_00.wav",
+   "Melee/S_Melee_GardeBrisee_01.wav",
+   "Melee/S_Melee_GardeBrisee_02.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Impact",
+  "loop": false,
+  "volume": 1.0,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SmartSoundFX - Impacts, Hits & Whooshes/IMPACT METAL Short Slam_03.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SmartSoundFX - Impacts, Hits & Whooshes/IMPACT DARK Epic Punch_01.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio -  Punch Sound Pack/punch_heavy_huge_distorted_01.wav",
+  "desc": "garde brisee",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SmartSoundFX - Impacts, Hits & Whooshes/IMPACT METAL Short Slam_03.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SmartSoundFX - Impacts, Hits & Whooshes/IMPACT DARK Epic Punch_01.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio -  Punch Sound Pack/punch_heavy_huge_distorted_01.wav"
+  ]
+ },
+ {
+  "key": "Esquive",
+  "files": [
+   "Esquive/S_Esquive_00.wav",
+   "Esquive/S_Esquive_01.wav",
+   "Esquive/S_Esquive_02.wav",
+   "Esquive/S_Esquive_03.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #494797 « Jacket/Cloth Rustle 9 » par brandondelehoy (CC0) https://freesound.org/people/brandondelehoy/sounds/494797/ ; Freesound #802490 « Whoosh - Plastic Hanger 2 (middle clip) 9 » par Sadiquecat (CC0) https://freesound.org/people/Sadiquecat/sounds/802490/ ; Freesound #443466 « iron whoosh » par squidge316 (CC0) https://freesound.org/people/squidge316/sounds/443466/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : NoizBoy - Hong Kong Action Kit - Hit Kit #2/HKAP2 Whoosh land 1a.wav",
+  "desc": "esquive (vetement, souffle)",
+  "fileSources": [
+   "Freesound #494797 « Jacket/Cloth Rustle 9 » par brandondelehoy (CC0) https://freesound.org/people/brandondelehoy/sounds/494797/",
+   "Freesound #802490 « Whoosh - Plastic Hanger 2 (middle clip) 9 » par Sadiquecat (CC0) https://freesound.org/people/Sadiquecat/sounds/802490/",
+   "Freesound #443466 « iron whoosh » par squidge316 (CC0) https://freesound.org/people/squidge316/sounds/443466/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : NoizBoy - Hong Kong Action Kit - Hit Kit #2/HKAP2 Whoosh land 1a.wav"
+  ]
+ },
+ {
+  "key": "Pistolet.Tir",
+  "files": [
+   "Pistolet/S_Pistolet_Tir_00.wav",
+   "Pistolet/S_Pistolet_Tir_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Tir",
+  "concurrency": "Tir",
+  "loop": false,
+  "volume": 1.0,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #844540 « Gun (Pistol) Shot » par synth2 (CC0) https://freesound.org/people/synth2/sounds/844540/ ; Freesound #476433 « Shot Sound Effect » par MEDROV (CC0) https://freesound.org/people/MEDROV/sounds/476433/",
+  "desc": "tir de pistolet (proche)",
+  "fileSources": [
+   "Freesound #844540 « Gun (Pistol) Shot » par synth2 (CC0) https://freesound.org/people/synth2/sounds/844540/",
+   "Freesound #476433 « Shot Sound Effect » par MEDROV (CC0) https://freesound.org/people/MEDROV/sounds/476433/"
+  ]
+ },
+ {
+  "key": "M4.Tir",
+  "files": [
+   "M4/S_M4_Tir_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Tir",
+  "concurrency": "Tir",
+  "loop": false,
+  "volume": 1.0,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #855655 « An automatic rifle being shot once // metallic and punchy sounding » par ser%C3%B8ut%C5%8Dnin--depriv%C9%99d (CC0) https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/855655/",
+  "desc": "tir de fusil d'assaut (proche)",
+  "fileSources": [
+   "Freesound #855655 « An automatic rifle being shot once // metallic and punchy sounding » par ser%C3%B8ut%C5%8Dnin--depriv%C9%99d (CC0) https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/855655/"
+  ]
+ },
+ {
+  "key": "Sniper.Tir",
+  "files": [
+   "Sniper/S_Sniper_Tir_00.wav",
+   "Sniper/S_Sniper_Tir_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Tir",
+  "concurrency": "Tir",
+  "loop": false,
+  "volume": 1.0,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #855655 « An automatic rifle being shot once // metallic and punchy sounding » par ser%C3%B8ut%C5%8Dnin--depriv%C9%99d (CC0) https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/855655/ ; Freesound #541164 « Distant Gunshot » par Resaural (CC0) https://freesound.org/people/Resaural/sounds/541164/",
+  "desc": "tir de fusil de precision (proche)",
+  "fileSources": [
+   "Freesound #855655 « An automatic rifle being shot once // metallic and punchy sounding » par ser%C3%B8ut%C5%8Dnin--depriv%C9%99d (CC0) https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/855655/",
+   "Freesound #855655 « An automatic rifle being shot once // metallic and punchy sounding » par ser%C3%B8ut%C5%8Dnin--depriv%C9%99d (CC0) https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/855655/"
+  ]
+ },
+ {
+  "key": "Arme.Queue",
+  "files": [
+   "Arme/S_Arme_Queue_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "TirLoin",
+  "concurrency": "Tir",
+  "loop": false,
+  "volume": 0.7,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Freesound #541164 « Distant Gunshot » par Resaural (CC0) https://freesound.org/people/Resaural/sounds/541164/",
+  "desc": "queue lointaine d'un coup de feu (echo dans la jungle)",
+  "fileSources": [
+   "Freesound #541164 « Distant Gunshot » par Resaural (CC0) https://freesound.org/people/Resaural/sounds/541164/"
+  ]
+ },
+ {
+  "key": "Arme.Recharge",
+  "files": [
+   "Arme/S_Arme_Recharge_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.7,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Kenney metalLatch.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+  "desc": "rechargement",
+  "fileSources": [
+   "Kenney metalLatch.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects"
+  ]
+ },
+ {
+  "key": "Arme.Vide",
+  "files": [
+   "Arme/S_Arme_Vide_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.97,
+  "pitchMax": 1.03,
+  "provisoire": false,
+  "source": "Kenney metalClick.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects",
+  "desc": "clic a vide",
+  "fileSources": [
+   "Kenney metalClick.ogg (CC0) https://opengameart.org/content/50-rpg-sound-effects"
+  ]
+ },
+ {
+  "key": "Arc.Bande",
+  "files": [
+   "Arc/S_Arc_Bande_00.wav",
+   "Arc/S_Arc_Bande_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Petit",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #384917 « Bow Release (Bow and Arrow) 4 » par Ali_6868 (CC0) https://freesound.org/people/Ali_6868/sounds/384917/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The AudioVille - Wooden Staffs and Sword Fight/STICK-07 - SLIDE.M.wav",
+  "desc": "arc bande (bois et corde qui grincent)",
+  "fileSources": [
+   "Freesound #384917 « Bow Release (Bow and Arrow) 4 » par Ali_6868 (CC0) https://freesound.org/people/Ali_6868/sounds/384917/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : The AudioVille - Wooden Staffs and Sword Fight/STICK-07 - SLIDE.M.wav"
+  ]
+ },
+ {
+  "key": "Arc.Relache",
+  "files": [
+   "Arc/S_Arc_Relache_00.wav",
+   "Arc/S_Arc_Relache_01.wav",
+   "Arc/S_Arc_Relache_02.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.8,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #394179 « Longbow Release 2.wav » par saturdaysoundguy (CC0) https://freesound.org/people/saturdaysoundguy/sounds/394179/ ; Freesound #536068 « Bow Release Hit » par EminYILDIRIM (CC0) https://freesound.org/people/EminYILDIRIM/sounds/536068/ ; Freesound #384917 « Bow Release (Bow and Arrow) 4 » par Ali_6868 (CC0) https://freesound.org/people/Ali_6868/sounds/384917/",
+  "desc": "fleche lachee (corde + souffle)",
+  "fileSources": [
+   "Freesound #394179 « Longbow Release 2.wav » par saturdaysoundguy (CC0) https://freesound.org/people/saturdaysoundguy/sounds/394179/",
+   "Freesound #536068 « Bow Release Hit » par EminYILDIRIM (CC0) https://freesound.org/people/EminYILDIRIM/sounds/536068/",
+   "Freesound #384917 « Bow Release (Bow and Arrow) 4 » par Ali_6868 (CC0) https://freesound.org/people/Ali_6868/sounds/384917/"
+  ]
+ },
+ {
+  "key": "Fleche.Impact",
+  "files": [
+   "Fleche/S_Fleche_Impact_00.wav",
+   "Fleche/S_Fleche_Impact_01.wav",
+   "Fleche/S_Fleche_Impact_02.wav",
+   "Fleche/S_Fleche_Impact_03.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Impact",
+  "loop": false,
+  "volume": 0.8,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #534956 « ARROW_WOOD_IMPACT_SINGLE_ARCHERY_01 » par JoeDinesSound (CC0) https://freesound.org/people/JoeDinesSound/sounds/534956/ ; Freesound #205938 « Arrow Impact » par Twisted_Euphoria (CC0) https://freesound.org/people/Twisted_Euphoria/sounds/205938/ ; Kenney impactWood_light_001.ogg (CC0) https://kenney.nl/assets/impact-sounds ; Kenney impactWood_light_002.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+  "desc": "fleche qui se plante",
+  "fileSources": [
+   "Freesound #534956 « ARROW_WOOD_IMPACT_SINGLE_ARCHERY_01 » par JoeDinesSound (CC0) https://freesound.org/people/JoeDinesSound/sounds/534956/",
+   "Freesound #205938 « Arrow Impact » par Twisted_Euphoria (CC0) https://freesound.org/people/Twisted_Euphoria/sounds/205938/",
+   "Kenney impactWood_light_001.ogg (CC0) https://kenney.nl/assets/impact-sounds",
+   "Kenney impactWood_light_002.ogg (CC0) https://kenney.nl/assets/impact-sounds"
+  ]
+ },
+ {
+  "key": "Harpon.Tir",
+  "files": [
+   "Harpon/S_Harpon_Tir_00.wav",
+   "Harpon/S_Harpon_Tir_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #249810 « Crossbow Shot.wav » par spookymodem (CC0) https://freesound.org/people/spookymodem/sounds/249810/ ; Freesound #384919 « Crossbow Firing and Hitting Target » par Ali_6868 (CC0) https://freesound.org/people/Ali_6868/sounds/384919/",
+  "desc": "tir de harpon (ressort + sifflement)",
+  "fileSources": [
+   "Freesound #249810 « Crossbow Shot.wav » par spookymodem (CC0) https://freesound.org/people/spookymodem/sounds/249810/",
+   "Freesound #384919 « Crossbow Firing and Hitting Target » par Ali_6868 (CC0) https://freesound.org/people/Ali_6868/sounds/384919/"
+  ]
+ },
+ {
+  "key": "LanceFlammes.Allume",
+  "files": [
+   "LanceFlammes/S_LanceFlammes_Allume_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Soundopolis - Foley Plus_Full/Lighter_Blue Flame_E_Light_Fienup_001.wav",
+  "desc": "allumage du lance-flammes",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Soundopolis - Foley Plus_Full/Lighter_Blue Flame_E_Light_Fienup_001.wav"
+  ]
+ },
+ {
+  "key": "LanceFlammes.Boucle",
+  "files": [
+   "LanceFlammes/S_LanceFlammes_Boucle_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.85,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #563138 « Foley_Object_Flame_Thrower_Loop_Stereo.wav » par Nox_Sound (CC0) https://freesound.org/people/Nox_Sound/sounds/563138/",
+  "desc": "jet de flamme (boucle)",
+  "fileSources": [
+   "Freesound #563138 « Foley_Object_Flame_Thrower_Loop_Stereo.wav » par Nox_Sound (CC0) https://freesound.org/people/Nox_Sound/sounds/563138/"
+  ]
+ },
+ {
+  "key": "LanceFlammes.Eteint",
+  "files": [
+   "LanceFlammes/S_LanceFlammes_Eteint_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.7,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Soundopolis - Foley Plus_Full/Lighter_Blue Flame_E_Light_Fienup_001.wav",
+  "desc": "extinction du lance-flammes",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Soundopolis - Foley Plus_Full/Lighter_Blue Flame_E_Light_Fienup_001.wav"
+  ]
+ },
+ {
+  "key": "Joueur.Douleur",
+  "files": [
+   "Joueur/S_Joueur_Douleur_00.wav",
+   "Joueur/S_Joueur_Douleur_01.wav",
+   "Joueur/S_Joueur_Douleur_02.wav",
+   "Joueur/S_Joueur_Douleur_03.wav",
+   "Joueur/S_Joueur_Douleur_04.wav"
+  ],
+  "soundClass": "Voix",
+  "attenuation": "Moyen",
+  "concurrency": "Voix",
+  "loop": false,
+  "volume": 0.7,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #667697 « Strong_Male_Grunt1(2).wav » par EvilOldScratch (CC0) https://freesound.org/people/EvilOldScratch/sounds/667697/ ; Freesound #413186 « male_hurt9.ogg » par micahlg (CC0) https://freesound.org/people/micahlg/sounds/413186/ ; Freesound #464486 « Male Grunting In Pain » par elynch0901 (CC0) https://freesound.org/people/elynch0901/sounds/464486/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits -  Screams & Shouts 2 - Humans/Male_Grunt-Shout_317.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits -  Screams & Shouts 2 - Humans/Male_Shout-of-Pain_132.wav",
+  "desc": "joueur blesse (souffle coupe)",
+  "fileSources": [
+   "Freesound #667697 « Strong_Male_Grunt1(2).wav » par EvilOldScratch (CC0) https://freesound.org/people/EvilOldScratch/sounds/667697/",
+   "Freesound #413186 « male_hurt9.ogg » par micahlg (CC0) https://freesound.org/people/micahlg/sounds/413186/",
+   "Freesound #464486 « Male Grunting In Pain » par elynch0901 (CC0) https://freesound.org/people/elynch0901/sounds/464486/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits -  Screams & Shouts 2 - Humans/Male_Grunt-Shout_317.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits -  Screams & Shouts 2 - Humans/Male_Shout-of-Pain_132.wav"
+  ]
+ },
+ {
+  "key": "Joueur.Mort",
+  "files": [
+   "Joueur/S_Joueur_Mort_00.wav",
+   "Joueur/S_Joueur_Mort_01.wav"
+  ],
+  "soundClass": "Voix",
+  "attenuation": "Moyen",
+  "concurrency": "Voix",
+  "loop": false,
+  "volume": 0.8,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio -  Human Vocalizations/voice_male_b_death_low_09.wav ; Freesound #554443 « Male Death Sound » par Blankened (CC0) https://freesound.org/people/Blankened/sounds/554443/",
+  "desc": "joueur a terre / mort",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio -  Human Vocalizations/voice_male_b_death_low_09.wav",
+   "Freesound #554443 « Male Death Sound » par Blankened (CC0) https://freesound.org/people/Blankened/sounds/554443/"
+  ]
+ },
+ {
+  "key": "Animal.Capybara.Idle",
+  "files": [
+   "Animal/S_Animal_Capybara_Idle_00.wav",
+   "Animal/S_Animal_Capybara_Idle_01.wav",
+   "Animal/S_Animal_Capybara_Idle_02.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #849980 « capybara » par %D0%9A%D0%B0%D0%BF%D1%8B%D0%B1%D0%B0%D1%80%D0%B0_12345 (CC0) https://freesound.org/people/%D0%9A%D0%B0%D0%BF%D1%8B%D0%B1%D0%B0%D1%80%D0%B0_12345/sounds/849980/",
+  "desc": "Capybara : cri Idle (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #849980 « capybara » par %D0%9A%D0%B0%D0%BF%D1%8B%D0%B1%D0%B0%D1%80%D0%B0_12345 (CC0) https://freesound.org/people/%D0%9A%D0%B0%D0%BF%D1%8B%D0%B1%D0%B0%D1%80%D0%B0_12345/sounds/849980/",
+   "Freesound #849980 « capybara » par %D0%9A%D0%B0%D0%BF%D1%8B%D0%B1%D0%B0%D1%80%D0%B0_12345 (CC0) https://freesound.org/people/%D0%9A%D0%B0%D0%BF%D1%8B%D0%B1%D0%B0%D1%80%D0%B0_12345/sounds/849980/",
+   "Freesound #849980 « capybara » par %D0%9A%D0%B0%D0%BF%D1%8B%D0%B1%D0%B0%D1%80%D0%B0_12345 (CC0) https://freesound.org/people/%D0%9A%D0%B0%D0%BF%D1%8B%D0%B1%D0%B0%D1%80%D0%B0_12345/sounds/849980/"
+  ]
+ },
+ {
+  "key": "Animal.Capybara.Alerte",
+  "files": [
+   "Animal/S_Animal_Capybara_Alerte_00.wav",
+   "Animal/S_Animal_Capybara_Alerte_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #815837 « Rodents - American Guinea Pig, Squealing, Close Perspective » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/815837/",
+  "desc": "Capybara : cri Alerte (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #815837 « Rodents - American Guinea Pig, Squealing, Close Perspective » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/815837/",
+   "Freesound #815837 « Rodents - American Guinea Pig, Squealing, Close Perspective » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/815837/"
+  ]
+ },
+ {
+  "key": "Animal.Capybara.Attaque",
+  "files": [
+   "Animal/S_Animal_Capybara_Attaque_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #815837 « Rodents - American Guinea Pig, Squealing, Close Perspective » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/815837/",
+  "desc": "Capybara : cri Attaque (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #815837 « Rodents - American Guinea Pig, Squealing, Close Perspective » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/815837/"
+  ]
+ },
+ {
+  "key": "Animal.Capybara.Douleur",
+  "files": [
+   "Animal/S_Animal_Capybara_Douleur_00.wav",
+   "Animal/S_Animal_Capybara_Douleur_01.wav",
+   "Animal/S_Animal_Capybara_Douleur_02.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #815837 « Rodents - American Guinea Pig, Squealing, Close Perspective » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/815837/",
+  "desc": "Capybara : cri Douleur (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #815837 « Rodents - American Guinea Pig, Squealing, Close Perspective » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/815837/",
+   "Freesound #815837 « Rodents - American Guinea Pig, Squealing, Close Perspective » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/815837/",
+   "Freesound #815837 « Rodents - American Guinea Pig, Squealing, Close Perspective » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/815837/"
+  ]
+ },
+ {
+  "key": "Animal.Capybara.Mort",
+  "files": [
+   "Animal/S_Animal_Capybara_Mort_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #815837 « Rodents - American Guinea Pig, Squealing, Close Perspective » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/815837/",
+  "desc": "Capybara : cri Mort (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #815837 « Rodents - American Guinea Pig, Squealing, Close Perspective » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/815837/"
+  ]
+ },
+ {
+  "key": "Animal.Peccary.Idle",
+  "files": [
+   "Animal/S_Animal_Peccary_Idle_00.wav",
+   "Animal/S_Animal_Peccary_Idle_01.wav",
+   "Animal/S_Animal_Peccary_Idle_02.wav",
+   "Animal/S_Animal_Peccary_Idle_03.wav",
+   "Animal/S_Animal_Peccary_Idle_04.wav",
+   "Animal/S_Animal_Peccary_Idle_05.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 01 Snort 01.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Articulated Sounds - Pig Farm Animal Groan/ANIMAL FARM Pig, Grunt, Breathe, Single, Isolated, 0.2m 02.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits - Collected Animals/Pig_Grunt_09.wav",
+  "desc": "Peccary : cri Idle (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 01 Snort 01.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 01 Snort 01.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 01 Snort 01.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Articulated Sounds - Pig Farm Animal Groan/ANIMAL FARM Pig, Grunt, Breathe, Single, Isolated, 0.2m 02.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits - Collected Animals/Pig_Grunt_09.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits - Collected Animals/Pig_Grunt_09.wav"
+  ]
+ },
+ {
+  "key": "Animal.Peccary.Alerte",
+  "files": [
+   "Animal/S_Animal_Peccary_Alerte_00.wav",
+   "Animal/S_Animal_Peccary_Alerte_01.wav",
+   "Animal/S_Animal_Peccary_Alerte_02.wav",
+   "Animal/S_Animal_Peccary_Alerte_03.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 02 Snort 12.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 02 Snort 18.wav",
+  "desc": "Peccary : cri Alerte (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 02 Snort 12.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 02 Snort 12.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 02 Snort 12.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 02 Snort 18.wav"
+  ]
+ },
+ {
+  "key": "Animal.Peccary.Attaque",
+  "files": [
+   "Animal/S_Animal_Peccary_Attaque_00.wav",
+   "Animal/S_Animal_Peccary_Attaque_01.wav",
+   "Animal/S_Animal_Peccary_Attaque_02.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 07 Squeal 08.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Articulated Sounds - Pig Farm Animal Groan/ANIMAL FARM Pig Groan 03, Martvili Georgia.wav",
+  "desc": "Peccary : cri Attaque (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 07 Squeal 08.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 07 Squeal 08.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Articulated Sounds - Pig Farm Animal Groan/ANIMAL FARM Pig Groan 03, Martvili Georgia.wav"
+  ]
+ },
+ {
+  "key": "Animal.Peccary.Douleur",
+  "files": [
+   "Animal/S_Animal_Peccary_Douleur_00.wav",
+   "Animal/S_Animal_Peccary_Douleur_01.wav",
+   "Animal/S_Animal_Peccary_Douleur_02.wav",
+   "Animal/S_Animal_Peccary_Douleur_03.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 07 Squeal 20.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Articulated Sounds - Pig Farm Animal Groan/ANIMAL FARM Pig, Baby, Scream, Shrill, City Street 01.wav",
+  "desc": "Peccary : cri Douleur (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 07 Squeal 20.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 07 Squeal 20.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 07 Squeal 20.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Articulated Sounds - Pig Farm Animal Groan/ANIMAL FARM Pig, Baby, Scream, Shrill, City Street 01.wav"
+  ]
+ },
+ {
+  "key": "Animal.Peccary.Mort",
+  "files": [
+   "Animal/S_Animal_Peccary_Mort_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 08 Squeal 03.wav",
+  "desc": "Peccary : cri Mort (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 08 Squeal 03.wav"
+  ]
+ },
+ {
+  "key": "Animal.Deer.Idle",
+  "files": [
+   "Animal/S_Animal_Deer_Idle_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #696776 « Deer_Bark_5_s » par ferventtorpor (CC0) https://freesound.org/people/ferventtorpor/sounds/696776/",
+  "desc": "Deer : cri Idle (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #696776 « Deer_Bark_5_s » par ferventtorpor (CC0) https://freesound.org/people/ferventtorpor/sounds/696776/"
+  ]
+ },
+ {
+  "key": "Animal.Deer.Alerte",
+  "files": [
+   "Animal/S_Animal_Deer_Alerte_00.wav",
+   "Animal/S_Animal_Deer_Alerte_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #696776 « Deer_Bark_5_s » par ferventtorpor (CC0) https://freesound.org/people/ferventtorpor/sounds/696776/",
+  "desc": "Deer : cri Alerte (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #696776 « Deer_Bark_5_s » par ferventtorpor (CC0) https://freesound.org/people/ferventtorpor/sounds/696776/",
+   "Freesound #696776 « Deer_Bark_5_s » par ferventtorpor (CC0) https://freesound.org/people/ferventtorpor/sounds/696776/"
+  ]
+ },
+ {
+  "key": "Animal.Deer.Attaque",
+  "files": [
+   "Animal/S_Animal_Deer_Attaque_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/goat_call_03.wav",
+  "desc": "Deer : cri Attaque (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/goat_call_03.wav"
+  ]
+ },
+ {
+  "key": "Animal.Deer.Douleur",
+  "files": [
+   "Animal/S_Animal_Deer_Douleur_00.wav",
+   "Animal/S_Animal_Deer_Douleur_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/goat_call_03.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/bear_pain_hurt_groan_01.wav",
+  "desc": "Deer : cri Douleur (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/goat_call_03.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/bear_pain_hurt_groan_01.wav"
+  ]
+ },
+ {
+  "key": "Animal.Deer.Mort",
+  "files": [
+   "Animal/S_Animal_Deer_Mort_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/bear_pain_hurt_groan_01.wav",
+  "desc": "Deer : cri Mort (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/bear_pain_hurt_groan_01.wav"
+  ]
+ },
+ {
+  "key": "Animal.Tapir.Idle",
+  "files": [
+   "Animal/S_Animal_Tapir_Idle_00.wav",
+   "Animal/S_Animal_Tapir_Idle_01.wav",
+   "Animal/S_Animal_Tapir_Idle_02.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits - Collected Animals/Seals_08.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Articulated Sounds - Pig Farm Animal Groan/ANIMAL FARM Pig, Grunt, Breathe, Single, Isolated, 0.2m 02.wav",
+  "desc": "Tapir : cri Idle (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits - Collected Animals/Seals_08.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits - Collected Animals/Seals_08.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Articulated Sounds - Pig Farm Animal Groan/ANIMAL FARM Pig, Grunt, Breathe, Single, Isolated, 0.2m 02.wav"
+  ]
+ },
+ {
+  "key": "Animal.Tapir.Alerte",
+  "files": [
+   "Animal/S_Animal_Tapir_Alerte_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits - Collected Animals/Seals_08.wav",
+  "desc": "Tapir : cri Alerte (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits - Collected Animals/Seals_08.wav"
+  ]
+ },
+ {
+  "key": "Animal.Tapir.Attaque",
+  "files": [
+   "Animal/S_Animal_Tapir_Attaque_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Articulated Sounds - Pig Farm Animal Groan/ANIMAL FARM Pig Groan 03, Martvili Georgia.wav",
+  "desc": "Tapir : cri Attaque (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Articulated Sounds - Pig Farm Animal Groan/ANIMAL FARM Pig Groan 03, Martvili Georgia.wav"
+  ]
+ },
+ {
+  "key": "Animal.Tapir.Douleur",
+  "files": [
+   "Animal/S_Animal_Tapir_Douleur_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/bear_pain_hurt_groan_01.wav",
+  "desc": "Tapir : cri Douleur (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/bear_pain_hurt_groan_01.wav"
+  ]
+ },
+ {
+  "key": "Animal.Tapir.Mort",
+  "files": [
+   "Animal/S_Animal_Tapir_Mort_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 08 Squeal 03.wav",
+  "desc": "Tapir : cri Mort (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Pig/EFX SD Pig 08 Squeal 03.wav"
+  ]
+ },
+ {
+  "key": "Animal.Caiman.Idle",
+  "files": [
+   "Animal/S_Animal_Caiman_Idle_00.wav",
+   "Animal/S_Animal_Caiman_Idle_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #511430 « Tiny Croc Chirp » par iwanPlays (CC0) https://freesound.org/people/iwanPlays/sounds/511430/",
+  "desc": "Caiman : cri Idle (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #511430 « Tiny Croc Chirp » par iwanPlays (CC0) https://freesound.org/people/iwanPlays/sounds/511430/",
+   "Freesound #511430 « Tiny Croc Chirp » par iwanPlays (CC0) https://freesound.org/people/iwanPlays/sounds/511430/"
+  ]
+ },
+ {
+  "key": "Animal.Caiman.Alerte",
+  "files": [
+   "Animal/S_Animal_Caiman_Alerte_00.wav",
+   "Animal/S_Animal_Caiman_Alerte_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/snake_hiss_03.wav ; Freesound #553374 « Snake Hiss » par xoiziox (CC0) https://freesound.org/people/xoiziox/sounds/553374/",
+  "desc": "Caiman : cri Alerte (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/snake_hiss_03.wav",
+   "Freesound #553374 « Snake Hiss » par xoiziox (CC0) https://freesound.org/people/xoiziox/sounds/553374/"
+  ]
+ },
+ {
+  "key": "Animal.Caiman.Attaque",
+  "files": [
+   "Animal/S_Animal_Caiman_Attaque_00.wav",
+   "Animal/S_Animal_Caiman_Attaque_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #734900 « Monster Guttural Growl, Dry » par DeqstersLab (CC0) https://freesound.org/people/DeqstersLab/sounds/734900/",
+  "desc": "Caiman : cri Attaque (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #734900 « Monster Guttural Growl, Dry » par DeqstersLab (CC0) https://freesound.org/people/DeqstersLab/sounds/734900/",
+   "Freesound #734900 « Monster Guttural Growl, Dry » par DeqstersLab (CC0) https://freesound.org/people/DeqstersLab/sounds/734900/"
+  ]
+ },
+ {
+  "key": "Animal.Caiman.Douleur",
+  "files": [
+   "Animal/S_Animal_Caiman_Douleur_00.wav",
+   "Animal/S_Animal_Caiman_Douleur_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #734900 « Monster Guttural Growl, Dry » par DeqstersLab (CC0) https://freesound.org/people/DeqstersLab/sounds/734900/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Audiomeals - Dark Creature Sounds/Dinosaur Growl 3_Mono.wav",
+  "desc": "Caiman : cri Douleur (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #734900 « Monster Guttural Growl, Dry » par DeqstersLab (CC0) https://freesound.org/people/DeqstersLab/sounds/734900/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Audiomeals - Dark Creature Sounds/Dinosaur Growl 3_Mono.wav"
+  ]
+ },
+ {
+  "key": "Animal.Caiman.Mort",
+  "files": [
+   "Animal/S_Animal_Caiman_Mort_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Audiomeals - Dark Creature Sounds/Dinosaur Growl 3_Mono.wav",
+  "desc": "Caiman : cri Mort (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Audiomeals - Dark Creature Sounds/Dinosaur Growl 3_Mono.wav"
+  ]
+ },
+ {
+  "key": "Animal.Jaguar.Idle",
+  "files": [
+   "Animal/S_Animal_Jaguar_Idle_00.wav",
+   "Animal/S_Animal_Jaguar_Idle_01.wav",
+   "Animal/S_Animal_Jaguar_Idle_02.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #536761 « Growl.ogg » par egomassive (CC0) https://freesound.org/people/egomassive/sounds/536761/ ; Freesound #676477 « Beast Breath » par NearTheAtmoshphere (CC0) https://freesound.org/people/NearTheAtmoshphere/sounds/676477/",
+  "desc": "Jaguar : cri Idle (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #536761 « Growl.ogg » par egomassive (CC0) https://freesound.org/people/egomassive/sounds/536761/",
+   "Freesound #536761 « Growl.ogg » par egomassive (CC0) https://freesound.org/people/egomassive/sounds/536761/",
+   "Freesound #676477 « Beast Breath » par NearTheAtmoshphere (CC0) https://freesound.org/people/NearTheAtmoshphere/sounds/676477/"
+  ]
+ },
+ {
+  "key": "Animal.Jaguar.Alerte",
+  "files": [
+   "Animal/S_Animal_Jaguar_Alerte_00.wav",
+   "Animal/S_Animal_Jaguar_Alerte_01.wav",
+   "Animal/S_Animal_Jaguar_Alerte_02.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #516829 « Lion Growl.wav » par LilMati (CC0) https://freesound.org/people/LilMati/sounds/516829/ ; Freesound #63668 « elaine-growl.wav » par Miselaineous (CC0) https://freesound.org/people/Miselaineous/sounds/63668/",
+  "desc": "Jaguar : cri Alerte (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #516829 « Lion Growl.wav » par LilMati (CC0) https://freesound.org/people/LilMati/sounds/516829/",
+   "Freesound #516829 « Lion Growl.wav » par LilMati (CC0) https://freesound.org/people/LilMati/sounds/516829/",
+   "Freesound #63668 « elaine-growl.wav » par Miselaineous (CC0) https://freesound.org/people/Miselaineous/sounds/63668/"
+  ]
+ },
+ {
+  "key": "Animal.Jaguar.Attaque",
+  "files": [
+   "Animal/S_Animal_Jaguar_Attaque_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #410343 « Roar.wav » par waxsocks (CC0) https://freesound.org/people/waxsocks/sounds/410343/",
+  "desc": "Jaguar : cri Attaque (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #410343 « Roar.wav » par waxsocks (CC0) https://freesound.org/people/waxsocks/sounds/410343/"
+  ]
+ },
+ {
+  "key": "Animal.Jaguar.Douleur",
+  "files": [
+   "Animal/S_Animal_Jaguar_Douleur_00.wav",
+   "Animal/S_Animal_Jaguar_Douleur_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/bear_pain_hurt_groan_01.wav ; Freesound #516829 « Lion Growl.wav » par LilMati (CC0) https://freesound.org/people/LilMati/sounds/516829/",
+  "desc": "Jaguar : cri Douleur (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/bear_pain_hurt_groan_01.wav",
+   "Freesound #516829 « Lion Growl.wav » par LilMati (CC0) https://freesound.org/people/LilMati/sounds/516829/"
+  ]
+ },
+ {
+  "key": "Animal.Jaguar.Mort",
+  "files": [
+   "Animal/S_Animal_Jaguar_Mort_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #410343 « Roar.wav » par waxsocks (CC0) https://freesound.org/people/waxsocks/sounds/410343/",
+  "desc": "Jaguar : cri Mort (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #410343 « Roar.wav » par waxsocks (CC0) https://freesound.org/people/waxsocks/sounds/410343/"
+  ]
+ },
+ {
+  "key": "Animal.Monkey.Idle",
+  "files": [
+   "Animal/S_Animal_Monkey_Idle_00.wav",
+   "Animal/S_Animal_Monkey_Idle_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "TresLoin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #812933 « Howler monkey howling in the evening jungle » par zachrau (CC0) https://freesound.org/people/zachrau/sounds/812933/",
+  "desc": "Monkey : cri Idle (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #812933 « Howler monkey howling in the evening jungle » par zachrau (CC0) https://freesound.org/people/zachrau/sounds/812933/",
+   "Freesound #812933 « Howler monkey howling in the evening jungle » par zachrau (CC0) https://freesound.org/people/zachrau/sounds/812933/"
+  ]
+ },
+ {
+  "key": "Animal.Monkey.Alerte",
+  "files": [
+   "Animal/S_Animal_Monkey_Alerte_00.wav",
+   "Animal/S_Animal_Monkey_Alerte_01.wav",
+   "Animal/S_Animal_Monkey_Alerte_02.wav",
+   "Animal/S_Animal_Monkey_Alerte_03.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "TresLoin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #833439 « monkey angry » par riippumattog (CC0) https://freesound.org/people/riippumattog/sounds/833439/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits - Collected Animals/Gibbons_02.wav",
+  "desc": "Monkey : cri Alerte (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #833439 « monkey angry » par riippumattog (CC0) https://freesound.org/people/riippumattog/sounds/833439/",
+   "Freesound #833439 « monkey angry » par riippumattog (CC0) https://freesound.org/people/riippumattog/sounds/833439/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits - Collected Animals/Gibbons_02.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits - Collected Animals/Gibbons_02.wav"
+  ]
+ },
+ {
+  "key": "Animal.Monkey.Attaque",
+  "files": [
+   "Animal/S_Animal_Monkey_Attaque_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "TresLoin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #332726 « screaming monkey or bird.wav » par sethlind (CC0) https://freesound.org/people/sethlind/sounds/332726/",
+  "desc": "Monkey : cri Attaque (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #332726 « screaming monkey or bird.wav » par sethlind (CC0) https://freesound.org/people/sethlind/sounds/332726/"
+  ]
+ },
+ {
+  "key": "Animal.Monkey.Douleur",
+  "files": [
+   "Animal/S_Animal_Monkey_Douleur_00.wav",
+   "Animal/S_Animal_Monkey_Douleur_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "TresLoin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #833439 « monkey angry » par riippumattog (CC0) https://freesound.org/people/riippumattog/sounds/833439/ ; Freesound #397054 « Gorillaschrei.wav » par J0ck0 (CC0) https://freesound.org/people/J0ck0/sounds/397054/",
+  "desc": "Monkey : cri Douleur (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #833439 « monkey angry » par riippumattog (CC0) https://freesound.org/people/riippumattog/sounds/833439/",
+   "Freesound #397054 « Gorillaschrei.wav » par J0ck0 (CC0) https://freesound.org/people/J0ck0/sounds/397054/"
+  ]
+ },
+ {
+  "key": "Animal.Monkey.Mort",
+  "files": [
+   "Animal/S_Animal_Monkey_Mort_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "TresLoin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #332726 « screaming monkey or bird.wav » par sethlind (CC0) https://freesound.org/people/sethlind/sounds/332726/",
+  "desc": "Monkey : cri Mort (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #332726 « screaming monkey or bird.wav » par sethlind (CC0) https://freesound.org/people/sethlind/sounds/332726/"
+  ]
+ },
+ {
+  "key": "Animal.Snake.Idle",
+  "files": [
+   "Animal/S_Animal_Snake_Idle_00.wav",
+   "Animal/S_Animal_Snake_Idle_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #252768 « angry snake hiss pass long<CsG>.mp3 » par csaszi (CC0) https://freesound.org/people/csaszi/sounds/252768/",
+  "desc": "Snake : cri Idle (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #252768 « angry snake hiss pass long<CsG>.mp3 » par csaszi (CC0) https://freesound.org/people/csaszi/sounds/252768/",
+   "Freesound #252768 « angry snake hiss pass long<CsG>.mp3 » par csaszi (CC0) https://freesound.org/people/csaszi/sounds/252768/"
+  ]
+ },
+ {
+  "key": "Animal.Snake.Alerte",
+  "files": [
+   "Animal/S_Animal_Snake_Alerte_00.wav",
+   "Animal/S_Animal_Snake_Alerte_01.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/snake_hiss_03.wav ; Freesound #540162 « Snake hissing.mp3 » par schreibsel (CC0) https://freesound.org/people/schreibsel/sounds/540162/",
+  "desc": "Snake : cri Alerte (synthese source-filtre)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Animal Sounds/snake_hiss_03.wav",
+   "Freesound #540162 « Snake hissing.mp3 » par schreibsel (CC0) https://freesound.org/people/schreibsel/sounds/540162/"
+  ]
+ },
+ {
+  "key": "Animal.Snake.Attaque",
+  "files": [
+   "Animal/S_Animal_Snake_Attaque_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #553374 « Snake Hiss » par xoiziox (CC0) https://freesound.org/people/xoiziox/sounds/553374/",
+  "desc": "Snake : cri Attaque (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #553374 « Snake Hiss » par xoiziox (CC0) https://freesound.org/people/xoiziox/sounds/553374/"
+  ]
+ },
+ {
+  "key": "Animal.Snake.Douleur",
+  "files": [
+   "Animal/S_Animal_Snake_Douleur_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #540162 « Snake hissing.mp3 » par schreibsel (CC0) https://freesound.org/people/schreibsel/sounds/540162/",
+  "desc": "Snake : cri Douleur (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #540162 « Snake hissing.mp3 » par schreibsel (CC0) https://freesound.org/people/schreibsel/sounds/540162/"
+  ]
+ },
+ {
+  "key": "Animal.Snake.Mort",
+  "files": [
+   "Animal/S_Animal_Snake_Mort_00.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.9,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "provisoire": false,
+  "source": "Freesound #252768 « angry snake hiss pass long<CsG>.mp3 » par csaszi (CC0) https://freesound.org/people/csaszi/sounds/252768/",
+  "desc": "Snake : cri Mort (synthese source-filtre)",
+  "fileSources": [
+   "Freesound #252768 « angry snake hiss pass long<CsG>.mp3 » par csaszi (CC0) https://freesound.org/people/csaszi/sounds/252768/"
+  ]
+ },
+ {
+  "key": "Animal.Ara",
+  "files": [
+   "Animal/S_Animal_Ara_00.wav",
+   "Animal/S_Animal_Ara_01.wav",
+   "Animal/S_Animal_Ara_02.wav",
+   "Animal/S_Animal_Ara_03.wav",
+   "Animal/S_Animal_Ara_04.wav",
+   "Animal/S_Animal_Ara_05.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Freesound #504988 « Macaw Parrot screaming in a park » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/504988/ ; Freesound #535815 « Black Cockatoo (Calyptorhynchus banksii) » par Breviceps (CC0) https://freesound.org/people/Breviceps/sounds/535815/",
+  "desc": "ara (cri rauque)",
+  "fileSources": [
+   "Freesound #504988 « Macaw Parrot screaming in a park » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/504988/",
+   "Freesound #504988 « Macaw Parrot screaming in a park » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/504988/",
+   "Freesound #504988 « Macaw Parrot screaming in a park » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/504988/",
+   "Freesound #504988 « Macaw Parrot screaming in a park » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/504988/",
+   "Freesound #535815 « Black Cockatoo (Calyptorhynchus banksii) » par Breviceps (CC0) https://freesound.org/people/Breviceps/sounds/535815/",
+   "Freesound #535815 « Black Cockatoo (Calyptorhynchus banksii) » par Breviceps (CC0) https://freesound.org/people/Breviceps/sounds/535815/"
+  ]
+ },
+ {
+  "key": "Animal.Toucan",
+  "files": [
+   "Animal/S_Animal_Toucan_00.wav",
+   "Animal/S_Animal_Toucan_01.wav",
+   "Animal/S_Animal_Toucan_02.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Freesound #845715 « Toucans - Keel-billed Toucan » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/845715/",
+  "desc": "toucan (croassements repetes)",
+  "fileSources": [
+   "Freesound #845715 « Toucans - Keel-billed Toucan » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/845715/",
+   "Freesound #845715 « Toucans - Keel-billed Toucan » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/845715/",
+   "Freesound #845715 « Toucans - Keel-billed Toucan » par TheKingOfGeeks360 (CC0) https://freesound.org/people/TheKingOfGeeks360/sounds/845715/"
+  ]
+ },
+ {
+  "key": "Animal.OiseauNuit",
+  "files": [
+   "Animal/S_Animal_OiseauNuit_00.wav",
+   "Animal/S_Animal_OiseauNuit_01.wav",
+   "Animal/S_Animal_OiseauNuit_02.wav"
+  ],
+  "soundClass": "Ambiance",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Freesound #735744 « Bird - Tawny owl, female » par Vrymaa (CC0) https://freesound.org/people/Vrymaa/sounds/735744/",
+  "desc": "oiseau de nuit (sifflement descendant, type ibijau)",
+  "fileSources": [
+   "Freesound #735744 « Bird - Tawny owl, female » par Vrymaa (CC0) https://freesound.org/people/Vrymaa/sounds/735744/",
+   "Freesound #735744 « Bird - Tawny owl, female » par Vrymaa (CC0) https://freesound.org/people/Vrymaa/sounds/735744/",
+   "Freesound #735744 « Bird - Tawny owl, female » par Vrymaa (CC0) https://freesound.org/people/Vrymaa/sounds/735744/"
+  ]
+ },
+ {
+  "key": "Mutant.Souffle",
+  "files": [
+   "Mutant/S_Mutant_Souffle_00.wav",
+   "Mutant/S_Mutant_Souffle_01.wav",
+   "Mutant/S_Mutant_Souffle_02.wav",
+   "Mutant/S_Mutant_Souffle_03.wav",
+   "Mutant/S_Mutant_Souffle_04.wav"
+  ],
+  "soundClass": "Voix",
+  "attenuation": "Moyen",
+  "concurrency": "Mutant",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.85,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Monster Sound FX Pack 1/Monster1_Breathing3.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Punch and Combat Sounds/voice_male_breathing_mask_loop_run_02.wav ; Freesound #483702 « Dog Heavy Breathing 1_1 » par Joao_Janz (CC0) https://freesound.org/people/Joao_Janz/sounds/483702/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Eiravaein Sound - Mouthy/Mouthy,growl,sustained,low,steady.wav",
+  "desc": "souffle humain rauque (inspiration/expiration)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Monster Sound FX Pack 1/Monster1_Breathing3.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Punch and Combat Sounds/voice_male_breathing_mask_loop_run_02.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Punch and Combat Sounds/voice_male_breathing_mask_loop_run_02.wav",
+   "Freesound #483702 « Dog Heavy Breathing 1_1 » par Joao_Janz (CC0) https://freesound.org/people/Joao_Janz/sounds/483702/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Eiravaein Sound - Mouthy/Mouthy,growl,sustained,low,steady.wav"
+  ]
+ },
+ {
+  "key": "Mutant.Chuchote",
+  "files": [
+   "Mutant/S_Mutant_Chuchote_00.wav",
+   "Mutant/S_Mutant_Chuchote_01.wav",
+   "Mutant/S_Mutant_Chuchote_02.wav",
+   "Mutant/S_Mutant_Chuchote_03.wav",
+   "Mutant/S_Mutant_Chuchote_04.wav"
+  ],
+  "soundClass": "Voix",
+  "attenuation": "Moyen",
+  "concurrency": "Mutant",
+  "loop": false,
+  "volume": 0.55,
+  "pitchMin": 0.8,
+  "pitchMax": 1.15,
+  "provisoire": false,
+  "source": "Freesound #489897 « Phantoms' Whispers » par NicknameLarry (CC0) https://freesound.org/people/NicknameLarry/sounds/489897/ ; Freesound #832743 « Whisper2 » par EvaMusik (CC0) https://freesound.org/people/EvaMusik/sounds/832743/ ; Freesound #851760 « Set Me upon your brow - Whispering Rough Latin » par JoelMcDaniel (CC0) https://freesound.org/people/JoelMcDaniel/sounds/851760/",
+  "desc": "chuchotements inintelligibles, morceaux inverses",
+  "fileSources": [
+   "Freesound #489897 « Phantoms' Whispers » par NicknameLarry (CC0) https://freesound.org/people/NicknameLarry/sounds/489897/",
+   "Freesound #489897 « Phantoms' Whispers » par NicknameLarry (CC0) https://freesound.org/people/NicknameLarry/sounds/489897/",
+   "Freesound #832743 « Whisper2 » par EvaMusik (CC0) https://freesound.org/people/EvaMusik/sounds/832743/",
+   "Freesound #851760 « Set Me upon your brow - Whispering Rough Latin » par JoelMcDaniel (CC0) https://freesound.org/people/JoelMcDaniel/sounds/851760/",
+   "Freesound #851760 « Set Me upon your brow - Whispering Rough Latin » par JoelMcDaniel (CC0) https://freesound.org/people/JoelMcDaniel/sounds/851760/"
+  ]
+ },
+ {
+  "key": "Mutant.Rire",
+  "files": [
+   "Mutant/S_Mutant_Rire_00.wav",
+   "Mutant/S_Mutant_Rire_01.wav",
+   "Mutant/S_Mutant_Rire_02.wav"
+  ],
+  "soundClass": "Voix",
+  "attenuation": "Moyen",
+  "concurrency": "Mutant",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.8,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Freesound #559977 « Creepy laugh » par starkvind (CC0) https://freesound.org/people/starkvind/sounds/559977/ ; Freesound #128913 « Weird Laugh.wav » par ecfike (CC0) https://freesound.org/people/ecfike/sounds/128913/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Audiomeals - Dark Creature Sounds/Talking Mutant 1_Mono.wav",
+  "desc": "rire etouffe, module en anneau",
+  "fileSources": [
+   "Freesound #559977 « Creepy laugh » par starkvind (CC0) https://freesound.org/people/starkvind/sounds/559977/",
+   "Freesound #128913 « Weird Laugh.wav » par ecfike (CC0) https://freesound.org/people/ecfike/sounds/128913/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Audiomeals - Dark Creature Sounds/Talking Mutant 1_Mono.wav"
+  ]
+ },
+ {
+  "key": "Mutant.Os",
+  "files": [
+   "Mutant/S_Mutant_Os_00.wav",
+   "Mutant/S_Mutant_Os_01.wav",
+   "Mutant/S_Mutant_Os_02.wav",
+   "Mutant/S_Mutant_Os_03.wav",
+   "Mutant/S_Mutant_Os_04.wav",
+   "Mutant/S_Mutant_Os_05.wav",
+   "Mutant/S_Mutant_Os_06.wav",
+   "Mutant/S_Mutant_Os_07.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Moyen",
+  "concurrency": "Mutant",
+  "loop": false,
+  "volume": 0.75,
+  "pitchMin": 0.85,
+  "pitchMax": 1.15,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Membrans - Bone Crackings Sound Pack 01/Bone Cracking 18.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Membrans - Bone Crackings Sound Pack 01/Bone Cracking 34.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - bone break wet juicy - hard - 2.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - bone break and flesh tear dry - soft - 5.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Justsoundeffects - Gore Mini Pack/GOREBone_Bone Breaks Celery 01_JSE_GMP.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Gore/EFX SD GORE Snap 05 C.M.wav",
+  "desc": "craquements d'os (articulations qui se deboitent)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Membrans - Bone Crackings Sound Pack 01/Bone Cracking 18.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Membrans - Bone Crackings Sound Pack 01/Bone Cracking 34.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - bone break wet juicy - hard - 2.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Timothy McHugh - Gorification [HD]/gore - bone break and flesh tear dry - soft - 5.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Justsoundeffects - Gore Mini Pack/GOREBone_Bone Breaks Celery 01_JSE_GMP.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Justsoundeffects - Gore Mini Pack/GOREBone_Bone Breaks Celery 01_JSE_GMP.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Justsoundeffects - Gore Mini Pack/GOREBone_Bone Breaks Celery 01_JSE_GMP.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Gore/EFX SD GORE Snap 05 C.M.wav"
+  ]
+ },
+ {
+  "key": "Mutant.Gargouille",
+  "files": [
+   "Mutant/S_Mutant_Gargouille_00.wav",
+   "Mutant/S_Mutant_Gargouille_01.wav",
+   "Mutant/S_Mutant_Gargouille_02.wav",
+   "Mutant/S_Mutant_Gargouille_03.wav"
+  ],
+  "soundClass": "Voix",
+  "attenuation": "Moyen",
+  "concurrency": "Mutant",
+  "loop": false,
+  "volume": 0.65,
+  "pitchMin": 0.85,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Freesound #826999 « Gurgling-Choking » par JadeW40 (CC0) https://freesound.org/people/JadeW40/sounds/826999/ ; Freesound #476437 « ThroatCutGurgle.mp3 » par shelbyshark (CC0) https://freesound.org/people/shelbyshark/sounds/476437/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Audiomeals - Dark Creature Sounds/Corroded Thorat_Mono.wav",
+  "desc": "gargouillis (gorge pleine de liquide)",
+  "fileSources": [
+   "Freesound #826999 « Gurgling-Choking » par JadeW40 (CC0) https://freesound.org/people/JadeW40/sounds/826999/",
+   "Freesound #826999 « Gurgling-Choking » par JadeW40 (CC0) https://freesound.org/people/JadeW40/sounds/826999/",
+   "Freesound #476437 « ThroatCutGurgle.mp3 » par shelbyshark (CC0) https://freesound.org/people/shelbyshark/sounds/476437/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Audiomeals - Dark Creature Sounds/Corroded Thorat_Mono.wav"
+  ]
+ },
+ {
+  "key": "Mutant.PasRapides",
+  "files": [
+   "Mutant/S_Mutant_PasRapides_00.wav",
+   "Mutant/S_Mutant_PasRapides_01.wav",
+   "Mutant/S_Mutant_PasRapides_02.wav",
+   "Mutant/S_Mutant_PasRapides_03.wav",
+   "Mutant/S_Mutant_PasRapides_04.wav",
+   "Mutant/S_Mutant_PasRapides_05.wav"
+  ],
+  "soundClass": "SFX",
+  "attenuation": "Pas",
+  "concurrency": "Pas",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.9,
+  "pitchMax": 1.15,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Bluezone - Forest Creature Sound Effects/Bluezone_BC0269_creature_wood_footstep_medium_004.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Visual - Footsteps on Leaves/FX3282 Running Leaves Foley Foosteps.wav",
+  "desc": "pas multiples rapides type tarentule (Entrelacs)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Bluezone - Forest Creature Sound Effects/Bluezone_BC0269_creature_wood_footstep_medium_004.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Visual - Footsteps on Leaves/FX3282 Running Leaves Foley Foosteps.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Visual - Footsteps on Leaves/FX3282 Running Leaves Foley Foosteps.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Visual - Footsteps on Leaves/FX3282 Running Leaves Foley Foosteps.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Visual - Footsteps on Leaves/FX3282 Running Leaves Foley Foosteps.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Visual - Footsteps on Leaves/FX3282 Running Leaves Foley Foosteps.wav"
+  ]
+ },
+ {
+  "key": "Mutant.Alerte",
+  "files": [
+   "Mutant/S_Mutant_Alerte_00.wav",
+   "Mutant/S_Mutant_Alerte_01.wav",
+   "Mutant/S_Mutant_Alerte_02.wav",
+   "Mutant/S_Mutant_Alerte_03.wav",
+   "Mutant/S_Mutant_Alerte_04.wav"
+  ],
+  "soundClass": "Voix",
+  "attenuation": "Loin",
+  "concurrency": "Mutant",
+  "loop": false,
+  "volume": 0.75,
+  "pitchMin": 0.85,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Rage Monster 13 B.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Great - Orc Creature Library/surprise_2.WAV ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Monster Sound FX Pack 1/Monster4_Call2.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Monster Sound FX Pack 2/MonsterPack2_Monster10_Call09.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits -  Screams & Shouts 2 - Monsters/Monster_Roar_Growl_164.wav",
+  "desc": "halètement etrangle qui monte (alerte)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Rage Monster 13 B.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Great - Orc Creature Library/surprise_2.WAV",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Monster Sound FX Pack 1/Monster4_Call2.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Monster Sound FX Pack 2/MonsterPack2_Monster10_Call09.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits -  Screams & Shouts 2 - Monsters/Monster_Roar_Growl_164.wav"
+  ]
+ },
+ {
+  "key": "Mutant.Attaque",
+  "files": [
+   "Mutant/S_Mutant_Attaque_00.wav",
+   "Mutant/S_Mutant_Attaque_01.wav",
+   "Mutant/S_Mutant_Attaque_02.wav",
+   "Mutant/S_Mutant_Attaque_03.wav",
+   "Mutant/S_Mutant_Attaque_04.wav",
+   "Mutant/S_Mutant_Attaque_05.wav",
+   "Mutant/S_Mutant_Attaque_06.wav"
+  ],
+  "soundClass": "Voix",
+  "attenuation": "Moyen",
+  "concurrency": "Mutant",
+  "loop": false,
+  "volume": 0.8,
+  "pitchMin": 0.85,
+  "pitchMax": 1.1,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Great - Orc Creature Library/attack_7.WAV ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Monster Sound FX Pack 2/MonsterPack2_Monster06_Attack13.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Aggressive Zombie 02 C.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Aggressive Zombie 32 C.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Troll Monster Vocalizations/troll_monster_taunt_03.wav",
+  "desc": "expiration rageuse, grognement humain",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Great - Orc Creature Library/attack_7.WAV",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Monster Sound FX Pack 2/MonsterPack2_Monster06_Attack13.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Aggressive Zombie 02 C.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Aggressive Zombie 02 C.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Aggressive Zombie 32 C.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Aggressive Zombie 32 C.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Troll Monster Vocalizations/troll_monster_taunt_03.wav"
+  ]
+ },
+ {
+  "key": "Mutant.Douleur",
+  "files": [
+   "Mutant/S_Mutant_Douleur_00.wav",
+   "Mutant/S_Mutant_Douleur_01.wav",
+   "Mutant/S_Mutant_Douleur_02.wav",
+   "Mutant/S_Mutant_Douleur_03.wav"
+  ],
+  "soundClass": "Voix",
+  "attenuation": "Moyen",
+  "concurrency": "Mutant",
+  "loop": false,
+  "volume": 0.75,
+  "pitchMin": 0.85,
+  "pitchMax": 1.15,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Great - Orc Creature Library/hit_injured_5.WAV ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Troll Monster Vocalizations/troll_monster_hurt_pain_01.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits -  Screams & Shouts 2 - Monsters/Monster_Struggle_Grunt_240.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Great - Orc Creature Library/pain_scream_5.WAV",
+  "desc": "gemissement aigu chevrotant (inverse en partie)",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Great - Orc Creature Library/hit_injured_5.WAV",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Troll Monster Vocalizations/troll_monster_hurt_pain_01.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits -  Screams & Shouts 2 - Monsters/Monster_Struggle_Grunt_240.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Great - Orc Creature Library/pain_scream_5.WAV"
+  ]
+ },
+ {
+  "key": "Mutant.Mort",
+  "files": [
+   "Mutant/S_Mutant_Mort_00.wav",
+   "Mutant/S_Mutant_Mort_01.wav",
+   "Mutant/S_Mutant_Mort_02.wav",
+   "Mutant/S_Mutant_Mort_03.wav"
+  ],
+  "soundClass": "Voix",
+  "attenuation": "Moyen",
+  "concurrency": "Mutant",
+  "loop": false,
+  "volume": 0.8,
+  "pitchMin": 0.9,
+  "pitchMax": 1.05,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Troll Monster Vocalizations/troll_monster_death_01.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Monster Sound FX Pack 1/Monster9_Death10.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Monster Sound FX Pack 2/MonsterPack2_Monster09_Death02.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits -  Screams & Shouts 2 - Monsters/Monster_Pain_Death_121.wav",
+  "desc": "rale long et gargouillant",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Gamemaster Audio - Troll Monster Vocalizations/troll_monster_death_01.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Monster Sound FX Pack 1/Monster9_Death10.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : David Dumais Audio - Monster Sound FX Pack 2/MonsterPack2_Monster09_Death02.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : SoundBits -  Screams & Shouts 2 - Monsters/Monster_Pain_Death_121.wav"
+  ]
+ },
+ {
+  "key": "Mutant.Granulaire",
+  "files": [
+   "Mutant/S_Mutant_Granulaire_00.wav",
+   "Mutant/S_Mutant_Granulaire_01.wav",
+   "Mutant/S_Mutant_Granulaire_02.wav",
+   "Mutant/S_Mutant_Granulaire_03.wav",
+   "Mutant/S_Mutant_Granulaire_04.wav"
+  ],
+  "soundClass": "Voix",
+  "attenuation": "Moyen",
+  "concurrency": "Mutant",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 0.8,
+  "pitchMax": 1.0,
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Monster Voices 11 A.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Female Ragging Creature 03 A.wav",
+  "desc": "nappe de voix hachees (granulaire), pour les groupes et la memoire de la foret",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Monster Voices 11 A.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Monster Voices 11 A.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Monster Voices 11 A.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Female Ragging Creature 03 A.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Coll Anderson - Monster Zombie Vocal/EFX SD Female Ragging Creature 03 A.wav"
+  ]
+ },
+ {
+  "key": "Mus.Decouverte",
+  "files": [
+   "Mus/S_Mus_Decouverte_00.wav",
+   "Mus/S_Mus_Decouverte_01.wav"
+  ],
+  "soundClass": "Musique",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Kenney jingles_PIZZI02.ogg (CC0) https://kenney.nl/assets/music-jingles ; Kenney jingles_PIZZI05.ogg (CC0) https://kenney.nl/assets/music-jingles",
+  "desc": "stinger decouverte d'un lieu (arpege marimba + nappe)",
+  "fileSources": [
+   "Kenney jingles_PIZZI02.ogg (CC0) https://kenney.nl/assets/music-jingles",
+   "Kenney jingles_PIZZI05.ogg (CC0) https://kenney.nl/assets/music-jingles"
+  ]
+ },
+ {
+  "key": "Mus.Danger",
+  "files": [
+   "Mus/S_Mus_Danger_00.wav",
+   "Mus/S_Mus_Danger_01.wav"
+  ],
+  "soundClass": "Musique",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #714563 « Bewitched - Cursed Dark Magic Stinger » par LilMati (CC0) https://freesound.org/people/LilMati/sounds/714563/ ; Freesound #440413 « Morph transforms sound effect 9.wav » par AudioPapkin (CC0) https://freesound.org/people/AudioPapkin/sounds/440413/",
+  "desc": "stinger danger proche (cluster grave qui enfle)",
+  "fileSources": [
+   "Freesound #714563 « Bewitched - Cursed Dark Magic Stinger » par LilMati (CC0) https://freesound.org/people/LilMati/sounds/714563/",
+   "Freesound #440413 « Morph transforms sound effect 9.wav » par AudioPapkin (CC0) https://freesound.org/people/AudioPapkin/sounds/440413/"
+  ]
+ },
+ {
+  "key": "Mus.Combat",
+  "files": [
+   "Mus/S_Mus_Combat_00.wav"
+  ],
+  "soundClass": "Musique",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.55,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #878033 « cinematic_drum_loop_construction_elements_140 » par harrisonlace (CC0) https://freesound.org/people/harrisonlace/sounds/878033/",
+  "desc": "boucle de combat (percussions, ostinato grave), 8 mesures a 100 bpm",
+  "fileSources": [
+   "Freesound #878033 « cinematic_drum_loop_construction_elements_140 » par harrisonlace (CC0) https://freesound.org/people/harrisonlace/sounds/878033/"
+  ]
+ },
+ {
+  "key": "Mus.Tension",
+  "files": [
+   "Mus/S_Mus_Tension_00.wav"
+  ],
+  "soundClass": "Musique",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.45,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #560618 « Dark Ghost House » par szegvari (CC0) https://freesound.org/people/szegvari/sounds/560618/",
+  "desc": "nappe de tension (intensite basse), battements lents",
+  "fileSources": [
+   "Freesound #560618 « Dark Ghost House » par szegvari (CC0) https://freesound.org/people/szegvari/sounds/560618/"
+  ]
+ },
+ {
+  "key": "Mus.Mort",
+  "files": [
+   "Mus/S_Mus_Mort_00.wav"
+  ],
+  "soundClass": "Musique",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Freesound #879280 « Dramatic Piano Sting » par Qvantor (CC0) https://freesound.org/people/Qvantor/sounds/879280/",
+  "desc": "stinger mort (nappe mineure descendante)",
+  "fileSources": [
+   "Freesound #879280 « Dramatic Piano Sting » par Qvantor (CC0) https://freesound.org/people/Qvantor/sounds/879280/"
+  ]
+ },
+ {
+  "key": "Mus.Construit",
+  "files": [
+   "Mus/S_Mus_Construit_00.wav",
+   "Mus/S_Mus_Construit_01.wav",
+   "Mus/S_Mus_Construit_02.wav"
+  ],
+  "soundClass": "Musique",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": false,
+  "volume": 0.5,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "provisoire": false,
+  "source": "Kenney jingles_PIZZI00.ogg (CC0) https://kenney.nl/assets/music-jingles ; Kenney jingles_PIZZI01.ogg (CC0) https://kenney.nl/assets/music-jingles ; Kenney jingles_PIZZI03.ogg (CC0) https://kenney.nl/assets/music-jingles",
+  "desc": "stinger construction terminee (accord marimba)",
+  "fileSources": [
+   "Kenney jingles_PIZZI00.ogg (CC0) https://kenney.nl/assets/music-jingles",
+   "Kenney jingles_PIZZI01.ogg (CC0) https://kenney.nl/assets/music-jingles",
+   "Kenney jingles_PIZZI03.ogg (CC0) https://kenney.nl/assets/music-jingles"
+  ]
+ },
+ {
+  "key": "Amb.Mer",
+  "files": [
+   "Amb/S_Amb_Mer_00.wav"
+  ],
+  "provisoire": false,
+  "source": "Freesound #868988 « Distant Waves in the forest - Rorota Trail, French Guiana » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/868988/",
+  "soundClass": "Ambiance",
+  "attenuation": "",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.5,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "desc": "ressac lointain a travers la foret (bord de l'ile)",
+  "fileSources": [
+   "Freesound #868988 « Distant Waves in the forest - Rorota Trail, French Guiana » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/868988/"
+  ]
+ },
+ {
+  "key": "Amb.Rapides",
+  "files": [
+   "Amb/S_Amb_Rapides_00.wav"
+  ],
+  "provisoire": false,
+  "source": "Rain Forest Pack (Kaizen Digital Interactive, Fab, licence Fab Standard, achat du 8 dec. 2026) : A_JungleSmallRapids.uasset",
+  "soundClass": "Ambiance",
+  "attenuation": "Riviere",
+  "concurrency": "",
+  "loop": true,
+  "volume": 0.8,
+  "pitchMin": 1,
+  "pitchMax": 1,
+  "desc": "petits rapides (bassin de la cascade, gues)",
+  "fileSources": [
+   "Rain Forest Pack (Kaizen Digital Interactive, Fab, licence Fab Standard, achat du 8 dec. 2026) : A_JungleSmallRapids.uasset"
+  ]
+ },
+ {
+  "key": "Amb.Grenouille",
+  "files": [
+   "Amb/S_Amb_Grenouille_00.wav",
+   "Amb/S_Amb_Grenouille_01.wav",
+   "Amb/S_Amb_Grenouille_02.wav",
+   "Amb/S_Amb_Grenouille_03.wav",
+   "Amb/S_Amb_Grenouille_04.wav",
+   "Amb/S_Amb_Grenouille_05.wav",
+   "Amb/S_Amb_Grenouille_06.wav",
+   "Amb/S_Amb_Grenouille_07.wav"
+  ],
+  "provisoire": false,
+  "source": "Freesound #868987 « Night Frogs and Crickets - Rorota Trail, French Guiana » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/868987/",
+  "soundClass": "Ambiance",
+  "attenuation": "Loin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.45,
+  "pitchMin": 0.92,
+  "pitchMax": 1.08,
+  "desc": "grenouille ou insecte de nuit ponctuel, autour du joueur",
+  "fileSources": [
+   "Freesound #868987 « Night Frogs and Crickets - Rorota Trail, French Guiana » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/868987/",
+   "Freesound #868987 « Night Frogs and Crickets - Rorota Trail, French Guiana » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/868987/",
+   "Freesound #868987 « Night Frogs and Crickets - Rorota Trail, French Guiana » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/868987/",
+   "Freesound #868987 « Night Frogs and Crickets - Rorota Trail, French Guiana » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/868987/",
+   "Freesound #868987 « Night Frogs and Crickets - Rorota Trail, French Guiana » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/868987/",
+   "Freesound #868987 « Night Frogs and Crickets - Rorota Trail, French Guiana » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/868987/",
+   "Freesound #868987 « Night Frogs and Crickets - Rorota Trail, French Guiana » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/868987/",
+   "Freesound #868987 « Night Frogs and Crickets - Rorota Trail, French Guiana » par felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/868987/"
+  ]
+ },
+ {
+  "key": "Amb.Craquement",
+  "files": [
+   "Amb/S_Amb_Craquement_00.wav",
+   "Amb/S_Amb_Craquement_01.wav",
+   "Amb/S_Amb_Craquement_02.wav",
+   "Amb/S_Amb_Craquement_03.wav",
+   "Amb/S_Amb_Craquement_04.wav",
+   "Amb/S_Amb_Craquement_05.wav"
+  ],
+  "provisoire": false,
+  "source": "Freesound #670300 « tree cut down.wav » par bruno.auzet (CC0) https://freesound.org/people/bruno.auzet/sounds/670300/",
+  "soundClass": "Ambiance",
+  "attenuation": "Moyen",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.4,
+  "pitchMin": 0.85,
+  "pitchMax": 1.15,
+  "desc": "branche qui craque dans le sous-bois",
+  "fileSources": [
+   "Freesound #670300 « tree cut down.wav » par bruno.auzet (CC0) https://freesound.org/people/bruno.auzet/sounds/670300/",
+   "Freesound #670300 « tree cut down.wav » par bruno.auzet (CC0) https://freesound.org/people/bruno.auzet/sounds/670300/",
+   "Freesound #670300 « tree cut down.wav » par bruno.auzet (CC0) https://freesound.org/people/bruno.auzet/sounds/670300/",
+   "Freesound #670300 « tree cut down.wav » par bruno.auzet (CC0) https://freesound.org/people/bruno.auzet/sounds/670300/",
+   "Freesound #670300 « tree cut down.wav » par bruno.auzet (CC0) https://freesound.org/people/bruno.auzet/sounds/670300/",
+   "Freesound #670300 « tree cut down.wav » par bruno.auzet (CC0) https://freesound.org/people/bruno.auzet/sounds/670300/"
+  ]
+ },
+ {
+  "key": "Amb.SingeLointain",
+  "files": [
+   "Amb/S_Amb_SingeLointain_00.wav",
+   "Amb/S_Amb_SingeLointain_01.wav",
+   "Amb/S_Amb_SingeLointain_02.wav"
+  ],
+  "provisoire": false,
+  "source": "Freesound #812933 « Howler monkey howling in the evening jungle » par zachrau (CC0) https://freesound.org/people/zachrau/sounds/812933/",
+  "soundClass": "Ambiance",
+  "attenuation": "TresLoin",
+  "concurrency": "Animal",
+  "loop": false,
+  "volume": 0.55,
+  "pitchMin": 0.95,
+  "pitchMax": 1.05,
+  "desc": "singes hurleurs au loin (aube et soir)",
+  "fileSources": [
+   "Freesound #812933 « Howler monkey howling in the evening jungle » par zachrau (CC0) https://freesound.org/people/zachrau/sounds/812933/",
+   "Freesound #812933 « Howler monkey howling in the evening jungle » par zachrau (CC0) https://freesound.org/people/zachrau/sounds/812933/",
+   "Freesound #812933 « Howler monkey howling in the evening jungle » par zachrau (CC0) https://freesound.org/people/zachrau/sounds/812933/"
+  ]
+ },
+ {
+  "key": "Veg.Feuillage",
+  "files": [
+   "Veg/S_Veg_Feuillage_00.wav",
+   "Veg/S_Veg_Feuillage_01.wav",
+   "Veg/S_Veg_Feuillage_02.wav",
+   "Veg/S_Veg_Feuillage_03.wav",
+   "Veg/S_Veg_Feuillage_04.wav",
+   "Veg/S_Veg_Feuillage_05.wav",
+   "Veg/S_Veg_Feuillage_06.wav",
+   "Veg/S_Veg_Feuillage_07.wav",
+   "Veg/S_Veg_Feuillage_08.wav",
+   "Veg/S_Veg_Feuillage_09.wav"
+  ],
+  "provisoire": false,
+  "source": "Freesound #178615 « The Rustle of a Bush » par Montacue (CC0) https://freesound.org/people/Montacue/sounds/178615/ ; Freesound #825425 « dry bush 04 » par _sinny_ (CC0) https://freesound.org/people/_sinny_/sounds/825425/ ; Freesound #489915 « CrushingLeaves04 » par falcospizaetus (CC0) https://freesound.org/people/falcospizaetus/sounds/489915/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Forest Textures/Bluezone_BC0279_forest_tree_branch_leaf_foliage_impact_short_012.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Visual - Footsteps on Leaves/FX3300 Slow Shuffling 2 Leaves Foley Footsteps.wav ; Freesound #540278 « tree shake.wav » par zepurple (CC0) https://freesound.org/people/zepurple/sounds/540278/",
+  "soundClass": "SFX",
+  "attenuation": "Pas",
+  "concurrency": "Pas",
+  "loop": false,
+  "volume": 0.7,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "desc": "on traverse un buisson, des fougeres ou des palmes",
+  "fileSources": [
+   "Freesound #178615 « The Rustle of a Bush » par Montacue (CC0) https://freesound.org/people/Montacue/sounds/178615/",
+   "Freesound #825425 « dry bush 04 » par _sinny_ (CC0) https://freesound.org/people/_sinny_/sounds/825425/",
+   "Freesound #489915 « CrushingLeaves04 » par falcospizaetus (CC0) https://freesound.org/people/falcospizaetus/sounds/489915/",
+   "Freesound #489915 « CrushingLeaves04 » par falcospizaetus (CC0) https://freesound.org/people/falcospizaetus/sounds/489915/",
+   "Freesound #489915 « CrushingLeaves04 » par falcospizaetus (CC0) https://freesound.org/people/falcospizaetus/sounds/489915/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Forest Textures/Bluezone_BC0279_forest_tree_branch_leaf_foliage_impact_short_012.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Visual - Footsteps on Leaves/FX3300 Slow Shuffling 2 Leaves Foley Footsteps.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Visual - Footsteps on Leaves/FX3300 Slow Shuffling 2 Leaves Foley Footsteps.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sounds Visual - Footsteps on Leaves/FX3300 Slow Shuffling 2 Leaves Foley Footsteps.wav",
+   "Freesound #540278 « tree shake.wav » par zepurple (CC0) https://freesound.org/people/zepurple/sounds/540278/"
+  ]
+ },
+ {
+  "key": "Veg.Herbe",
+  "files": [
+   "Veg/S_Veg_Herbe_00.wav",
+   "Veg/S_Veg_Herbe_01.wav",
+   "Veg/S_Veg_Herbe_02.wav",
+   "Veg/S_Veg_Herbe_03.wav",
+   "Veg/S_Veg_Herbe_04.wav",
+   "Veg/S_Veg_Herbe_05.wav",
+   "Veg/S_Veg_Herbe_06.wav",
+   "Veg/S_Veg_Herbe_07.wav",
+   "Veg/S_Veg_Herbe_08.wav"
+  ],
+  "provisoire": false,
+  "source": "Freesound #559082 « Foley_Movement_High_Grass_Mono.wav » par Nox_Sound (CC0) https://freesound.org/people/Nox_Sound/sounds/559082/ ; Freesound #411148 « running in grass » par EvanSki (CC0) https://freesound.org/people/EvanSki/sounds/411148/ ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - STEPS Dry Grass & Shrubs/PM_SDGS_213 Footstep Step Dry Grass Skid Drag.wav",
+  "soundClass": "SFX",
+  "attenuation": "Pas",
+  "concurrency": "Pas",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "desc": "on traverse de hautes herbes",
+  "fileSources": [
+   "Freesound #559082 « Foley_Movement_High_Grass_Mono.wav » par Nox_Sound (CC0) https://freesound.org/people/Nox_Sound/sounds/559082/",
+   "Freesound #559082 « Foley_Movement_High_Grass_Mono.wav » par Nox_Sound (CC0) https://freesound.org/people/Nox_Sound/sounds/559082/",
+   "Freesound #559082 « Foley_Movement_High_Grass_Mono.wav » par Nox_Sound (CC0) https://freesound.org/people/Nox_Sound/sounds/559082/",
+   "Freesound #559082 « Foley_Movement_High_Grass_Mono.wav » par Nox_Sound (CC0) https://freesound.org/people/Nox_Sound/sounds/559082/",
+   "Freesound #559082 « Foley_Movement_High_Grass_Mono.wav » par Nox_Sound (CC0) https://freesound.org/people/Nox_Sound/sounds/559082/",
+   "Freesound #411148 « running in grass » par EvanSki (CC0) https://freesound.org/people/EvanSki/sounds/411148/",
+   "Freesound #411148 « running in grass » par EvanSki (CC0) https://freesound.org/people/EvanSki/sounds/411148/",
+   "Freesound #411148 « running in grass » par EvanSki (CC0) https://freesound.org/people/EvanSki/sounds/411148/",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : PMSFX - STEPS Dry Grass & Shrubs/PM_SDGS_213 Footstep Step Dry Grass Skid Drag.wav"
+  ]
+ },
+ {
+  "key": "Veg.Branches",
+  "files": [
+   "Veg/S_Veg_Branches_00.wav",
+   "Veg/S_Veg_Branches_01.wav",
+   "Veg/S_Veg_Branches_02.wav",
+   "Veg/S_Veg_Branches_03.wav"
+  ],
+  "provisoire": false,
+  "source": "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sonic Bat - Videogame Foley Essentials Vol. II/SBvfe2_Dry Tree Branches Contact 024.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Forest Textures/Bluezone_BC0279_forest_tree_branch_texture_1_004.wav ; Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODFric_Scrapes09_InMotionAudio_Wood.wav",
+  "soundClass": "SFX",
+  "attenuation": "Pas",
+  "concurrency": "Pas",
+  "loop": false,
+  "volume": 0.6,
+  "pitchMin": 0.9,
+  "pitchMax": 1.1,
+  "desc": "des branches basses frottent et fouettent",
+  "fileSources": [
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sonic Bat - Videogame Foley Essentials Vol. II/SBvfe2_Dry Tree Branches Contact 024.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : Sonic Bat - Videogame Foley Essentials Vol. II/SBvfe2_Dry Tree Branches Contact 024.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : BluezoneCorp - Forest Textures/Bluezone_BC0279_forest_tree_branch_texture_1_004.wav",
+   "Sonniss #GameAudioGDC (gratuit, licence Sonniss GDC Bundle) : InMotionAudio - Wood/WOODFric_Scrapes09_InMotionAudio_Wood.wav"
+  ]
+ }
+]

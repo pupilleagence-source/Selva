@@ -1,0 +1,6 @@
+# sorties regenerees (relief_zones.py, apercu_zones.py)
+*.r16
+apercu_*.png
+zones_relief.json
+__pycache__/
+fiche_*.json

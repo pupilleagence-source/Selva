@@ -1,0 +1,64 @@
+# Selva - fichiers générés par Unreal / Visual Studio, à ne pas versionner.
+
+# Dossiers générés par le moteur
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+!Build/**/*.ico
+.vsconfig
+
+# Plugins de projet : seuls les sources sont versionnés
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.user
+*.code-workspace
+
+# Fichiers compilés
+*.pdb
+*.obj
+*.o
+*.lib
+*.dll
+*.exe
+*.app
+*.ipa
+*.pch
+*.ilk
+
+# Divers
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Sons de synthese : regeneres par Tools/Sons/gen_sons.py (graine fixe) ; les assets importes sont dans Content/Audio
+SourceAudio/Sons/
+SourceAudio/Telechargements/
+
+# Dossier de dépôt des sons : seuls la notice et le lanceur sont versionnés
+ImportSons/*
+!ImportSons/LISEZMOI.txt
+!ImportSons/ImporterSons.bat
+Tools/Sons/__pycache__/
+
+# Pack payant (Rain Forest Pack, licence de Hugo) : jamais dans le depot
+Content/RainforestPack/
+
+# Outil ImportModeles : seuls le mode d emploi et les lanceurs sont versionnes (les fichiers deposes restent locaux)
+ImportModeles/*
+!ImportModeles/LISEZMOI.txt
+!ImportModeles/*.bat

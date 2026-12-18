@@ -1,0 +1,2127 @@
+﻿LISTE DES SONS DE SELVA — besoins complets (version 1, 2026-12-08)
+==============================================================================
+Format de chaque ligne : CODE | son | précision | nb de fichiers (variantes) | spatialisation | priorité
+Priorités : P1 = indispensable pour le prototype jouable, P2 = version complète, P3 = plus tard / si le contenu est ajouté.
+Spatialisation : 2D = joué « dans la tête » (ambiances, interface, musique), 3D = placé dans le monde avec atténuation.
+Les variantes évitent la répétition : le jeu tire au hasard en évitant les dernières jouées, avec un léger écart de volume et de hauteur.
+
+TOTAL : 2010 sons différents, 10267 fichiers en comptant les variantes.
+
+RÉCAPITULATIF PAR CATÉGORIE
+  AMB   Ambiances de fond (lits en boucle, stéréo, 1 à 3 min)                         93 sons    199 fichiers  (dont P1 : 68)
+  AMB1  Ambiance : sons ponctuels autour du joueur (one-shots 3D aléatoires)          40 sons    381 fichiers  (dont P1 : 381)
+  MET   Météo                                                                         73 sons    198 fichiers  (dont P1 : 125)
+  EAU   Eau (émetteurs placés et interactions)                                        38 sons    181 fichiers  (dont P1 : 179)
+  PAS   Pas du joueur et des personnages humains (par surface)                       214 sons   1284 fichiers  (dont P1 : 414)
+  FOL   Feuillages et interaction avec la végétation                                  41 sons    284 fichiers  (dont P1 : 284)
+  COR   Foley du corps et de l'équipement                                             18 sons     95 fichiers  (dont P1 : 0)
+  VOIX  Voix des 4 personnages (Elio, Allan, Leny, Ronnie) — enregistrées par les amis  257 sons   1054 fichiers  (dont P1 : 544)
+  ARB   Arbres, bois et récolte                                                       84 sons    423 fichiers  (dont P1 : 362)
+  CON   Construction (plans, dépôts, structures)                                      95 sons    383 fichiers  (dont P1 : 251)
+  SUR   Feu, cuisine, besoins de survie, soins                                        58 sons    228 fichiers  (dont P1 : 181)
+  INV   Sac, inventaire, fabrication, objets                                          82 sons    328 fichiers  (dont P1 : 208)
+  MEL   Combat au corps à corps                                                      139 sons    767 fichiers  (dont P1 : 346)
+  GORE  Impacts, sang et gore                                                         19 sons    113 fichiers  (dont P1 : 113)
+  ARM   Armes à feu et armes à distance                                              140 sons    657 fichiers  (dont P1 : 479)
+  ANI   Animaux sauvages                                                             143 sons    882 fichiers  (dont P1 : 444)
+  MUT   Mutants (voix humaines déformées, pas de rugissements)                       256 sons   1707 fichiers  (dont P1 : 631)
+  BRU   Clan des Brûlés (langue inventée)                                             92 sons    606 fichiers  (dont P1 : 0)
+  LIEU  Lieux, mécanismes et objets du monde                                          64 sons    272 fichiers  (dont P1 : 0)
+  MUS   Musique                                                                       30 sons    131 fichiers  (dont P1 : 57)
+  UI    Interface et coop                                                             34 sons     94 fichiers  (dont P1 : 94)
+  Fichiers P1 (prototype) : 5161
+
+
+##############################################################################
+# AMB — Ambiances de fond (lits en boucle, stéréo, 1 à 3 min)
+##############################################################################
+AMB-001 | Ambiance plage (aube) | lit stéréo continu | 2 | 2D | P1
+AMB-002 | Ambiance plage (jour) | lit stéréo continu | 2 | 2D | P1
+AMB-003 | Ambiance plage (crépuscule) | lit stéréo continu | 2 | 2D | P1
+AMB-004 | Ambiance plage (nuit) | lit stéréo continu | 2 | 2D | P1
+AMB-005 | Ambiance lisière jungle (aube) | lit stéréo continu | 2 | 2D | P1
+AMB-006 | Ambiance lisière jungle (jour) | lit stéréo continu | 2 | 2D | P1
+AMB-007 | Ambiance lisière jungle (crépuscule) | lit stéréo continu | 2 | 2D | P1
+AMB-008 | Ambiance lisière jungle (nuit) | lit stéréo continu | 2 | 2D | P1
+AMB-009 | Ambiance sous-bois dense (aube) | lit stéréo continu | 2 | 2D | P1
+AMB-010 | Ambiance sous-bois dense (jour) | lit stéréo continu | 2 | 2D | P1
+AMB-011 | Ambiance sous-bois dense (crépuscule) | lit stéréo continu | 2 | 2D | P1
+AMB-012 | Ambiance sous-bois dense (nuit) | lit stéréo continu | 2 | 2D | P1
+AMB-013 | Ambiance clairière (aube) | lit stéréo continu | 2 | 2D | P1
+AMB-014 | Ambiance clairière (jour) | lit stéréo continu | 2 | 2D | P1
+AMB-015 | Ambiance clairière (crépuscule) | lit stéréo continu | 2 | 2D | P1
+AMB-016 | Ambiance clairière (nuit) | lit stéréo continu | 2 | 2D | P1
+AMB-017 | Ambiance haut de falaise (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-018 | Ambiance haut de falaise (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-019 | Ambiance haut de falaise (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-020 | Ambiance haut de falaise (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-021 | Ambiance plateau (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-022 | Ambiance plateau (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-023 | Ambiance plateau (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-024 | Ambiance plateau (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-025 | Ambiance forêt inondée (varzea) (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-026 | Ambiance forêt inondée (varzea) (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-027 | Ambiance forêt inondée (varzea) (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-028 | Ambiance forêt inondée (varzea) (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-029 | Ambiance marécage (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-030 | Ambiance marécage (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-031 | Ambiance marécage (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-032 | Ambiance marécage (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-033 | Ambiance mangrove (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-034 | Ambiance mangrove (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-035 | Ambiance mangrove (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-036 | Ambiance mangrove (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-037 | Ambiance berge de rivière (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-038 | Ambiance berge de rivière (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-039 | Ambiance berge de rivière (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-040 | Ambiance berge de rivière (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-041 | Ambiance bassin de cascade (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-042 | Ambiance bassin de cascade (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-043 | Ambiance bassin de cascade (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-044 | Ambiance bassin de cascade (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-045 | Ambiance village abandonné (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-046 | Ambiance village abandonné (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-047 | Ambiance village abandonné (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-048 | Ambiance village abandonné (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-049 | Ambiance mission (église) (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-050 | Ambiance mission (église) (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-051 | Ambiance mission (église) (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-052 | Ambiance mission (église) (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-053 | Ambiance camp de fortune (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-054 | Ambiance camp de fortune (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-055 | Ambiance camp de fortune (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-056 | Ambiance camp de fortune (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-057 | Ambiance cimetière de bateaux (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-058 | Ambiance cimetière de bateaux (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-059 | Ambiance cimetière de bateaux (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-060 | Ambiance cimetière de bateaux (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-061 | Ambiance piste clandestine (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-062 | Ambiance piste clandestine (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-063 | Ambiance piste clandestine (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-064 | Ambiance piste clandestine (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-065 | Ambiance abords de bunker (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-066 | Ambiance abords de bunker (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-067 | Ambiance abords de bunker (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-068 | Ambiance abords de bunker (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-069 | Ambiance site scientifique (extérieur) (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-070 | Ambiance site scientifique (extérieur) (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-071 | Ambiance site scientifique (extérieur) (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-072 | Ambiance site scientifique (extérieur) (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-073 | Ambiance zone des Brûlés (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-074 | Ambiance zone des Brûlés (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-075 | Ambiance zone des Brûlés (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-076 | Ambiance zone des Brûlés (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-077 | Ambiance crête / montagne (aube) | lit stéréo continu | 2 | 2D | P2
+AMB-078 | Ambiance crête / montagne (jour) | lit stéréo continu | 2 | 2D | P2
+AMB-079 | Ambiance crête / montagne (crépuscule) | lit stéréo continu | 2 | 2D | P2
+AMB-080 | Ambiance crête / montagne (nuit) | lit stéréo continu | 2 | 2D | P2
+AMB-081 | Ambiance grotte sèche | lit continu, indépendant de l'heure | 3 | 2D | P1
+AMB-082 | Ambiance grotte humide | lit continu, indépendant de l'heure | 3 | 2D | P1
+AMB-083 | Ambiance grotte inondée | lit continu, indépendant de l'heure | 3 | 2D | P1
+AMB-084 | Ambiance grotte profonde | lit continu, indépendant de l'heure | 3 | 2D | P1
+AMB-085 | Ambiance intérieur de bunker | lit continu, indépendant de l'heure | 3 | 2D | P1
+AMB-086 | Ambiance intérieur du labo scientifique | lit continu, indépendant de l'heure | 3 | 2D | P1
+AMB-087 | Ambiance intérieur d'abri construit | lit continu, indépendant de l'heure | 3 | 2D | P1
+AMB-088 | Ambiance sous l'eau (eau claire) | lit continu, indépendant de l'heure | 3 | 2D | P1
+AMB-089 | Ambiance sous l'eau (eau trouble) | lit continu, indépendant de l'heure | 3 | 2D | P1
+AMB-090 | Transition jour vers nuit (chœur du soir) | montée insectes, oiseaux qui se taisent | 3 | 2D | P1
+AMB-091 | Transition nuit vers jour (chœur de l'aube) | réveil des oiseaux, singes hurleurs au loin | 3 | 2D | P1
+AMB-092 | Silence anormal (présence mutant) | ambiance qui se coupe progressivement | 3 | 2D | P1
+AMB-093 | Silence après coup de feu | faune qui se tait puis revient | 3 | 2D | P2
+
+##############################################################################
+# AMB1 — Ambiance : sons ponctuels autour du joueur (one-shots 3D aléatoires)
+##############################################################################
+AMB1-001 | Oiseau chanteur générique | joué au hasard autour du joueur, distance et hauteur variables | 20 | 3D | P1
+AMB1-002 | Pépiement court | joué au hasard autour du joueur, distance et hauteur variables | 15 | 3D | P1
+AMB1-003 | Battements d'ailes (envol) | joué au hasard autour du joueur, distance et hauteur variables | 12 | 3D | P1
+AMB1-004 | Envol de groupe d'oiseaux | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-005 | Craquement de branche lointain | joué au hasard autour du joueur, distance et hauteur variables | 15 | 3D | P1
+AMB1-006 | Craquement de branche proche | joué au hasard autour du joueur, distance et hauteur variables | 10 | 3D | P1
+AMB1-007 | Chute de fruit / noix | joué au hasard autour du joueur, distance et hauteur variables | 10 | 3D | P1
+AMB1-008 | Chute de feuille / brindille | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-009 | Bruissement de feuillage (vent local) | joué au hasard autour du joueur, distance et hauteur variables | 12 | 3D | P1
+AMB1-010 | Grincement de tronc | joué au hasard autour du joueur, distance et hauteur variables | 10 | 3D | P1
+AMB1-011 | Chute d'arbre mort au loin | joué au hasard autour du joueur, distance et hauteur variables | 5 | 3D | P1
+AMB1-012 | Goutte d'eau sur feuille | joué au hasard autour du joueur, distance et hauteur variables | 15 | 3D | P1
+AMB1-013 | Bourdonnement d'insecte qui passe | joué au hasard autour du joueur, distance et hauteur variables | 12 | 3D | P1
+AMB1-014 | Moustique à l'oreille | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-015 | Mouche autour du joueur | joué au hasard autour du joueur, distance et hauteur variables | 6 | 3D | P1
+AMB1-016 | Cigale proche (départ et arrêt) | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-017 | Grillon proche | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-018 | Grenouille isolée | joué au hasard autour du joueur, distance et hauteur variables | 15 | 3D | P1
+AMB1-019 | Crapaud | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-020 | Animal invisible qui détale | joué au hasard autour du joueur, distance et hauteur variables | 10 | 3D | P1
+AMB1-021 | Petit mammifère dans les feuilles | joué au hasard autour du joueur, distance et hauteur variables | 10 | 3D | P1
+AMB1-022 | Cri lointain non identifié | joué au hasard autour du joueur, distance et hauteur variables | 10 | 3D | P1
+AMB1-023 | Écho de cri dans la vallée | joué au hasard autour du joueur, distance et hauteur variables | 6 | 3D | P1
+AMB1-024 | Clapotis (bord d'eau) | joué au hasard autour du joueur, distance et hauteur variables | 10 | 3D | P1
+AMB1-025 | Poisson qui saute | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-026 | Pierre qui roule (falaise) | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-027 | Ressac lointain | joué au hasard autour du joueur, distance et hauteur variables | 6 | 3D | P1
+AMB1-028 | Vague qui se brise | joué au hasard autour du joueur, distance et hauteur variables | 10 | 3D | P1
+AMB1-029 | Mouette / oiseau marin | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-030 | Bois flotté qui cogne | joué au hasard autour du joueur, distance et hauteur variables | 6 | 3D | P1
+AMB1-031 | Grotte : goutte qui tombe | joué au hasard autour du joueur, distance et hauteur variables | 20 | 3D | P1
+AMB1-032 | Grotte : petit éboulement | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-033 | Grotte : souffle d'air | joué au hasard autour du joueur, distance et hauteur variables | 6 | 3D | P1
+AMB1-034 | Grotte : craquement de roche | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-035 | Bunker : tuyauterie qui claque | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-036 | Bunker : goutte sur métal | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-037 | Village : tôle qui bat au vent | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+AMB1-038 | Village : porte qui grince seule | joué au hasard autour du joueur, distance et hauteur variables | 6 | 3D | P1
+AMB1-039 | Mission : cloche qui tinte au vent | joué au hasard autour du joueur, distance et hauteur variables | 4 | 3D | P1
+AMB1-040 | Cimetière de bateaux : coque qui gémit | joué au hasard autour du joueur, distance et hauteur variables | 8 | 3D | P1
+
+##############################################################################
+# MET — Météo
+##############################################################################
+MET-001 | Pluie bruine sur la canopée | boucle | 2 | 2D/3D | P2
+MET-002 | Pluie bruine sur le sol de la forêt | boucle | 2 | 2D/3D | P2
+MET-003 | Pluie bruine sur l'eau | boucle | 2 | 2D/3D | P2
+MET-004 | Pluie bruine sur la plage | boucle | 2 | 2D/3D | P2
+MET-005 | Pluie bruine sur toile de tente / bâche | boucle | 2 | 2D/3D | P2
+MET-006 | Pluie bruine sur toit en palmes | boucle | 2 | 2D/3D | P2
+MET-007 | Pluie bruine sur toit en bois | boucle | 2 | 2D/3D | P2
+MET-008 | Pluie bruine sur tôle | boucle | 2 | 2D/3D | P2
+MET-009 | Pluie bruine sur la roche | boucle | 2 | 2D/3D | P2
+MET-010 | Pluie bruine à l'entrée d'une grotte (de l'intérieur) | boucle | 2 | 2D/3D | P2
+MET-011 | Pluie bruine sur vitre (bunker / labo) | boucle | 2 | 2D/3D | P2
+MET-012 | Pluie pluie légère sur la canopée | boucle | 2 | 2D/3D | P1
+MET-013 | Pluie pluie légère sur le sol de la forêt | boucle | 2 | 2D/3D | P1
+MET-014 | Pluie pluie légère sur l'eau | boucle | 2 | 2D/3D | P1
+MET-015 | Pluie pluie légère sur la plage | boucle | 2 | 2D/3D | P1
+MET-016 | Pluie pluie légère sur toile de tente / bâche | boucle | 2 | 2D/3D | P1
+MET-017 | Pluie pluie légère sur toit en palmes | boucle | 2 | 2D/3D | P1
+MET-018 | Pluie pluie légère sur toit en bois | boucle | 2 | 2D/3D | P1
+MET-019 | Pluie pluie légère sur tôle | boucle | 2 | 2D/3D | P1
+MET-020 | Pluie pluie légère sur la roche | boucle | 2 | 2D/3D | P1
+MET-021 | Pluie pluie légère à l'entrée d'une grotte (de l'intérieur) | boucle | 2 | 2D/3D | P1
+MET-022 | Pluie pluie légère sur vitre (bunker / labo) | boucle | 2 | 2D/3D | P1
+MET-023 | Pluie pluie moyenne sur la canopée | boucle | 2 | 2D/3D | P2
+MET-024 | Pluie pluie moyenne sur le sol de la forêt | boucle | 2 | 2D/3D | P2
+MET-025 | Pluie pluie moyenne sur l'eau | boucle | 2 | 2D/3D | P2
+MET-026 | Pluie pluie moyenne sur la plage | boucle | 2 | 2D/3D | P2
+MET-027 | Pluie pluie moyenne sur toile de tente / bâche | boucle | 2 | 2D/3D | P2
+MET-028 | Pluie pluie moyenne sur toit en palmes | boucle | 2 | 2D/3D | P2
+MET-029 | Pluie pluie moyenne sur toit en bois | boucle | 2 | 2D/3D | P2
+MET-030 | Pluie pluie moyenne sur tôle | boucle | 2 | 2D/3D | P2
+MET-031 | Pluie pluie moyenne sur la roche | boucle | 2 | 2D/3D | P2
+MET-032 | Pluie pluie moyenne à l'entrée d'une grotte (de l'intérieur) | boucle | 2 | 2D/3D | P2
+MET-033 | Pluie pluie moyenne sur vitre (bunker / labo) | boucle | 2 | 2D/3D | P2
+MET-034 | Pluie pluie forte sur la canopée | boucle | 2 | 2D/3D | P1
+MET-035 | Pluie pluie forte sur le sol de la forêt | boucle | 2 | 2D/3D | P1
+MET-036 | Pluie pluie forte sur l'eau | boucle | 2 | 2D/3D | P1
+MET-037 | Pluie pluie forte sur la plage | boucle | 2 | 2D/3D | P1
+MET-038 | Pluie pluie forte sur toile de tente / bâche | boucle | 2 | 2D/3D | P1
+MET-039 | Pluie pluie forte sur toit en palmes | boucle | 2 | 2D/3D | P1
+MET-040 | Pluie pluie forte sur toit en bois | boucle | 2 | 2D/3D | P1
+MET-041 | Pluie pluie forte sur tôle | boucle | 2 | 2D/3D | P1
+MET-042 | Pluie pluie forte sur la roche | boucle | 2 | 2D/3D | P1
+MET-043 | Pluie pluie forte à l'entrée d'une grotte (de l'intérieur) | boucle | 2 | 2D/3D | P1
+MET-044 | Pluie pluie forte sur vitre (bunker / labo) | boucle | 2 | 2D/3D | P1
+MET-045 | Pluie tempête sur la canopée | boucle | 2 | 2D/3D | P2
+MET-046 | Pluie tempête sur le sol de la forêt | boucle | 2 | 2D/3D | P2
+MET-047 | Pluie tempête sur l'eau | boucle | 2 | 2D/3D | P2
+MET-048 | Pluie tempête sur la plage | boucle | 2 | 2D/3D | P2
+MET-049 | Pluie tempête sur toile de tente / bâche | boucle | 2 | 2D/3D | P2
+MET-050 | Pluie tempête sur toit en palmes | boucle | 2 | 2D/3D | P2
+MET-051 | Pluie tempête sur toit en bois | boucle | 2 | 2D/3D | P2
+MET-052 | Pluie tempête sur tôle | boucle | 2 | 2D/3D | P2
+MET-053 | Pluie tempête sur la roche | boucle | 2 | 2D/3D | P2
+MET-054 | Pluie tempête à l'entrée d'une grotte (de l'intérieur) | boucle | 2 | 2D/3D | P2
+MET-055 | Pluie tempête sur vitre (bunker / labo) | boucle | 2 | 2D/3D | P2
+MET-056 | Début de pluie (premières gouttes) | transition | 4 | 2D | P1
+MET-057 | Fin de pluie (dernières gouttes, égouttement) | transition | 4 | 2D | P1
+MET-058 | Égouttement des feuilles après la pluie | boucle + one-shots | 8 | 3D | P1
+MET-059 | Tonnerre très proche (claquement) | - | 8 | 2D | P1
+MET-060 | Tonnerre proche (roulement) | - | 10 | 2D | P1
+MET-061 | Tonnerre lointain | - | 10 | 2D | P1
+MET-062 | Foudre qui frappe un arbre | craquement + feu | 4 | 3D | P3
+MET-063 | Vent léger dans la canopée | boucle | 3 | 2D | P1
+MET-064 | Vent léger en terrain découvert (falaise, plage) | boucle | 3 | 2D | P1
+MET-065 | Vent moyen dans la canopée | boucle | 3 | 2D | P1
+MET-066 | Vent moyen en terrain découvert (falaise, plage) | boucle | 3 | 2D | P1
+MET-067 | Vent fort dans la canopée | boucle | 3 | 2D | P1
+MET-068 | Vent fort en terrain découvert (falaise, plage) | boucle | 3 | 2D | P1
+MET-069 | Vent rafales dans la canopée | boucle | 3 | 2D | P1
+MET-070 | Vent rafales en terrain découvert (falaise, plage) | boucle | 3 | 2D | P1
+MET-071 | Rafale isolée | one-shot | 10 | 2D | P1
+MET-072 | Vent dans une ouverture de grotte (sifflement) | boucle | 3 | 3D | P1
+MET-073 | Vent qui siffle dans une structure construite | boucle | 3 | 3D | P2
+
+##############################################################################
+# EAU — Eau (émetteurs placés et interactions)
+##############################################################################
+EAU-001 | Émetteur ruisseau calme | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-002 | Émetteur ruisseau rapide | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-003 | Émetteur rivière large calme | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-004 | Émetteur rivière avec rapides | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-005 | Émetteur cascade 50 m (pied) | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-006 | Émetteur cascade 50 m (loin) | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-007 | Émetteur petite cascade | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-008 | Émetteur source / filet d'eau | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-009 | Émetteur lac / bassin calme | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-010 | Émetteur marais (bulles, gargouillis) | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-011 | Émetteur ressac sur plage | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-012 | Émetteur vagues sur rochers | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-013 | Émetteur eau souterraine (grotte) | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-014 | Émetteur siphon / courant sous-marin | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-015 | Émetteur fuite d'eau (bunker) | boucle 3D à placer dans la map | 3 | 3D | P1
+EAU-016 | Eau : entrée dans l'eau (marche) | - | 6 | 3D | P1
+EAU-017 | Eau : entrée dans l'eau en courant | - | 6 | 3D | P1
+EAU-018 | Eau : saut dans l'eau (petit) | - | 6 | 3D | P1
+EAU-019 | Eau : plongeon de haut | - | 6 | 3D | P1
+EAU-020 | Eau : sortie de l'eau | - | 6 | 3D | P1
+EAU-021 | Eau : égouttement après sortie | - | 6 | 3D | P1
+EAU-022 | Eau : nage en surface (brasse) | - | 6 | 3D | P1
+EAU-023 | Eau : nage rapide | - | 6 | 3D | P1
+EAU-024 | Eau : nage sous l'eau (mouvement) | - | 6 | 3D | P1
+EAU-025 | Eau : remontée à la surface + inspiration | - | 6 | 3D | P1
+EAU-026 | Eau : objet qui tombe dans l'eau (petit) | - | 6 | 3D | P1
+EAU-027 | Eau : objet qui tombe dans l'eau (gros) | - | 6 | 3D | P1
+EAU-028 | Eau : corps qui tombe dans l'eau | - | 6 | 3D | P1
+EAU-029 | Eau : remplir une gourde | - | 6 | 3D | P1
+EAU-030 | Eau : boire à la main dans la rivière | - | 6 | 3D | P1
+EAU-031 | Eau : se laver / s'éclabousser | - | 6 | 3D | P1
+EAU-032 | Eau : marcher dans l'eau aux chevilles | - | 6 | 3D | P1
+EAU-033 | Eau : marcher dans l'eau aux genoux | - | 6 | 3D | P1
+EAU-034 | Eau : marcher dans l'eau à la taille | - | 6 | 3D | P1
+EAU-035 | Bulles sous l'eau (respiration retenue) | - | 8 | 2D | P1
+EAU-036 | Bulles d'expiration | - | 8 | 2D | P1
+EAU-037 | Pression / bourdonnement en profondeur | boucle | 2 | 2D | P2
+EAU-038 | Noyade : bulles paniquées | - | 4 | 2D | P1
+
+##############################################################################
+# PAS — Pas du joueur et des personnages humains (par surface)
+##############################################################################
+PAS-001 | Pas marche sur terre sèche | - | 10 | 3D | P1
+PAS-002 | Pas course sur terre sèche | - | 10 | 3D | P1
+PAS-003 | Pas accroupi sur terre sèche | - | 8 | 3D | P1
+PAS-004 | Pas saut (impulsion) sur terre sèche | - | 4 | 3D | P1
+PAS-005 | Pas atterrissage léger sur terre sèche | - | 4 | 3D | P1
+PAS-006 | Pas atterrissage lourd sur terre sèche | - | 4 | 3D | P1
+PAS-007 | Pas glissade / dérapage sur terre sèche | - | 3 | 3D | P1
+PAS-008 | Pas pivot / frottement sur terre sèche | - | 4 | 3D | P1
+PAS-009 | Pas marche sur terre humide | - | 10 | 3D | P2
+PAS-010 | Pas course sur terre humide | - | 10 | 3D | P2
+PAS-011 | Pas accroupi sur terre humide | - | 8 | 3D | P2
+PAS-012 | Pas saut (impulsion) sur terre humide | - | 4 | 3D | P2
+PAS-013 | Pas atterrissage léger sur terre humide | - | 4 | 3D | P2
+PAS-014 | Pas atterrissage lourd sur terre humide | - | 4 | 3D | P2
+PAS-015 | Pas glissade / dérapage sur terre humide | - | 3 | 3D | P2
+PAS-016 | Pas pivot / frottement sur terre humide | - | 4 | 3D | P2
+PAS-017 | Pas marche sur boue | - | 10 | 3D | P1
+PAS-018 | Pas course sur boue | - | 10 | 3D | P1
+PAS-019 | Pas accroupi sur boue | - | 8 | 3D | P1
+PAS-020 | Pas saut (impulsion) sur boue | - | 4 | 3D | P1
+PAS-021 | Pas atterrissage léger sur boue | - | 4 | 3D | P1
+PAS-022 | Pas atterrissage lourd sur boue | - | 4 | 3D | P1
+PAS-023 | Pas glissade / dérapage sur boue | - | 3 | 3D | P1
+PAS-024 | Pas pivot / frottement sur boue | - | 4 | 3D | P1
+PAS-025 | Pas marche sur herbe courte | - | 10 | 3D | P2
+PAS-026 | Pas course sur herbe courte | - | 10 | 3D | P2
+PAS-027 | Pas accroupi sur herbe courte | - | 8 | 3D | P2
+PAS-028 | Pas saut (impulsion) sur herbe courte | - | 4 | 3D | P2
+PAS-029 | Pas atterrissage léger sur herbe courte | - | 4 | 3D | P2
+PAS-030 | Pas atterrissage lourd sur herbe courte | - | 4 | 3D | P2
+PAS-031 | Pas glissade / dérapage sur herbe courte | - | 3 | 3D | P2
+PAS-032 | Pas pivot / frottement sur herbe courte | - | 4 | 3D | P2
+PAS-033 | Pas marche sur herbe haute | - | 10 | 3D | P1
+PAS-034 | Pas course sur herbe haute | - | 10 | 3D | P1
+PAS-035 | Pas accroupi sur herbe haute | - | 8 | 3D | P1
+PAS-036 | Pas saut (impulsion) sur herbe haute | - | 4 | 3D | P1
+PAS-037 | Pas atterrissage léger sur herbe haute | - | 4 | 3D | P1
+PAS-038 | Pas atterrissage lourd sur herbe haute | - | 4 | 3D | P1
+PAS-039 | Pas glissade / dérapage sur herbe haute | - | 3 | 3D | P1
+PAS-040 | Pas pivot / frottement sur herbe haute | - | 4 | 3D | P1
+PAS-041 | Pas marche sur feuilles mortes | - | 10 | 3D | P1
+PAS-042 | Pas course sur feuilles mortes | - | 10 | 3D | P1
+PAS-043 | Pas accroupi sur feuilles mortes | - | 8 | 3D | P1
+PAS-044 | Pas saut (impulsion) sur feuilles mortes | - | 4 | 3D | P1
+PAS-045 | Pas atterrissage léger sur feuilles mortes | - | 4 | 3D | P1
+PAS-046 | Pas atterrissage lourd sur feuilles mortes | - | 4 | 3D | P1
+PAS-047 | Pas glissade / dérapage sur feuilles mortes | - | 3 | 3D | P1
+PAS-048 | Pas pivot / frottement sur feuilles mortes | - | 4 | 3D | P1
+PAS-049 | Pas marche sur litière de forêt (brindilles) | - | 10 | 3D | P2
+PAS-050 | Pas course sur litière de forêt (brindilles) | - | 10 | 3D | P2
+PAS-051 | Pas accroupi sur litière de forêt (brindilles) | - | 8 | 3D | P2
+PAS-052 | Pas saut (impulsion) sur litière de forêt (brindilles) | - | 4 | 3D | P2
+PAS-053 | Pas atterrissage léger sur litière de forêt (brindilles) | - | 4 | 3D | P2
+PAS-054 | Pas atterrissage lourd sur litière de forêt (brindilles) | - | 4 | 3D | P2
+PAS-055 | Pas glissade / dérapage sur litière de forêt (brindilles) | - | 3 | 3D | P2
+PAS-056 | Pas pivot / frottement sur litière de forêt (brindilles) | - | 4 | 3D | P2
+PAS-057 | Pas marche sur mousse | - | 10 | 3D | P2
+PAS-058 | Pas course sur mousse | - | 10 | 3D | P2
+PAS-059 | Pas accroupi sur mousse | - | 8 | 3D | P2
+PAS-060 | Pas saut (impulsion) sur mousse | - | 4 | 3D | P2
+PAS-061 | Pas atterrissage léger sur mousse | - | 4 | 3D | P2
+PAS-062 | Pas atterrissage lourd sur mousse | - | 4 | 3D | P2
+PAS-063 | Pas glissade / dérapage sur mousse | - | 3 | 3D | P2
+PAS-064 | Pas pivot / frottement sur mousse | - | 4 | 3D | P2
+PAS-065 | Pas marche sur racines | - | 10 | 3D | P2
+PAS-066 | Pas course sur racines | - | 10 | 3D | P2
+PAS-067 | Pas accroupi sur racines | - | 8 | 3D | P2
+PAS-068 | Pas saut (impulsion) sur racines | - | 4 | 3D | P2
+PAS-069 | Pas atterrissage léger sur racines | - | 4 | 3D | P2
+PAS-070 | Pas atterrissage lourd sur racines | - | 4 | 3D | P2
+PAS-071 | Pas glissade / dérapage sur racines | - | 3 | 3D | P2
+PAS-072 | Pas pivot / frottement sur racines | - | 4 | 3D | P2
+PAS-073 | Pas marche sur sable sec | - | 10 | 3D | P1
+PAS-074 | Pas course sur sable sec | - | 10 | 3D | P1
+PAS-075 | Pas accroupi sur sable sec | - | 8 | 3D | P1
+PAS-076 | Pas saut (impulsion) sur sable sec | - | 4 | 3D | P1
+PAS-077 | Pas atterrissage léger sur sable sec | - | 4 | 3D | P1
+PAS-078 | Pas atterrissage lourd sur sable sec | - | 4 | 3D | P1
+PAS-079 | Pas glissade / dérapage sur sable sec | - | 3 | 3D | P1
+PAS-080 | Pas pivot / frottement sur sable sec | - | 4 | 3D | P1
+PAS-081 | Pas marche sur sable mouillé | - | 10 | 3D | P2
+PAS-082 | Pas course sur sable mouillé | - | 10 | 3D | P2
+PAS-083 | Pas accroupi sur sable mouillé | - | 8 | 3D | P2
+PAS-084 | Pas saut (impulsion) sur sable mouillé | - | 4 | 3D | P2
+PAS-085 | Pas atterrissage léger sur sable mouillé | - | 4 | 3D | P2
+PAS-086 | Pas atterrissage lourd sur sable mouillé | - | 4 | 3D | P2
+PAS-087 | Pas glissade / dérapage sur sable mouillé | - | 3 | 3D | P2
+PAS-088 | Pas pivot / frottement sur sable mouillé | - | 4 | 3D | P2
+PAS-089 | Pas marche sur galets | - | 10 | 3D | P2
+PAS-090 | Pas course sur galets | - | 10 | 3D | P2
+PAS-091 | Pas accroupi sur galets | - | 8 | 3D | P2
+PAS-092 | Pas saut (impulsion) sur galets | - | 4 | 3D | P2
+PAS-093 | Pas atterrissage léger sur galets | - | 4 | 3D | P2
+PAS-094 | Pas atterrissage lourd sur galets | - | 4 | 3D | P2
+PAS-095 | Pas glissade / dérapage sur galets | - | 3 | 3D | P2
+PAS-096 | Pas pivot / frottement sur galets | - | 4 | 3D | P2
+PAS-097 | Pas marche sur gravier | - | 10 | 3D | P2
+PAS-098 | Pas course sur gravier | - | 10 | 3D | P2
+PAS-099 | Pas accroupi sur gravier | - | 8 | 3D | P2
+PAS-100 | Pas saut (impulsion) sur gravier | - | 4 | 3D | P2
+PAS-101 | Pas atterrissage léger sur gravier | - | 4 | 3D | P2
+PAS-102 | Pas atterrissage lourd sur gravier | - | 4 | 3D | P2
+PAS-103 | Pas glissade / dérapage sur gravier | - | 3 | 3D | P2
+PAS-104 | Pas pivot / frottement sur gravier | - | 4 | 3D | P2
+PAS-105 | Pas marche sur roche | - | 10 | 3D | P1
+PAS-106 | Pas course sur roche | - | 10 | 3D | P1
+PAS-107 | Pas accroupi sur roche | - | 8 | 3D | P1
+PAS-108 | Pas saut (impulsion) sur roche | - | 4 | 3D | P1
+PAS-109 | Pas atterrissage léger sur roche | - | 4 | 3D | P1
+PAS-110 | Pas atterrissage lourd sur roche | - | 4 | 3D | P1
+PAS-111 | Pas glissade / dérapage sur roche | - | 3 | 3D | P1
+PAS-112 | Pas pivot / frottement sur roche | - | 4 | 3D | P1
+PAS-113 | Pas marche sur roche mouillée (grotte) | - | 10 | 3D | P2
+PAS-114 | Pas course sur roche mouillée (grotte) | - | 10 | 3D | P2
+PAS-115 | Pas accroupi sur roche mouillée (grotte) | - | 8 | 3D | P2
+PAS-116 | Pas saut (impulsion) sur roche mouillée (grotte) | - | 4 | 3D | P2
+PAS-117 | Pas atterrissage léger sur roche mouillée (grotte) | - | 4 | 3D | P2
+PAS-118 | Pas atterrissage lourd sur roche mouillée (grotte) | - | 4 | 3D | P2
+PAS-119 | Pas glissade / dérapage sur roche mouillée (grotte) | - | 3 | 3D | P2
+PAS-120 | Pas pivot / frottement sur roche mouillée (grotte) | - | 4 | 3D | P2
+PAS-121 | Pas marche sur eau peu profonde | - | 10 | 3D | P1
+PAS-122 | Pas course sur eau peu profonde | - | 10 | 3D | P1
+PAS-123 | Pas accroupi sur eau peu profonde | - | 8 | 3D | P1
+PAS-124 | Pas saut (impulsion) sur eau peu profonde | - | 4 | 3D | P1
+PAS-125 | Pas atterrissage léger sur eau peu profonde | - | 4 | 3D | P1
+PAS-126 | Pas atterrissage lourd sur eau peu profonde | - | 4 | 3D | P1
+PAS-127 | Pas glissade / dérapage sur eau peu profonde | - | 3 | 3D | P1
+PAS-128 | Pas pivot / frottement sur eau peu profonde | - | 4 | 3D | P1
+PAS-129 | Pas marche sur plancher en bois (construit) | - | 10 | 3D | P1
+PAS-130 | Pas course sur plancher en bois (construit) | - | 10 | 3D | P1
+PAS-131 | Pas accroupi sur plancher en bois (construit) | - | 8 | 3D | P1
+PAS-132 | Pas saut (impulsion) sur plancher en bois (construit) | - | 4 | 3D | P1
+PAS-133 | Pas atterrissage léger sur plancher en bois (construit) | - | 4 | 3D | P1
+PAS-134 | Pas atterrissage lourd sur plancher en bois (construit) | - | 4 | 3D | P1
+PAS-135 | Pas glissade / dérapage sur plancher en bois (construit) | - | 3 | 3D | P1
+PAS-136 | Pas pivot / frottement sur plancher en bois (construit) | - | 4 | 3D | P1
+PAS-137 | Pas marche sur rondins / ponton | - | 10 | 3D | P2
+PAS-138 | Pas course sur rondins / ponton | - | 10 | 3D | P2
+PAS-139 | Pas accroupi sur rondins / ponton | - | 8 | 3D | P2
+PAS-140 | Pas saut (impulsion) sur rondins / ponton | - | 4 | 3D | P2
+PAS-141 | Pas atterrissage léger sur rondins / ponton | - | 4 | 3D | P2
+PAS-142 | Pas atterrissage lourd sur rondins / ponton | - | 4 | 3D | P2
+PAS-143 | Pas glissade / dérapage sur rondins / ponton | - | 3 | 3D | P2
+PAS-144 | Pas pivot / frottement sur rondins / ponton | - | 4 | 3D | P2
+PAS-145 | Pas marche sur pont de cordes | - | 10 | 3D | P2
+PAS-146 | Pas course sur pont de cordes | - | 10 | 3D | P2
+PAS-147 | Pas accroupi sur pont de cordes | - | 8 | 3D | P2
+PAS-148 | Pas saut (impulsion) sur pont de cordes | - | 4 | 3D | P2
+PAS-149 | Pas atterrissage léger sur pont de cordes | - | 4 | 3D | P2
+PAS-150 | Pas atterrissage lourd sur pont de cordes | - | 4 | 3D | P2
+PAS-151 | Pas glissade / dérapage sur pont de cordes | - | 3 | 3D | P2
+PAS-152 | Pas pivot / frottement sur pont de cordes | - | 4 | 3D | P2
+PAS-153 | Pas marche sur tôle | - | 10 | 3D | P2
+PAS-154 | Pas course sur tôle | - | 10 | 3D | P2
+PAS-155 | Pas accroupi sur tôle | - | 8 | 3D | P2
+PAS-156 | Pas saut (impulsion) sur tôle | - | 4 | 3D | P2
+PAS-157 | Pas atterrissage léger sur tôle | - | 4 | 3D | P2
+PAS-158 | Pas atterrissage lourd sur tôle | - | 4 | 3D | P2
+PAS-159 | Pas glissade / dérapage sur tôle | - | 3 | 3D | P2
+PAS-160 | Pas pivot / frottement sur tôle | - | 4 | 3D | P2
+PAS-161 | Pas marche sur métal plein (bunker) | - | 10 | 3D | P2
+PAS-162 | Pas course sur métal plein (bunker) | - | 10 | 3D | P2
+PAS-163 | Pas accroupi sur métal plein (bunker) | - | 8 | 3D | P2
+PAS-164 | Pas saut (impulsion) sur métal plein (bunker) | - | 4 | 3D | P2
+PAS-165 | Pas atterrissage léger sur métal plein (bunker) | - | 4 | 3D | P2
+PAS-166 | Pas atterrissage lourd sur métal plein (bunker) | - | 4 | 3D | P2
+PAS-167 | Pas glissade / dérapage sur métal plein (bunker) | - | 3 | 3D | P2
+PAS-168 | Pas pivot / frottement sur métal plein (bunker) | - | 4 | 3D | P2
+PAS-169 | Pas marche sur grille métallique | - | 10 | 3D | P2
+PAS-170 | Pas course sur grille métallique | - | 10 | 3D | P2
+PAS-171 | Pas accroupi sur grille métallique | - | 8 | 3D | P2
+PAS-172 | Pas saut (impulsion) sur grille métallique | - | 4 | 3D | P2
+PAS-173 | Pas atterrissage léger sur grille métallique | - | 4 | 3D | P2
+PAS-174 | Pas atterrissage lourd sur grille métallique | - | 4 | 3D | P2
+PAS-175 | Pas glissade / dérapage sur grille métallique | - | 3 | 3D | P2
+PAS-176 | Pas pivot / frottement sur grille métallique | - | 4 | 3D | P2
+PAS-177 | Pas marche sur béton | - | 10 | 3D | P2
+PAS-178 | Pas course sur béton | - | 10 | 3D | P2
+PAS-179 | Pas accroupi sur béton | - | 8 | 3D | P2
+PAS-180 | Pas saut (impulsion) sur béton | - | 4 | 3D | P2
+PAS-181 | Pas atterrissage léger sur béton | - | 4 | 3D | P2
+PAS-182 | Pas atterrissage lourd sur béton | - | 4 | 3D | P2
+PAS-183 | Pas glissade / dérapage sur béton | - | 3 | 3D | P2
+PAS-184 | Pas pivot / frottement sur béton | - | 4 | 3D | P2
+PAS-185 | Pas marche sur carrelage (labo) | - | 10 | 3D | P2
+PAS-186 | Pas course sur carrelage (labo) | - | 10 | 3D | P2
+PAS-187 | Pas accroupi sur carrelage (labo) | - | 8 | 3D | P2
+PAS-188 | Pas saut (impulsion) sur carrelage (labo) | - | 4 | 3D | P2
+PAS-189 | Pas atterrissage léger sur carrelage (labo) | - | 4 | 3D | P2
+PAS-190 | Pas atterrissage lourd sur carrelage (labo) | - | 4 | 3D | P2
+PAS-191 | Pas glissade / dérapage sur carrelage (labo) | - | 3 | 3D | P2
+PAS-192 | Pas pivot / frottement sur carrelage (labo) | - | 4 | 3D | P2
+PAS-193 | Pas marche sur débris de verre | - | 10 | 3D | P2
+PAS-194 | Pas course sur débris de verre | - | 10 | 3D | P2
+PAS-195 | Pas accroupi sur débris de verre | - | 8 | 3D | P2
+PAS-196 | Pas saut (impulsion) sur débris de verre | - | 4 | 3D | P2
+PAS-197 | Pas atterrissage léger sur débris de verre | - | 4 | 3D | P2
+PAS-198 | Pas atterrissage lourd sur débris de verre | - | 4 | 3D | P2
+PAS-199 | Pas glissade / dérapage sur débris de verre | - | 3 | 3D | P2
+PAS-200 | Pas pivot / frottement sur débris de verre | - | 4 | 3D | P2
+PAS-201 | Pas marche sur toile / tapis | - | 10 | 3D | P2
+PAS-202 | Pas course sur toile / tapis | - | 10 | 3D | P2
+PAS-203 | Pas accroupi sur toile / tapis | - | 8 | 3D | P2
+PAS-204 | Pas saut (impulsion) sur toile / tapis | - | 4 | 3D | P2
+PAS-205 | Pas atterrissage léger sur toile / tapis | - | 4 | 3D | P2
+PAS-206 | Pas atterrissage lourd sur toile / tapis | - | 4 | 3D | P2
+PAS-207 | Pas glissade / dérapage sur toile / tapis | - | 3 | 3D | P2
+PAS-208 | Pas pivot / frottement sur toile / tapis | - | 4 | 3D | P2
+PAS-209 | Pas pieds nus (Brûlés) terre / feuilles / roche | pour les membres du clan | 24 | 3D | P2
+PAS-210 | Chute du joueur (gros dégâts) | - | 6 | 3D | P1
+PAS-211 | Escalade : prise de main sur roche | - | 10 | 3D | P1
+PAS-212 | Escalade : pied qui glisse | - | 6 | 3D | P1
+PAS-213 | Échelle en bois : montée | - | 8 | 3D | P1
+PAS-214 | Corde : montée / descente | - | 8 | 3D | P1
+
+##############################################################################
+# FOL — Feuillages et interaction avec la végétation
+##############################################################################
+FOL-001 | Fougère : frôlement lent | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-002 | Fougère : traversée rapide | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-003 | Fougère : sortie brusque | déclenché par le passage du joueur / IA / animal | 4 | 3D | P1
+FOL-004 | Buisson bas : frôlement lent | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-005 | Buisson bas : traversée rapide | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-006 | Buisson bas : sortie brusque | déclenché par le passage du joueur / IA / animal | 4 | 3D | P1
+FOL-007 | Buisson dense : frôlement lent | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-008 | Buisson dense : traversée rapide | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-009 | Buisson dense : sortie brusque | déclenché par le passage du joueur / IA / animal | 4 | 3D | P1
+FOL-010 | Hautes herbes : frôlement lent | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-011 | Hautes herbes : traversée rapide | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-012 | Hautes herbes : sortie brusque | déclenché par le passage du joueur / IA / animal | 4 | 3D | P1
+FOL-013 | Bambou : frôlement lent | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-014 | Bambou : traversée rapide | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-015 | Bambou : sortie brusque | déclenché par le passage du joueur / IA / animal | 4 | 3D | P1
+FOL-016 | Palmes basses : frôlement lent | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-017 | Palmes basses : traversée rapide | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-018 | Palmes basses : sortie brusque | déclenché par le passage du joueur / IA / animal | 4 | 3D | P1
+FOL-019 | Feuilles géantes (bananier, héliconia) : frôlement lent | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-020 | Feuilles géantes (bananier, héliconia) : traversée rapide | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-021 | Feuilles géantes (bananier, héliconia) : sortie brusque | déclenché par le passage du joueur / IA / animal | 4 | 3D | P1
+FOL-022 | Lianes pendantes : frôlement lent | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-023 | Lianes pendantes : traversée rapide | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-024 | Lianes pendantes : sortie brusque | déclenché par le passage du joueur / IA / animal | 4 | 3D | P1
+FOL-025 | Roseaux : frôlement lent | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-026 | Roseaux : traversée rapide | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-027 | Roseaux : sortie brusque | déclenché par le passage du joueur / IA / animal | 4 | 3D | P1
+FOL-028 | Toile d'araignée : frôlement lent | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-029 | Toile d'araignée : traversée rapide | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-030 | Toile d'araignée : sortie brusque | déclenché par le passage du joueur / IA / animal | 4 | 3D | P1
+FOL-031 | Branches basses : frôlement lent | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-032 | Branches basses : traversée rapide | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-033 | Branches basses : sortie brusque | déclenché par le passage du joueur / IA / animal | 4 | 3D | P1
+FOL-034 | Sous-bois épineux : frôlement lent | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-035 | Sous-bois épineux : traversée rapide | déclenché par le passage du joueur / IA / animal | 8 | 3D | P1
+FOL-036 | Sous-bois épineux : sortie brusque | déclenché par le passage du joueur / IA / animal | 4 | 3D | P1
+FOL-037 | Écarter des branches à la main | - | 8 | 3D | P1
+FOL-038 | Coupe de végétation à la machette | - | 12 | 3D | P1
+FOL-039 | Coupe de liane (knife) | - | 8 | 3D | P1
+FOL-040 | Plante qui se redresse derrière soi | - | 6 | 3D | P1
+FOL-041 | Animal / ennemi qui traverse un buisson (loin) | indice de danger | 10 | 3D | P1
+
+##############################################################################
+# COR — Foley du corps et de l'équipement
+##############################################################################
+COR-001 | Corps : tissu : mouvement léger | - | 10 | 3D | P2
+COR-002 | Corps : tissu : mouvement rapide | - | 10 | 3D | P2
+COR-003 | Corps : sac à dos : balancement en marche | - | 8 | 3D | P2
+COR-004 | Corps : sac à dos : course | - | 8 | 3D | P2
+COR-005 | Corps : sac posé au sol | - | 4 | 3D | P2
+COR-006 | Corps : sac remis sur le dos | - | 4 | 3D | P2
+COR-007 | Corps : équipement qui cliquette (sangles, boucles) | - | 8 | 3D | P2
+COR-008 | Corps : vêtements mouillés | - | 6 | 3D | P2
+COR-009 | Corps : s'accroupir | - | 4 | 3D | P2
+COR-010 | Corps : se relever | - | 4 | 3D | P2
+COR-011 | Corps : s'allonger | - | 3 | 3D | P2
+COR-012 | Corps : se lever du lit | - | 3 | 3D | P2
+COR-013 | Corps : tomber à terre (à terre / downed) | - | 4 | 3D | P2
+COR-014 | Corps : ramper | - | 6 | 3D | P2
+COR-015 | Corps : se faire attacher (corde) | - | 3 | 3D | P2
+COR-016 | Corps : se libérer | - | 3 | 3D | P2
+COR-017 | Corps : se secouer (sortie de l'eau) | - | 3 | 3D | P2
+COR-018 | Corps : se gratter (moustiques) | - | 4 | 3D | P2
+
+##############################################################################
+# VOIX — Voix des 4 personnages (Elio, Allan, Leny, Ronnie) — enregistrées par les amis
+##############################################################################
+VOIX-001 | Elio : effort léger | - | 8 | 3D | P1
+VOIX-002 | Elio : effort lourd (frappe forte, porter) | - | 8 | 3D | P1
+VOIX-003 | Elio : douleur légère | - | 8 | 3D | P1
+VOIX-004 | Elio : douleur forte | - | 8 | 3D | P1
+VOIX-005 | Elio : mort | - | 4 | 3D | P1
+VOIX-006 | Elio : chute / atterrissage dur | - | 4 | 3D | P1
+VOIX-007 | Elio : essoufflement (après sprint) | - | 6 | 3D | P1
+VOIX-008 | Elio : respiration calme (boucle) | - | 2 | 3D | P1
+VOIX-009 | Elio : respiration paniquée | - | 4 | 3D | P1
+VOIX-010 | Elio : retenir sa respiration | - | 3 | 3D | P1
+VOIX-011 | Elio : reprendre son souffle | - | 4 | 3D | P1
+VOIX-012 | Elio : toux | - | 4 | 3D | P1
+VOIX-013 | Elio : éternuement | - | 2 | 3D | P1
+VOIX-014 | Elio : manger | - | 4 | 3D | P1
+VOIX-015 | Elio : boire | - | 4 | 3D | P1
+VOIX-016 | Elio : dégoût (viande crue / pourrie) | - | 3 | 3D | P1
+VOIX-017 | Elio : ventre qui gargouille (faim) | - | 3 | 3D | P1
+VOIX-018 | Elio : soif (gorge sèche) | - | 3 | 3D | P1
+VOIX-019 | Elio : frissons (froid / mouillé) | - | 3 | 3D | P1
+VOIX-020 | Elio : bâillement (fatigue) | - | 3 | 3D | P1
+VOIX-021 | Elio : surprise / sursaut | - | 6 | 3D | P1
+VOIX-022 | Elio : terreur (mutant aperçu) | - | 6 | 3D | P1
+VOIX-023 | Elio : noyade | - | 3 | 3D | P1
+VOIX-024 | Elio : remontée à la surface | - | 4 | 3D | P1
+VOIX-025 | Elio : réveil pendu par les pieds | - | 3 | 3D | P1
+VOIX-026 | Elio : couper la liane et tomber | - | 3 | 3D | P1
+VOIX-027 | Elio : réveil au respawn | - | 3 | 3D | P1
+VOIX-028 | Elio : se soigner (bandage serré) | - | 3 | 3D | P1
+VOIX-029 | Elio : rire | - | 3 | 3D | P1
+VOIX-030 | Elio : soupir | - | 3 | 3D | P1
+VOIX-031 | Elio : brûlure | - | 4 | 3D | P1
+VOIX-032 | Elio : à terre, appel à l'aide | - | 4 | 3D | P1
+VOIX-033 | Elio : réanimé | - | 3 | 3D | P1
+VOIX-034 | Allan : effort léger | - | 8 | 3D | P1
+VOIX-035 | Allan : effort lourd (frappe forte, porter) | - | 8 | 3D | P1
+VOIX-036 | Allan : douleur légère | - | 8 | 3D | P1
+VOIX-037 | Allan : douleur forte | - | 8 | 3D | P1
+VOIX-038 | Allan : mort | - | 4 | 3D | P1
+VOIX-039 | Allan : chute / atterrissage dur | - | 4 | 3D | P1
+VOIX-040 | Allan : essoufflement (après sprint) | - | 6 | 3D | P1
+VOIX-041 | Allan : respiration calme (boucle) | - | 2 | 3D | P1
+VOIX-042 | Allan : respiration paniquée | - | 4 | 3D | P1
+VOIX-043 | Allan : retenir sa respiration | - | 3 | 3D | P1
+VOIX-044 | Allan : reprendre son souffle | - | 4 | 3D | P1
+VOIX-045 | Allan : toux | - | 4 | 3D | P1
+VOIX-046 | Allan : éternuement | - | 2 | 3D | P1
+VOIX-047 | Allan : manger | - | 4 | 3D | P1
+VOIX-048 | Allan : boire | - | 4 | 3D | P1
+VOIX-049 | Allan : dégoût (viande crue / pourrie) | - | 3 | 3D | P1
+VOIX-050 | Allan : ventre qui gargouille (faim) | - | 3 | 3D | P1
+VOIX-051 | Allan : soif (gorge sèche) | - | 3 | 3D | P1
+VOIX-052 | Allan : frissons (froid / mouillé) | - | 3 | 3D | P1
+VOIX-053 | Allan : bâillement (fatigue) | - | 3 | 3D | P1
+VOIX-054 | Allan : surprise / sursaut | - | 6 | 3D | P1
+VOIX-055 | Allan : terreur (mutant aperçu) | - | 6 | 3D | P1
+VOIX-056 | Allan : noyade | - | 3 | 3D | P1
+VOIX-057 | Allan : remontée à la surface | - | 4 | 3D | P1
+VOIX-058 | Allan : réveil pendu par les pieds | - | 3 | 3D | P1
+VOIX-059 | Allan : couper la liane et tomber | - | 3 | 3D | P1
+VOIX-060 | Allan : réveil au respawn | - | 3 | 3D | P1
+VOIX-061 | Allan : se soigner (bandage serré) | - | 3 | 3D | P1
+VOIX-062 | Allan : rire | - | 3 | 3D | P1
+VOIX-063 | Allan : soupir | - | 3 | 3D | P1
+VOIX-064 | Allan : brûlure | - | 4 | 3D | P1
+VOIX-065 | Allan : à terre, appel à l'aide | - | 4 | 3D | P1
+VOIX-066 | Allan : réanimé | - | 3 | 3D | P1
+VOIX-067 | Leny : effort léger | - | 8 | 3D | P1
+VOIX-068 | Leny : effort lourd (frappe forte, porter) | - | 8 | 3D | P1
+VOIX-069 | Leny : douleur légère | - | 8 | 3D | P1
+VOIX-070 | Leny : douleur forte | - | 8 | 3D | P1
+VOIX-071 | Leny : mort | - | 4 | 3D | P1
+VOIX-072 | Leny : chute / atterrissage dur | - | 4 | 3D | P1
+VOIX-073 | Leny : essoufflement (après sprint) | - | 6 | 3D | P1
+VOIX-074 | Leny : respiration calme (boucle) | - | 2 | 3D | P1
+VOIX-075 | Leny : respiration paniquée | - | 4 | 3D | P1
+VOIX-076 | Leny : retenir sa respiration | - | 3 | 3D | P1
+VOIX-077 | Leny : reprendre son souffle | - | 4 | 3D | P1
+VOIX-078 | Leny : toux | - | 4 | 3D | P1
+VOIX-079 | Leny : éternuement | - | 2 | 3D | P1
+VOIX-080 | Leny : manger | - | 4 | 3D | P1
+VOIX-081 | Leny : boire | - | 4 | 3D | P1
+VOIX-082 | Leny : dégoût (viande crue / pourrie) | - | 3 | 3D | P1
+VOIX-083 | Leny : ventre qui gargouille (faim) | - | 3 | 3D | P1
+VOIX-084 | Leny : soif (gorge sèche) | - | 3 | 3D | P1
+VOIX-085 | Leny : frissons (froid / mouillé) | - | 3 | 3D | P1
+VOIX-086 | Leny : bâillement (fatigue) | - | 3 | 3D | P1
+VOIX-087 | Leny : surprise / sursaut | - | 6 | 3D | P1
+VOIX-088 | Leny : terreur (mutant aperçu) | - | 6 | 3D | P1
+VOIX-089 | Leny : noyade | - | 3 | 3D | P1
+VOIX-090 | Leny : remontée à la surface | - | 4 | 3D | P1
+VOIX-091 | Leny : réveil pendu par les pieds | - | 3 | 3D | P1
+VOIX-092 | Leny : couper la liane et tomber | - | 3 | 3D | P1
+VOIX-093 | Leny : réveil au respawn | - | 3 | 3D | P1
+VOIX-094 | Leny : se soigner (bandage serré) | - | 3 | 3D | P1
+VOIX-095 | Leny : rire | - | 3 | 3D | P1
+VOIX-096 | Leny : soupir | - | 3 | 3D | P1
+VOIX-097 | Leny : brûlure | - | 4 | 3D | P1
+VOIX-098 | Leny : à terre, appel à l'aide | - | 4 | 3D | P1
+VOIX-099 | Leny : réanimé | - | 3 | 3D | P1
+VOIX-100 | Ronnie : effort léger | - | 8 | 3D | P1
+VOIX-101 | Ronnie : effort lourd (frappe forte, porter) | - | 8 | 3D | P1
+VOIX-102 | Ronnie : douleur légère | - | 8 | 3D | P1
+VOIX-103 | Ronnie : douleur forte | - | 8 | 3D | P1
+VOIX-104 | Ronnie : mort | - | 4 | 3D | P1
+VOIX-105 | Ronnie : chute / atterrissage dur | - | 4 | 3D | P1
+VOIX-106 | Ronnie : essoufflement (après sprint) | - | 6 | 3D | P1
+VOIX-107 | Ronnie : respiration calme (boucle) | - | 2 | 3D | P1
+VOIX-108 | Ronnie : respiration paniquée | - | 4 | 3D | P1
+VOIX-109 | Ronnie : retenir sa respiration | - | 3 | 3D | P1
+VOIX-110 | Ronnie : reprendre son souffle | - | 4 | 3D | P1
+VOIX-111 | Ronnie : toux | - | 4 | 3D | P1
+VOIX-112 | Ronnie : éternuement | - | 2 | 3D | P1
+VOIX-113 | Ronnie : manger | - | 4 | 3D | P1
+VOIX-114 | Ronnie : boire | - | 4 | 3D | P1
+VOIX-115 | Ronnie : dégoût (viande crue / pourrie) | - | 3 | 3D | P1
+VOIX-116 | Ronnie : ventre qui gargouille (faim) | - | 3 | 3D | P1
+VOIX-117 | Ronnie : soif (gorge sèche) | - | 3 | 3D | P1
+VOIX-118 | Ronnie : frissons (froid / mouillé) | - | 3 | 3D | P1
+VOIX-119 | Ronnie : bâillement (fatigue) | - | 3 | 3D | P1
+VOIX-120 | Ronnie : surprise / sursaut | - | 6 | 3D | P1
+VOIX-121 | Ronnie : terreur (mutant aperçu) | - | 6 | 3D | P1
+VOIX-122 | Ronnie : noyade | - | 3 | 3D | P1
+VOIX-123 | Ronnie : remontée à la surface | - | 4 | 3D | P1
+VOIX-124 | Ronnie : réveil pendu par les pieds | - | 3 | 3D | P1
+VOIX-125 | Ronnie : couper la liane et tomber | - | 3 | 3D | P1
+VOIX-126 | Ronnie : réveil au respawn | - | 3 | 3D | P1
+VOIX-127 | Ronnie : se soigner (bandage serré) | - | 3 | 3D | P1
+VOIX-128 | Ronnie : rire | - | 3 | 3D | P1
+VOIX-129 | Ronnie : soupir | - | 3 | 3D | P1
+VOIX-130 | Ronnie : brûlure | - | 4 | 3D | P1
+VOIX-131 | Ronnie : à terre, appel à l'aide | - | 4 | 3D | P1
+VOIX-132 | Ronnie : réanimé | - | 3 | 3D | P1
+VOIX-133 | Elio : réplique « Par ici ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-134 | Elio : réplique « Attention ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-135 | Elio : réplique « Derrière toi ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-136 | Elio : réplique « J'ai trouvé quelque chose » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-137 | Elio : réplique « Il me faut du bois » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-138 | Elio : réplique « J'ai faim » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-139 | Elio : réplique « J'ai soif » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-140 | Elio : réplique « Je suis blessé » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-141 | Elio : réplique « Aidez-moi ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-142 | Elio : réplique « On se replie ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-143 | Elio : réplique « Je recharge » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-144 | Elio : réplique « Plus de munitions » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-145 | Elio : réplique « C'est quoi ce bruit ? » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-146 | Elio : réplique « Tu as entendu ? » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-147 | Elio : réplique « On campe ici ? » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-148 | Elio : réplique « Bien joué » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-149 | Elio : réplique « Je te suis » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-150 | Elio : réplique « Attends-moi » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-151 | Elio : réplique « Je vais chercher des pierres » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-152 | Elio : réplique « Bonne nuit » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-153 | Elio : réplique « Il fait nuit, on rentre » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-154 | Elio : réplique « Il pleut, à l'abri » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-155 | Elio : réplique « Je vois un animal » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-156 | Elio : réplique « Il y a un mutant » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-157 | Elio : réplique « Ne bouge pas » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-158 | Elio : réplique « Cours ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-159 | Elio : réplique « Je suis à terre » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-160 | Elio : réplique « Merci » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-161 | Elio : réplique « Regarde ça » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-162 | Elio : réplique « Je pose un plan ici » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-163 | Allan : réplique « Par ici ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-164 | Allan : réplique « Attention ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-165 | Allan : réplique « Derrière toi ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-166 | Allan : réplique « J'ai trouvé quelque chose » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-167 | Allan : réplique « Il me faut du bois » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-168 | Allan : réplique « J'ai faim » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-169 | Allan : réplique « J'ai soif » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-170 | Allan : réplique « Je suis blessé » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-171 | Allan : réplique « Aidez-moi ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-172 | Allan : réplique « On se replie ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-173 | Allan : réplique « Je recharge » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-174 | Allan : réplique « Plus de munitions » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-175 | Allan : réplique « C'est quoi ce bruit ? » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-176 | Allan : réplique « Tu as entendu ? » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-177 | Allan : réplique « On campe ici ? » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-178 | Allan : réplique « Bien joué » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-179 | Allan : réplique « Je te suis » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-180 | Allan : réplique « Attends-moi » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-181 | Allan : réplique « Je vais chercher des pierres » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-182 | Allan : réplique « Bonne nuit » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-183 | Allan : réplique « Il fait nuit, on rentre » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-184 | Allan : réplique « Il pleut, à l'abri » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-185 | Allan : réplique « Je vois un animal » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-186 | Allan : réplique « Il y a un mutant » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-187 | Allan : réplique « Ne bouge pas » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-188 | Allan : réplique « Cours ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-189 | Allan : réplique « Je suis à terre » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-190 | Allan : réplique « Merci » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-191 | Allan : réplique « Regarde ça » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-192 | Allan : réplique « Je pose un plan ici » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-193 | Leny : réplique « Par ici ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-194 | Leny : réplique « Attention ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-195 | Leny : réplique « Derrière toi ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-196 | Leny : réplique « J'ai trouvé quelque chose » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-197 | Leny : réplique « Il me faut du bois » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-198 | Leny : réplique « J'ai faim » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-199 | Leny : réplique « J'ai soif » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-200 | Leny : réplique « Je suis blessé » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-201 | Leny : réplique « Aidez-moi ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-202 | Leny : réplique « On se replie ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-203 | Leny : réplique « Je recharge » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-204 | Leny : réplique « Plus de munitions » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-205 | Leny : réplique « C'est quoi ce bruit ? » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-206 | Leny : réplique « Tu as entendu ? » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-207 | Leny : réplique « On campe ici ? » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-208 | Leny : réplique « Bien joué » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-209 | Leny : réplique « Je te suis » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-210 | Leny : réplique « Attends-moi » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-211 | Leny : réplique « Je vais chercher des pierres » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-212 | Leny : réplique « Bonne nuit » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-213 | Leny : réplique « Il fait nuit, on rentre » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-214 | Leny : réplique « Il pleut, à l'abri » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-215 | Leny : réplique « Je vois un animal » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-216 | Leny : réplique « Il y a un mutant » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-217 | Leny : réplique « Ne bouge pas » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-218 | Leny : réplique « Cours ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-219 | Leny : réplique « Je suis à terre » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-220 | Leny : réplique « Merci » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-221 | Leny : réplique « Regarde ça » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-222 | Leny : réplique « Je pose un plan ici » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-223 | Ronnie : réplique « Par ici ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-224 | Ronnie : réplique « Attention ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-225 | Ronnie : réplique « Derrière toi ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-226 | Ronnie : réplique « J'ai trouvé quelque chose » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-227 | Ronnie : réplique « Il me faut du bois » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-228 | Ronnie : réplique « J'ai faim » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-229 | Ronnie : réplique « J'ai soif » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-230 | Ronnie : réplique « Je suis blessé » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-231 | Ronnie : réplique « Aidez-moi ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-232 | Ronnie : réplique « On se replie ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-233 | Ronnie : réplique « Je recharge » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-234 | Ronnie : réplique « Plus de munitions » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-235 | Ronnie : réplique « C'est quoi ce bruit ? » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-236 | Ronnie : réplique « Tu as entendu ? » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-237 | Ronnie : réplique « On campe ici ? » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-238 | Ronnie : réplique « Bien joué » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-239 | Ronnie : réplique « Je te suis » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-240 | Ronnie : réplique « Attends-moi » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-241 | Ronnie : réplique « Je vais chercher des pierres » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-242 | Ronnie : réplique « Bonne nuit » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-243 | Ronnie : réplique « Il fait nuit, on rentre » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-244 | Ronnie : réplique « Il pleut, à l'abri » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-245 | Ronnie : réplique « Je vois un animal » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-246 | Ronnie : réplique « Il y a un mutant » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-247 | Ronnie : réplique « Ne bouge pas » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-248 | Ronnie : réplique « Cours ! » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-249 | Ronnie : réplique « Je suis à terre » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-250 | Ronnie : réplique « Merci » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-251 | Ronnie : réplique « Regarde ça » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-252 | Ronnie : réplique « Je pose un plan ici » | joueur IA / compagnon et ping coop | 3 | 3D | P2
+VOIX-253 | Allan : commentaires de journaliste en filmant (lieux clés) | à écrire avec le scénario | 40 | 3D | P3
+VOIX-254 | Ronnie : remarques scientifiques (plantes, labo) | à écrire avec le scénario | 40 | 3D | P3
+VOIX-255 | Leny : ordres tactiques (légionnaire) | - | 20 | 3D | P3
+VOIX-256 | Elio : remarques commando (armes, pièges) | - | 20 | 3D | P3
+VOIX-257 | Échantillons de voix des 4 joueurs pour le clonage par les mutants | phrases neutres longues à enregistrer, base du système de voix imitées | 30 | — | P2
+
+##############################################################################
+# ARB — Arbres, bois et récolte
+##############################################################################
+ARB-001 | Hache sur petit arbre | coup + éclats | 10 | 3D | P1
+ARB-002 | Machette / couteau sur petit arbre | - | 6 | 3D | P2
+ARB-003 | Petit arbre : craquement avant chute | - | 4 | 3D | P1
+ARB-004 | Petit arbre : chute (bascule, branches qui fouettent) | - | 4 | 3D | P1
+ARB-005 | Petit arbre : impact au sol | - | 4 | 3D | P1
+ARB-006 | Hache sur arbre moyen | coup + éclats | 10 | 3D | P1
+ARB-007 | Machette / couteau sur arbre moyen | - | 6 | 3D | P2
+ARB-008 | Arbre moyen : craquement avant chute | - | 4 | 3D | P1
+ARB-009 | Arbre moyen : chute (bascule, branches qui fouettent) | - | 4 | 3D | P1
+ARB-010 | Arbre moyen : impact au sol | - | 4 | 3D | P1
+ARB-011 | Hache sur gros arbre | coup + éclats | 10 | 3D | P1
+ARB-012 | Machette / couteau sur gros arbre | - | 6 | 3D | P2
+ARB-013 | Gros arbre : craquement avant chute | - | 4 | 3D | P1
+ARB-014 | Gros arbre : chute (bascule, branches qui fouettent) | - | 4 | 3D | P1
+ARB-015 | Gros arbre : impact au sol | - | 4 | 3D | P1
+ARB-016 | Hache sur palmier | coup + éclats | 10 | 3D | P1
+ARB-017 | Machette / couteau sur palmier | - | 6 | 3D | P2
+ARB-018 | Palmier : craquement avant chute | - | 4 | 3D | P1
+ARB-019 | Palmier : chute (bascule, branches qui fouettent) | - | 4 | 3D | P1
+ARB-020 | Palmier : impact au sol | - | 4 | 3D | P1
+ARB-021 | Hache sur bambou | coup + éclats | 10 | 3D | P1
+ARB-022 | Machette / couteau sur bambou | - | 6 | 3D | P2
+ARB-023 | Bambou : craquement avant chute | - | 4 | 3D | P1
+ARB-024 | Bambou : chute (bascule, branches qui fouettent) | - | 4 | 3D | P1
+ARB-025 | Bambou : impact au sol | - | 4 | 3D | P1
+ARB-026 | Hache sur arbre mort sec | coup + éclats | 10 | 3D | P1
+ARB-027 | Machette / couteau sur arbre mort sec | - | 6 | 3D | P2
+ARB-028 | Arbre mort sec : craquement avant chute | - | 4 | 3D | P1
+ARB-029 | Arbre mort sec : chute (bascule, branches qui fouettent) | - | 4 | 3D | P1
+ARB-030 | Arbre mort sec : impact au sol | - | 4 | 3D | P1
+ARB-031 | Hache sur arbre de bois dur (fromager) | coup + éclats | 10 | 3D | P1
+ARB-032 | Machette / couteau sur arbre de bois dur (fromager) | - | 6 | 3D | P2
+ARB-033 | Arbre de bois dur (fromager) : craquement avant chute | - | 4 | 3D | P1
+ARB-034 | Arbre de bois dur (fromager) : chute (bascule, branches qui fouettent) | - | 4 | 3D | P1
+ARB-035 | Arbre de bois dur (fromager) : impact au sol | - | 4 | 3D | P1
+ARB-036 | Feuilles et branches qui retombent après la chute | - | 8 | 3D | P1
+ARB-037 | Arbre qui s'accroche dans un autre | - | 3 | 3D | P2
+ARB-038 | Découpe d'un tronc en bûches | - | 8 | 3D | P1
+ARB-039 | Souche qui se fend | - | 4 | 3D | P1
+ARB-040 | Bûche : ramasser | - | 6 | 3D | P1
+ARB-041 | Bûche : porter sur l'épaule (pas lourds) | - | 4 | 3D | P1
+ARB-042 | Bûche : lâcher au sol | - | 8 | 3D | P1
+ARB-043 | Bûche : rouler dans la pente | - | 4 | 3D | P1
+ARB-044 | Bûche : tomber dans l'eau | - | 4 | 3D | P1
+ARB-045 | Bûche : poser sur une pile | - | 6 | 3D | P1
+ARB-046 | Ramasser : bâton | - | 4 | 3D | P1
+ARB-047 | Ramasser : pierre | - | 4 | 3D | P1
+ARB-048 | Ramasser : petite pierre (lancer) | - | 4 | 3D | P1
+ARB-049 | Ramasser : feuilles / palmes | - | 4 | 3D | P1
+ARB-050 | Ramasser : liane / corde | - | 4 | 3D | P1
+ARB-051 | Ramasser : plante médicinale | - | 4 | 3D | P1
+ARB-052 | Ramasser : baies | - | 4 | 3D | P1
+ARB-053 | Ramasser : champignon | - | 4 | 3D | P1
+ARB-054 | Ramasser : fruit | - | 4 | 3D | P1
+ARB-055 | Ramasser : noix de coco | - | 4 | 3D | P1
+ARB-056 | Ramasser : canne à sucre | - | 4 | 3D | P1
+ARB-057 | Ramasser : racine (déterrer) | - | 4 | 3D | P1
+ARB-058 | Ramasser : écorce | - | 4 | 3D | P1
+ARB-059 | Ramasser : résine | - | 4 | 3D | P1
+ARB-060 | Ramasser : plume | - | 4 | 3D | P1
+ARB-061 | Ramasser : os | - | 4 | 3D | P1
+ARB-062 | Ramasser : plaque de tôle | - | 4 | 3D | P1
+ARB-063 | Ramasser : planche récupérée | - | 4 | 3D | P1
+ARB-064 | Ramasser : chiffon / tissu | - | 4 | 3D | P1
+ARB-065 | Ramasser : câble électrique | - | 4 | 3D | P1
+ARB-066 | Ramasser : pièce métallique | - | 4 | 3D | P1
+ARB-067 | Ramasser : bidon / jerrican | - | 4 | 3D | P1
+ARB-068 | Ramasser : batterie | - | 4 | 3D | P1
+ARB-069 | Ramasser : munitions (boîte) | - | 4 | 3D | P1
+ARB-070 | Ramasser : pièce d'arme | - | 4 | 3D | P1
+ARB-071 | Ramasser : casque militaire | - | 4 | 3D | P1
+ARB-072 | Ramasser : conserve | - | 4 | 3D | P1
+ARB-073 | Ramasser : bouteille d'eau | - | 4 | 3D | P1
+ARB-074 | Ramasser : médicaments | - | 4 | 3D | P1
+ARB-075 | Ramasser : fusée éclairante | - | 4 | 3D | P1
+ARB-076 | Ramasser : pièce de monnaie (les 4 pièces finales) | - | 4 | 3D | P1
+ARB-077 | Ramasser : carte / document | - | 4 | 3D | P1
+ARB-078 | Ramasser : cassette / enregistrement | - | 4 | 3D | P1
+ARB-079 | Ramasser : clé / badge | - | 4 | 3D | P1
+ARB-080 | Pioche sur roche | - | 10 | 3D | P1
+ARB-081 | Pioche : roche qui se brise | - | 6 | 3D | P1
+ARB-082 | Ouvrir une noix de coco | - | 4 | 3D | P2
+ARB-083 | Pierre qui tombe d'une pile | - | 4 | 3D | P1
+ARB-084 | Lancer une pierre (vol + impact sol / bois / eau) | - | 12 | 3D | P2
+
+##############################################################################
+# CON — Construction (plans, dépôts, structures)
+##############################################################################
+CON-001 | Construction : ouvrir le livre de construction | - | 2 | 2D/3D | P1
+CON-002 | Construction : tourner une page | - | 6 | 2D/3D | P1
+CON-003 | Construction : choisir une recette | - | 3 | 2D/3D | P1
+CON-004 | Construction : fantôme : position valide | - | 2 | 2D/3D | P1
+CON-005 | Construction : fantôme : position invalide | - | 2 | 2D/3D | P1
+CON-006 | Construction : fantôme : rotation | - | 4 | 2D/3D | P1
+CON-007 | Construction : poser un plan au sol | - | 4 | 2D/3D | P1
+CON-008 | Construction : annuler un plan (maintenir C) | - | 3 | 2D/3D | P1
+CON-009 | Construction : plan terminé (structure finie) | - | 3 | 2D/3D | P1
+CON-010 | Bûche : déposer sur le chantier | - | 6 | 3D | P1
+CON-011 | Bûche : pièce qui se met en place | - | 6 | 3D | P1
+CON-012 | Bûche : démonter | - | 4 | 3D | P1
+CON-013 | Bûche : touché (dégât) | - | 6 | 3D | P1
+CON-014 | Bûche : détruit | - | 4 | 3D | P1
+CON-015 | Bâton : déposer sur le chantier | - | 6 | 3D | P1
+CON-016 | Bâton : pièce qui se met en place | - | 6 | 3D | P1
+CON-017 | Bâton : démonter | - | 4 | 3D | P1
+CON-018 | Bâton : touché (dégât) | - | 6 | 3D | P1
+CON-019 | Bâton : détruit | - | 4 | 3D | P1
+CON-020 | Pierre : déposer sur le chantier | - | 6 | 3D | P1
+CON-021 | Pierre : pièce qui se met en place | - | 6 | 3D | P1
+CON-022 | Pierre : démonter | - | 4 | 3D | P1
+CON-023 | Pierre : touché (dégât) | - | 6 | 3D | P1
+CON-024 | Pierre : détruit | - | 4 | 3D | P1
+CON-025 | Corde / liane : déposer sur le chantier | - | 6 | 3D | P1
+CON-026 | Corde / liane : pièce qui se met en place | - | 6 | 3D | P1
+CON-027 | Corde / liane : démonter | - | 4 | 3D | P1
+CON-028 | Corde / liane : touché (dégât) | - | 6 | 3D | P1
+CON-029 | Corde / liane : détruit | - | 4 | 3D | P1
+CON-030 | Feuilles / palmes : déposer sur le chantier | - | 6 | 3D | P1
+CON-031 | Feuilles / palmes : pièce qui se met en place | - | 6 | 3D | P1
+CON-032 | Feuilles / palmes : démonter | - | 4 | 3D | P1
+CON-033 | Feuilles / palmes : touché (dégât) | - | 6 | 3D | P1
+CON-034 | Feuilles / palmes : détruit | - | 4 | 3D | P1
+CON-035 | Planche : déposer sur le chantier | - | 6 | 3D | P1
+CON-036 | Planche : pièce qui se met en place | - | 6 | 3D | P1
+CON-037 | Planche : démonter | - | 4 | 3D | P1
+CON-038 | Planche : touché (dégât) | - | 6 | 3D | P1
+CON-039 | Planche : détruit | - | 4 | 3D | P1
+CON-040 | Tôle : déposer sur le chantier | - | 6 | 3D | P1
+CON-041 | Tôle : pièce qui se met en place | - | 6 | 3D | P1
+CON-042 | Tôle : démonter | - | 4 | 3D | P1
+CON-043 | Tôle : touché (dégât) | - | 6 | 3D | P1
+CON-044 | Tôle : détruit | - | 4 | 3D | P1
+CON-045 | Boue / argile : déposer sur le chantier | - | 6 | 3D | P1
+CON-046 | Boue / argile : pièce qui se met en place | - | 6 | 3D | P1
+CON-047 | Boue / argile : démonter | - | 4 | 3D | P1
+CON-048 | Boue / argile : touché (dégât) | - | 6 | 3D | P1
+CON-049 | Boue / argile : détruit | - | 4 | 3D | P1
+CON-050 | Abri : structure terminée | - | 2 | 3D | P2
+CON-051 | Abri : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-052 | Feu de camp : structure terminée | - | 2 | 3D | P2
+CON-053 | Feu de camp : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-054 | Cabane : structure terminée | - | 2 | 3D | P2
+CON-055 | Cabane : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-056 | Mur de rondins : structure terminée | - | 2 | 3D | P2
+CON-057 | Mur de rondins : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-058 | Porte en bois : structure terminée | - | 2 | 3D | P2
+CON-059 | Porte en bois : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-060 | Portail : structure terminée | - | 2 | 3D | P2
+CON-061 | Portail : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-062 | Trappe : structure terminée | - | 2 | 3D | P2
+CON-063 | Trappe : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-064 | Escalier : structure terminée | - | 2 | 3D | P2
+CON-065 | Escalier : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-066 | Échelle : structure terminée | - | 2 | 3D | P2
+CON-067 | Échelle : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-068 | Plateforme surélevée : structure terminée | - | 2 | 3D | P2
+CON-069 | Plateforme surélevée : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-070 | Lit / hamac : structure terminée | - | 2 | 3D | P2
+CON-071 | Lit / hamac : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-072 | Étagère / stockage : structure terminée | - | 2 | 3D | P2
+CON-073 | Étagère / stockage : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-074 | Râtelier d'armes : structure terminée | - | 2 | 3D | P2
+CON-075 | Râtelier d'armes : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-076 | Séchoir à viande : structure terminée | - | 2 | 3D | P2
+CON-077 | Séchoir à viande : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-078 | Récupérateur d'eau de pluie : structure terminée | - | 2 | 3D | P2
+CON-079 | Récupérateur d'eau de pluie : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-080 | Piège à collet : structure terminée | - | 2 | 3D | P2
+CON-081 | Piège à collet : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-082 | Piège à fosse : structure terminée | - | 2 | 3D | P2
+CON-083 | Piège à fosse : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-084 | Piège à pieux : structure terminée | - | 2 | 3D | P2
+CON-085 | Piège à pieux : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-086 | Alarme (cordes et canettes) : structure terminée | - | 2 | 3D | P2
+CON-087 | Alarme (cordes et canettes) : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-088 | Radeau : structure terminée | - | 2 | 3D | P2
+CON-089 | Radeau : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-090 | Tour de guet : structure terminée | - | 2 | 3D | P2
+CON-091 | Tour de guet : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-092 | Palissade défensive : structure terminée | - | 2 | 3D | P2
+CON-093 | Palissade défensive : utilisation (ouvrir, s'allonger, déclencher…) | - | 4 | 3D | P2
+CON-094 | Structure en bois qui craque au vent / sous le poids | - | 10 | 3D | P1
+CON-095 | Effondrement de structure | - | 4 | 3D | P1
+
+##############################################################################
+# SUR — Feu, cuisine, besoins de survie, soins
+##############################################################################
+SUR-001 | Briquet : ouvrir le capot | - | 4 | 3D | P1
+SUR-002 | Briquet : molette (étincelle ratée) | - | 6 | 3D | P1
+SUR-003 | Briquet : flamme qui prend | - | 4 | 3D | P1
+SUR-004 | Briquet : fermer | - | 4 | 3D | P1
+SUR-005 | Allumer un feu de camp | - | 4 | 3D | P1
+SUR-006 | Feu petit : crépitement | boucle | 3 | 3D | P1
+SUR-007 | Feu moyen : crépitement | boucle | 3 | 3D | P1
+SUR-008 | Feu gros : crépitement | boucle | 3 | 3D | P1
+SUR-009 | Feu : bûche ajoutée | - | 6 | 3D | P1
+SUR-010 | Feu : craquement / éclat | one-shots | 12 | 3D | P1
+SUR-011 | Feu : s'éteint sous la pluie | - | 3 | 3D | P1
+SUR-012 | Feu : éteint à l'eau | - | 3 | 3D | P1
+SUR-013 | Feu : braises qui meurent | boucle | 2 | 3D | P1
+SUR-014 | Torche : allumer / brûler / éteindre | - | 9 | 3D | P1
+SUR-015 | Cuisson viande : poser sur le feu | - | 3 | 3D | P1
+SUR-016 | Cuisson viande : grésillement | boucle | 3 | 3D | P1
+SUR-017 | Cuisson viande : prêt / brûlé | - | 3 | 3D | P1
+SUR-018 | Cuisson poisson : poser sur le feu | - | 3 | 3D | P1
+SUR-019 | Cuisson poisson : grésillement | boucle | 3 | 3D | P1
+SUR-020 | Cuisson poisson : prêt / brûlé | - | 3 | 3D | P1
+SUR-021 | Cuisson fruit : poser sur le feu | - | 3 | 3D | P1
+SUR-022 | Cuisson fruit : grésillement | boucle | 3 | 3D | P1
+SUR-023 | Cuisson fruit : prêt / brûlé | - | 3 | 3D | P1
+SUR-024 | Cuisson eau (faire bouillir) : poser sur le feu | - | 3 | 3D | P1
+SUR-025 | Cuisson eau (faire bouillir) : grésillement | boucle | 3 | 3D | P1
+SUR-026 | Cuisson eau (faire bouillir) : prêt / brûlé | - | 3 | 3D | P1
+SUR-027 | Manger : viande cuite | - | 4 | 3D | P1
+SUR-028 | Manger : viande crue | - | 4 | 3D | P1
+SUR-029 | Manger : poisson | - | 4 | 3D | P1
+SUR-030 | Manger : fruit juteux | - | 4 | 3D | P1
+SUR-031 | Manger : baies | - | 4 | 3D | P1
+SUR-032 | Manger : noix | - | 4 | 3D | P1
+SUR-033 | Manger : champignon | - | 4 | 3D | P1
+SUR-034 | Manger : conserve | - | 4 | 3D | P1
+SUR-035 | Manger : barre / ration | - | 4 | 3D | P1
+SUR-036 | Manger : insecte (larve) | - | 4 | 3D | P1
+SUR-037 | Ouvrir une conserve (couteau) | - | 4 | 3D | P1
+SUR-038 | Boire : gourde | - | 4 | 3D | P1
+SUR-039 | Boire : bouteille | - | 4 | 3D | P1
+SUR-040 | Boire : noix de coco | - | 4 | 3D | P1
+SUR-041 | Boire : à la main | - | 4 | 3D | P1
+SUR-042 | Boire : eau sale (dégoût) | - | 4 | 3D | P1
+SUR-043 | Remplir / reboucher la gourde | - | 6 | 3D | P1
+SUR-044 | Viande qui pourrit (mouches) | boucle | 2 | 3D | P2
+SUR-045 | Dormir : s'allonger, fondu, réveil | - | 6 | 2D | P1
+SUR-046 | Soin : bandage | - | 4 | 3D | P2
+SUR-047 | Soin : désinfectant | - | 4 | 3D | P2
+SUR-048 | Soin : pilule | - | 4 | 3D | P2
+SUR-049 | Soin : seringue / injection | - | 4 | 3D | P2
+SUR-050 | Soin : attelle | - | 4 | 3D | P2
+SUR-051 | Soin : plante médicinale mâchée | - | 4 | 3D | P2
+SUR-052 | Soin : retirer une sangsue | - | 4 | 3D | P2
+SUR-053 | Soin : retirer une épine / flèche | - | 4 | 3D | P2
+SUR-054 | Soin : brûler une plaie | - | 4 | 3D | P2
+SUR-055 | Battement de cœur (santé basse) | boucle à 3 vitesses | 3 | 2D | P1
+SUR-056 | Acouphène (après explosion / coup de feu proche) | - | 3 | 2D | P2
+SUR-057 | Vision floue / malaise | - | 3 | 2D | P3
+SUR-058 | Empoisonnement / venin | - | 3 | 2D | P2
+
+##############################################################################
+# INV — Sac, inventaire, fabrication, objets
+##############################################################################
+INV-001 | Sac : ouvrir le sac | - | 3 | 2D | P1
+INV-002 | Sac : fermer le sac | - | 3 | 2D | P1
+INV-003 | Sac : survol d'un objet | - | 4 | 2D | P1
+INV-004 | Sac : sac trop lourd (refus) | - | 2 | 2D | P1
+INV-005 | Sac : objet équipé en main | - | 4 | 2D | P1
+INV-006 | Sac : objet rangé | - | 4 | 2D | P1
+INV-007 | Sac : objet jeté au sol | - | 4 | 2D | P1
+INV-008 | Objet métal : prendre | - | 4 | 2D | P1
+INV-009 | Objet métal : poser | - | 4 | 2D | P1
+INV-010 | Objet métal : tombe au sol | - | 4 | 3D | P1
+INV-011 | Objet bois : prendre | - | 4 | 2D | P1
+INV-012 | Objet bois : poser | - | 4 | 2D | P1
+INV-013 | Objet bois : tombe au sol | - | 4 | 3D | P1
+INV-014 | Objet tissu : prendre | - | 4 | 2D | P1
+INV-015 | Objet tissu : poser | - | 4 | 2D | P1
+INV-016 | Objet tissu : tombe au sol | - | 4 | 3D | P1
+INV-017 | Objet nourriture : prendre | - | 4 | 2D | P1
+INV-018 | Objet nourriture : poser | - | 4 | 2D | P1
+INV-019 | Objet nourriture : tombe au sol | - | 4 | 3D | P1
+INV-020 | Objet liquide : prendre | - | 4 | 2D | P1
+INV-021 | Objet liquide : poser | - | 4 | 2D | P1
+INV-022 | Objet liquide : tombe au sol | - | 4 | 3D | P1
+INV-023 | Objet munitions : prendre | - | 4 | 2D | P1
+INV-024 | Objet munitions : poser | - | 4 | 2D | P1
+INV-025 | Objet munitions : tombe au sol | - | 4 | 3D | P1
+INV-026 | Objet plante : prendre | - | 4 | 2D | P1
+INV-027 | Objet plante : poser | - | 4 | 2D | P1
+INV-028 | Objet plante : tombe au sol | - | 4 | 3D | P1
+INV-029 | Objet électronique : prendre | - | 4 | 2D | P1
+INV-030 | Objet électronique : poser | - | 4 | 2D | P1
+INV-031 | Objet électronique : tombe au sol | - | 4 | 3D | P1
+INV-032 | Objet verre : prendre | - | 4 | 2D | P1
+INV-033 | Objet verre : poser | - | 4 | 2D | P1
+INV-034 | Objet verre : tombe au sol | - | 4 | 3D | P1
+INV-035 | Objet corde : prendre | - | 4 | 2D | P1
+INV-036 | Objet corde : poser | - | 4 | 2D | P1
+INV-037 | Objet corde : tombe au sol | - | 4 | 3D | P1
+INV-038 | Objet os / dent : prendre | - | 4 | 2D | P1
+INV-039 | Objet os / dent : poser | - | 4 | 2D | P1
+INV-040 | Objet os / dent : tombe au sol | - | 4 | 3D | P1
+INV-041 | Objet papier : prendre | - | 4 | 2D | P1
+INV-042 | Objet papier : poser | - | 4 | 2D | P1
+INV-043 | Objet papier : tombe au sol | - | 4 | 3D | P1
+INV-044 | Fabrication : combiner deux objets | - | 6 | 2D | P1
+INV-045 | Fabrication : fabrication réussie | - | 4 | 2D | P1
+INV-046 | Fabrication : fabrication impossible | - | 2 | 2D | P1
+INV-047 | Fabrication : assembler arme (pièce qui s'emboîte) | - | 6 | 2D | P1
+INV-048 | Fabrication : tailler (couteau sur bois) | - | 6 | 2D | P1
+INV-049 | Fabrication : nouer une corde | - | 4 | 2D | P1
+INV-050 | Fabrication : coudre / attacher tissu | - | 4 | 2D | P1
+INV-051 | Fabrication : affûter une lame | - | 4 | 2D | P1
+INV-052 | Fabrication : réparer (outil) | - | 4 | 2D | P1
+INV-053 | GPS : allumer | - | 4 | 3D | P2
+INV-054 | GPS : éteindre | - | 4 | 3D | P2
+INV-055 | GPS : bip de position | - | 4 | 3D | P2
+INV-056 | GPS : bip de marqueur proche | - | 4 | 3D | P2
+INV-057 | GPS : batterie faible | - | 4 | 3D | P2
+INV-058 | GPS : zoom | - | 4 | 3D | P2
+INV-059 | Lampe torche : allumer / éteindre | - | 4 | 3D | P2
+INV-060 | Lampe torche : grésillement (pile faible) | - | 4 | 3D | P2
+INV-061 | Fusée éclairante : allumer | - | 4 | 3D | P2
+INV-062 | Fusée éclairante : brûle (boucle) | - | 4 | 3D | P2
+INV-063 | Caméra d'Allan : enregistrer | - | 4 | 3D | P2
+INV-064 | Caméra d'Allan : stop | - | 4 | 3D | P2
+INV-065 | Caméra d'Allan : zoom | - | 4 | 3D | P2
+INV-066 | Talkie-walkie : grésillement | - | 4 | 3D | P2
+INV-067 | Talkie-walkie : bip | - | 4 | 3D | P2
+INV-068 | Montre : bip | - | 4 | 3D | P2
+INV-069 | Jumelles : sortir / ranger | - | 4 | 3D | P2
+INV-070 | Carte papier : déplier / replier | - | 4 | 3D | P2
+INV-071 | Boussole : aiguille | - | 4 | 3D | P2
+INV-072 | Lunettes de plongée : mettre | - | 4 | 3D | P2
+INV-073 | Bouteille d'oxygène : ouvrir le robinet | - | 4 | 3D | P2
+INV-074 | Bouteille d'oxygène : respiration (boucle) | - | 4 | 3D | P2
+INV-075 | Bouteille d'oxygène : presque vide (alarme) | - | 4 | 3D | P2
+INV-076 | Tuba : respiration | - | 4 | 3D | P2
+INV-077 | Tuba : purge de l'eau | - | 4 | 3D | P2
+INV-078 | Piolet : planter dans la roche | - | 4 | 3D | P2
+INV-079 | Piolet : arracher | - | 4 | 3D | P2
+INV-080 | Corde : lancer | - | 4 | 3D | P2
+INV-081 | Corde : se tendre | - | 4 | 3D | P2
+INV-082 | Grappin : accrocher | - | 4 | 3D | P2
+
+##############################################################################
+# MEL — Combat au corps à corps
+##############################################################################
+MEL-001 | Couteau : sortir | - | 3 | 3D | P1
+MEL-002 | Couteau : ranger | - | 3 | 3D | P1
+MEL-003 | Couteau : swing léger | - | 8 | 3D | P1
+MEL-004 | Couteau : swing lourd (chargé) | - | 6 | 3D | P1
+MEL-005 | Couteau : swing dans le vide (whoosh) | - | 8 | 3D | P1
+MEL-006 | Couteau : impact chair | - | 10 | 3D | P1
+MEL-007 | Couteau : impact os | - | 6 | 3D | P1
+MEL-008 | Couteau : impact bois | - | 6 | 3D | P1
+MEL-009 | Couteau : impact pierre | - | 6 | 3D | P1
+MEL-010 | Couteau : impact métal | - | 6 | 3D | P1
+MEL-011 | Couteau : impact végétation | - | 6 | 3D | P1
+MEL-012 | Couteau : bloquer un coup | - | 6 | 3D | P1
+MEL-013 | Couteau : garde brisée | - | 4 | 3D | P1
+MEL-014 | Couteau : arme qui se casse | - | 2 | 3D | P1
+MEL-015 | Couteau : lancer l'arme | - | 3 | 3D | P1
+MEL-016 | Hache : sortir | - | 3 | 3D | P1
+MEL-017 | Hache : ranger | - | 3 | 3D | P1
+MEL-018 | Hache : swing léger | - | 8 | 3D | P1
+MEL-019 | Hache : swing lourd (chargé) | - | 6 | 3D | P1
+MEL-020 | Hache : swing dans le vide (whoosh) | - | 8 | 3D | P1
+MEL-021 | Hache : impact chair | - | 10 | 3D | P1
+MEL-022 | Hache : impact os | - | 6 | 3D | P1
+MEL-023 | Hache : impact bois | - | 6 | 3D | P1
+MEL-024 | Hache : impact pierre | - | 6 | 3D | P1
+MEL-025 | Hache : impact métal | - | 6 | 3D | P1
+MEL-026 | Hache : impact végétation | - | 6 | 3D | P1
+MEL-027 | Hache : bloquer un coup | - | 6 | 3D | P1
+MEL-028 | Hache : garde brisée | - | 4 | 3D | P1
+MEL-029 | Hache : arme qui se casse | - | 2 | 3D | P1
+MEL-030 | Hache : lancer l'arme | - | 3 | 3D | P1
+MEL-031 | Machette : sortir | - | 3 | 3D | P1
+MEL-032 | Machette : ranger | - | 3 | 3D | P1
+MEL-033 | Machette : swing léger | - | 8 | 3D | P1
+MEL-034 | Machette : swing lourd (chargé) | - | 6 | 3D | P1
+MEL-035 | Machette : swing dans le vide (whoosh) | - | 8 | 3D | P1
+MEL-036 | Machette : impact chair | - | 10 | 3D | P1
+MEL-037 | Machette : impact os | - | 6 | 3D | P1
+MEL-038 | Machette : impact bois | - | 6 | 3D | P1
+MEL-039 | Machette : impact pierre | - | 6 | 3D | P1
+MEL-040 | Machette : impact métal | - | 6 | 3D | P1
+MEL-041 | Machette : impact végétation | - | 6 | 3D | P1
+MEL-042 | Machette : bloquer un coup | - | 6 | 3D | P1
+MEL-043 | Machette : garde brisée | - | 4 | 3D | P1
+MEL-044 | Machette : arme qui se casse | - | 2 | 3D | P1
+MEL-045 | Machette : lancer l'arme | - | 3 | 3D | P1
+MEL-046 | Lance : sortir | - | 3 | 3D | P1
+MEL-047 | Lance : ranger | - | 3 | 3D | P1
+MEL-048 | Lance : swing léger | - | 8 | 3D | P1
+MEL-049 | Lance : swing lourd (chargé) | - | 6 | 3D | P1
+MEL-050 | Lance : swing dans le vide (whoosh) | - | 8 | 3D | P1
+MEL-051 | Lance : impact chair | - | 10 | 3D | P1
+MEL-052 | Lance : impact os | - | 6 | 3D | P1
+MEL-053 | Lance : impact bois | - | 6 | 3D | P1
+MEL-054 | Lance : impact pierre | - | 6 | 3D | P1
+MEL-055 | Lance : impact métal | - | 6 | 3D | P1
+MEL-056 | Lance : impact végétation | - | 6 | 3D | P1
+MEL-057 | Lance : bloquer un coup | - | 6 | 3D | P1
+MEL-058 | Lance : garde brisée | - | 4 | 3D | P1
+MEL-059 | Lance : arme qui se casse | - | 2 | 3D | P1
+MEL-060 | Lance : lancer l'arme | - | 3 | 3D | P1
+MEL-061 | Massue / bâton : sortir | - | 3 | 3D | P2
+MEL-062 | Massue / bâton : ranger | - | 3 | 3D | P2
+MEL-063 | Massue / bâton : swing léger | - | 8 | 3D | P2
+MEL-064 | Massue / bâton : swing lourd (chargé) | - | 6 | 3D | P2
+MEL-065 | Massue / bâton : swing dans le vide (whoosh) | - | 8 | 3D | P2
+MEL-066 | Massue / bâton : impact chair | - | 10 | 3D | P2
+MEL-067 | Massue / bâton : impact os | - | 6 | 3D | P2
+MEL-068 | Massue / bâton : impact bois | - | 6 | 3D | P2
+MEL-069 | Massue / bâton : impact pierre | - | 6 | 3D | P2
+MEL-070 | Massue / bâton : impact métal | - | 6 | 3D | P2
+MEL-071 | Massue / bâton : impact végétation | - | 6 | 3D | P2
+MEL-072 | Massue / bâton : bloquer un coup | - | 6 | 3D | P2
+MEL-073 | Massue / bâton : garde brisée | - | 4 | 3D | P2
+MEL-074 | Massue / bâton : arme qui se casse | - | 2 | 3D | P2
+MEL-075 | Massue / bâton : lancer l'arme | - | 3 | 3D | P2
+MEL-076 | Piolet : sortir | - | 3 | 3D | P2
+MEL-077 | Piolet : ranger | - | 3 | 3D | P2
+MEL-078 | Piolet : swing léger | - | 8 | 3D | P2
+MEL-079 | Piolet : swing lourd (chargé) | - | 6 | 3D | P2
+MEL-080 | Piolet : swing dans le vide (whoosh) | - | 8 | 3D | P2
+MEL-081 | Piolet : impact chair | - | 10 | 3D | P2
+MEL-082 | Piolet : impact os | - | 6 | 3D | P2
+MEL-083 | Piolet : impact bois | - | 6 | 3D | P2
+MEL-084 | Piolet : impact pierre | - | 6 | 3D | P2
+MEL-085 | Piolet : impact métal | - | 6 | 3D | P2
+MEL-086 | Piolet : impact végétation | - | 6 | 3D | P2
+MEL-087 | Piolet : bloquer un coup | - | 6 | 3D | P2
+MEL-088 | Piolet : garde brisée | - | 4 | 3D | P2
+MEL-089 | Piolet : arme qui se casse | - | 2 | 3D | P2
+MEL-090 | Piolet : lancer l'arme | - | 3 | 3D | P2
+MEL-091 | Pioche : sortir | - | 3 | 3D | P2
+MEL-092 | Pioche : ranger | - | 3 | 3D | P2
+MEL-093 | Pioche : swing léger | - | 8 | 3D | P2
+MEL-094 | Pioche : swing lourd (chargé) | - | 6 | 3D | P2
+MEL-095 | Pioche : swing dans le vide (whoosh) | - | 8 | 3D | P2
+MEL-096 | Pioche : impact chair | - | 10 | 3D | P2
+MEL-097 | Pioche : impact os | - | 6 | 3D | P2
+MEL-098 | Pioche : impact bois | - | 6 | 3D | P2
+MEL-099 | Pioche : impact pierre | - | 6 | 3D | P2
+MEL-100 | Pioche : impact métal | - | 6 | 3D | P2
+MEL-101 | Pioche : impact végétation | - | 6 | 3D | P2
+MEL-102 | Pioche : bloquer un coup | - | 6 | 3D | P2
+MEL-103 | Pioche : garde brisée | - | 4 | 3D | P2
+MEL-104 | Pioche : arme qui se casse | - | 2 | 3D | P2
+MEL-105 | Pioche : lancer l'arme | - | 3 | 3D | P2
+MEL-106 | Poings : sortir | - | 3 | 3D | P2
+MEL-107 | Poings : ranger | - | 3 | 3D | P2
+MEL-108 | Poings : swing léger | - | 8 | 3D | P2
+MEL-109 | Poings : swing lourd (chargé) | - | 6 | 3D | P2
+MEL-110 | Poings : swing dans le vide (whoosh) | - | 8 | 3D | P2
+MEL-111 | Poings : impact chair | - | 10 | 3D | P2
+MEL-112 | Poings : impact os | - | 6 | 3D | P2
+MEL-113 | Poings : impact bois | - | 6 | 3D | P2
+MEL-114 | Poings : impact pierre | - | 6 | 3D | P2
+MEL-115 | Poings : impact métal | - | 6 | 3D | P2
+MEL-116 | Poings : impact végétation | - | 6 | 3D | P2
+MEL-117 | Poings : bloquer un coup | - | 6 | 3D | P2
+MEL-118 | Poings : garde brisée | - | 4 | 3D | P2
+MEL-119 | Poings : arme qui se casse | - | 2 | 3D | P2
+MEL-120 | Poings : lancer l'arme | - | 3 | 3D | P2
+MEL-121 | Arme improvisée (tuyau, planche) : sortir | - | 3 | 3D | P2
+MEL-122 | Arme improvisée (tuyau, planche) : ranger | - | 3 | 3D | P2
+MEL-123 | Arme improvisée (tuyau, planche) : swing léger | - | 8 | 3D | P2
+MEL-124 | Arme improvisée (tuyau, planche) : swing lourd (chargé) | - | 6 | 3D | P2
+MEL-125 | Arme improvisée (tuyau, planche) : swing dans le vide (whoosh) | - | 8 | 3D | P2
+MEL-126 | Arme improvisée (tuyau, planche) : impact chair | - | 10 | 3D | P2
+MEL-127 | Arme improvisée (tuyau, planche) : impact os | - | 6 | 3D | P2
+MEL-128 | Arme improvisée (tuyau, planche) : impact bois | - | 6 | 3D | P2
+MEL-129 | Arme improvisée (tuyau, planche) : impact pierre | - | 6 | 3D | P2
+MEL-130 | Arme improvisée (tuyau, planche) : impact métal | - | 6 | 3D | P2
+MEL-131 | Arme improvisée (tuyau, planche) : impact végétation | - | 6 | 3D | P2
+MEL-132 | Arme improvisée (tuyau, planche) : bloquer un coup | - | 6 | 3D | P2
+MEL-133 | Arme improvisée (tuyau, planche) : garde brisée | - | 4 | 3D | P2
+MEL-134 | Arme improvisée (tuyau, planche) : arme qui se casse | - | 2 | 3D | P2
+MEL-135 | Arme improvisée (tuyau, planche) : lancer l'arme | - | 3 | 3D | P2
+MEL-136 | Esquive (Alt) | whoosh corporel | 6 | 3D | P1
+MEL-137 | Parade parfaite | - | 4 | 3D | P1
+MEL-138 | Coup critique / assassinat | - | 6 | 3D | P2
+MEL-139 | Tir allié (friendly fire) : impact sur un ami | - | 4 | 3D | P1
+
+##############################################################################
+# GORE — Impacts, sang et gore
+##############################################################################
+GORE-001 | Gore : éclaboussure de sang | - | 12 | 3D | P1
+GORE-002 | Gore : sang qui goutte | - | 8 | 3D | P1
+GORE-003 | Gore : blessure ouverte (chair) | - | 10 | 3D | P1
+GORE-004 | Gore : os qui casse | - | 10 | 3D | P1
+GORE-005 | Gore : craquement de nuque | - | 4 | 3D | P1
+GORE-006 | Gore : démembrement | - | 6 | 3D | P1
+GORE-007 | Gore : tête tranchée | - | 4 | 3D | P1
+GORE-008 | Gore : lame qui sort de la chair | - | 8 | 3D | P1
+GORE-009 | Gore : corps qui tombe : terre | - | 6 | 3D | P1
+GORE-010 | Gore : corps qui tombe : feuilles | - | 6 | 3D | P1
+GORE-011 | Gore : corps qui tombe : eau | - | 4 | 3D | P1
+GORE-012 | Gore : corps qui tombe : bois | - | 4 | 3D | P1
+GORE-013 | Gore : corps qui tombe : roche | - | 4 | 3D | P1
+GORE-014 | Gore : corps traîné au sol | - | 4 | 3D | P1
+GORE-015 | Gore : dépeçage (maintenir E) | - | 8 | 3D | P1
+GORE-016 | Gore : dépeçage : peau arrachée | - | 4 | 3D | P1
+GORE-017 | Gore : carcasse : mouches | - | 2 | 3D | P1
+GORE-018 | Gore : brûler des corps | - | 3 | 3D | P1
+GORE-019 | Gore : viscères | - | 6 | 3D | P1
+
+##############################################################################
+# ARM — Armes à feu et armes à distance
+##############################################################################
+ARM-001 | Pistolet : tir (proche, 1re personne) | - | 8 | 3D | P1
+ARM-002 | Pistolet : tir entendu par les autres (3e personne) | - | 6 | 3D | P1
+ARM-003 | Pistolet : queue de tir proche (extérieur) | - | 4 | 3D | P1
+ARM-004 | Pistolet : queue de tir lointaine (écho jungle) | - | 6 | 3D | P1
+ARM-005 | Pistolet : tir en intérieur / grotte (réverbération) | - | 4 | 3D | P1
+ARM-006 | Pistolet : mécanique (culasse, glissière) | - | 6 | 3D | P1
+ARM-007 | Pistolet : clic à vide | - | 4 | 3D | P1
+ARM-008 | Pistolet : rechargement : retirer chargeur | - | 3 | 3D | P1
+ARM-009 | Pistolet : rechargement : insérer chargeur | - | 3 | 3D | P1
+ARM-010 | Pistolet : rechargement : armer | - | 3 | 3D | P1
+ARM-011 | Pistolet : rechargement complet | - | 3 | 3D | P1
+ARM-012 | Pistolet : douille au sol : terre | - | 6 | 3D | P1
+ARM-013 | Pistolet : douille au sol : roche / métal | - | 6 | 3D | P1
+ARM-014 | Pistolet : douille dans l'eau | - | 3 | 3D | P1
+ARM-015 | Pistolet : sortir | - | 3 | 3D | P1
+ARM-016 | Pistolet : ranger | - | 3 | 3D | P1
+ARM-017 | Pistolet : viser (tissu, arme qui monte) | - | 3 | 3D | P1
+ARM-018 | Pistolet : enrayement | - | 2 | 3D | P1
+ARM-019 | Pistolet : silencieux (tir étouffé) | - | 6 | 3D | P1
+ARM-020 | Fusil d'assaut m4 : tir (proche, 1re personne) | - | 8 | 3D | P1
+ARM-021 | Fusil d'assaut m4 : tir entendu par les autres (3e personne) | - | 6 | 3D | P1
+ARM-022 | Fusil d'assaut m4 : queue de tir proche (extérieur) | - | 4 | 3D | P1
+ARM-023 | Fusil d'assaut m4 : queue de tir lointaine (écho jungle) | - | 6 | 3D | P1
+ARM-024 | Fusil d'assaut m4 : tir en intérieur / grotte (réverbération) | - | 4 | 3D | P1
+ARM-025 | Fusil d'assaut m4 : mécanique (culasse, glissière) | - | 6 | 3D | P1
+ARM-026 | Fusil d'assaut m4 : clic à vide | - | 4 | 3D | P1
+ARM-027 | Fusil d'assaut m4 : rechargement : retirer chargeur | - | 3 | 3D | P1
+ARM-028 | Fusil d'assaut m4 : rechargement : insérer chargeur | - | 3 | 3D | P1
+ARM-029 | Fusil d'assaut m4 : rechargement : armer | - | 3 | 3D | P1
+ARM-030 | Fusil d'assaut m4 : rechargement complet | - | 3 | 3D | P1
+ARM-031 | Fusil d'assaut m4 : douille au sol : terre | - | 6 | 3D | P1
+ARM-032 | Fusil d'assaut m4 : douille au sol : roche / métal | - | 6 | 3D | P1
+ARM-033 | Fusil d'assaut m4 : douille dans l'eau | - | 3 | 3D | P1
+ARM-034 | Fusil d'assaut m4 : sortir | - | 3 | 3D | P1
+ARM-035 | Fusil d'assaut m4 : ranger | - | 3 | 3D | P1
+ARM-036 | Fusil d'assaut m4 : viser (tissu, arme qui monte) | - | 3 | 3D | P1
+ARM-037 | Fusil d'assaut m4 : enrayement | - | 2 | 3D | P1
+ARM-038 | Fusil d'assaut m4 : silencieux (tir étouffé) | - | 6 | 3D | P1
+ARM-039 | Fusil de précision : tir (proche, 1re personne) | - | 8 | 3D | P1
+ARM-040 | Fusil de précision : tir entendu par les autres (3e personne) | - | 6 | 3D | P1
+ARM-041 | Fusil de précision : queue de tir proche (extérieur) | - | 4 | 3D | P1
+ARM-042 | Fusil de précision : queue de tir lointaine (écho jungle) | - | 6 | 3D | P1
+ARM-043 | Fusil de précision : tir en intérieur / grotte (réverbération) | - | 4 | 3D | P1
+ARM-044 | Fusil de précision : mécanique (culasse, glissière) | - | 6 | 3D | P1
+ARM-045 | Fusil de précision : clic à vide | - | 4 | 3D | P1
+ARM-046 | Fusil de précision : rechargement : retirer chargeur | - | 3 | 3D | P1
+ARM-047 | Fusil de précision : rechargement : insérer chargeur | - | 3 | 3D | P1
+ARM-048 | Fusil de précision : rechargement : armer | - | 3 | 3D | P1
+ARM-049 | Fusil de précision : rechargement complet | - | 3 | 3D | P1
+ARM-050 | Fusil de précision : douille au sol : terre | - | 6 | 3D | P1
+ARM-051 | Fusil de précision : douille au sol : roche / métal | - | 6 | 3D | P1
+ARM-052 | Fusil de précision : douille dans l'eau | - | 3 | 3D | P1
+ARM-053 | Fusil de précision : sortir | - | 3 | 3D | P1
+ARM-054 | Fusil de précision : ranger | - | 3 | 3D | P1
+ARM-055 | Fusil de précision : viser (tissu, arme qui monte) | - | 3 | 3D | P1
+ARM-056 | Fusil de précision : enrayement | - | 2 | 3D | P1
+ARM-057 | Fusil de précision : silencieux (tir étouffé) | - | 6 | 3D | P1
+ARM-058 | Fusil à pompe (si ajouté) : tir (proche, 1re personne) | - | 8 | 3D | P3
+ARM-059 | Fusil à pompe (si ajouté) : tir entendu par les autres (3e personne) | - | 6 | 3D | P3
+ARM-060 | Fusil à pompe (si ajouté) : queue de tir proche (extérieur) | - | 4 | 3D | P3
+ARM-061 | Fusil à pompe (si ajouté) : queue de tir lointaine (écho jungle) | - | 6 | 3D | P3
+ARM-062 | Fusil à pompe (si ajouté) : tir en intérieur / grotte (réverbération) | - | 4 | 3D | P3
+ARM-063 | Fusil à pompe (si ajouté) : mécanique (culasse, glissière) | - | 6 | 3D | P3
+ARM-064 | Fusil à pompe (si ajouté) : clic à vide | - | 4 | 3D | P3
+ARM-065 | Fusil à pompe (si ajouté) : rechargement : retirer chargeur | - | 3 | 3D | P3
+ARM-066 | Fusil à pompe (si ajouté) : rechargement : insérer chargeur | - | 3 | 3D | P3
+ARM-067 | Fusil à pompe (si ajouté) : rechargement : armer | - | 3 | 3D | P3
+ARM-068 | Fusil à pompe (si ajouté) : rechargement complet | - | 3 | 3D | P3
+ARM-069 | Fusil à pompe (si ajouté) : douille au sol : terre | - | 6 | 3D | P3
+ARM-070 | Fusil à pompe (si ajouté) : douille au sol : roche / métal | - | 6 | 3D | P3
+ARM-071 | Fusil à pompe (si ajouté) : douille dans l'eau | - | 3 | 3D | P3
+ARM-072 | Fusil à pompe (si ajouté) : sortir | - | 3 | 3D | P3
+ARM-073 | Fusil à pompe (si ajouté) : ranger | - | 3 | 3D | P3
+ARM-074 | Fusil à pompe (si ajouté) : viser (tissu, arme qui monte) | - | 3 | 3D | P3
+ARM-075 | Fusil à pompe (si ajouté) : enrayement | - | 2 | 3D | P3
+ARM-076 | Fusil à pompe (si ajouté) : silencieux (tir étouffé) | - | 6 | 3D | P3
+ARM-077 | Revolver (si ajouté) : tir (proche, 1re personne) | - | 8 | 3D | P3
+ARM-078 | Revolver (si ajouté) : tir entendu par les autres (3e personne) | - | 6 | 3D | P3
+ARM-079 | Revolver (si ajouté) : queue de tir proche (extérieur) | - | 4 | 3D | P3
+ARM-080 | Revolver (si ajouté) : queue de tir lointaine (écho jungle) | - | 6 | 3D | P3
+ARM-081 | Revolver (si ajouté) : tir en intérieur / grotte (réverbération) | - | 4 | 3D | P3
+ARM-082 | Revolver (si ajouté) : mécanique (culasse, glissière) | - | 6 | 3D | P3
+ARM-083 | Revolver (si ajouté) : clic à vide | - | 4 | 3D | P3
+ARM-084 | Revolver (si ajouté) : rechargement : retirer chargeur | - | 3 | 3D | P3
+ARM-085 | Revolver (si ajouté) : rechargement : insérer chargeur | - | 3 | 3D | P3
+ARM-086 | Revolver (si ajouté) : rechargement : armer | - | 3 | 3D | P3
+ARM-087 | Revolver (si ajouté) : rechargement complet | - | 3 | 3D | P3
+ARM-088 | Revolver (si ajouté) : douille au sol : terre | - | 6 | 3D | P3
+ARM-089 | Revolver (si ajouté) : douille au sol : roche / métal | - | 6 | 3D | P3
+ARM-090 | Revolver (si ajouté) : douille dans l'eau | - | 3 | 3D | P3
+ARM-091 | Revolver (si ajouté) : sortir | - | 3 | 3D | P3
+ARM-092 | Revolver (si ajouté) : ranger | - | 3 | 3D | P3
+ARM-093 | Revolver (si ajouté) : viser (tissu, arme qui monte) | - | 3 | 3D | P3
+ARM-094 | Revolver (si ajouté) : enrayement | - | 2 | 3D | P3
+ARM-095 | Revolver (si ajouté) : silencieux (tir étouffé) | - | 6 | 3D | P3
+ARM-096 | M4 : changement de mode de tir | - | 3 | 3D | P1
+ARM-097 | Fusil de précision : lunette (zoom) | - | 3 | 3D | P1
+ARM-098 | Fusil de précision : respiration retenue | - | 3 | 2D | P1
+ARM-099 | Arc : sortir | - | 3 | 3D | P1
+ARM-100 | Arc : encocher une flèche | - | 6 | 3D | P1
+ARM-101 | Arc : bander | - | 6 | 3D | P1
+ARM-102 | Arc : tenir bandé (tension, grincement) | - | 3 | 3D | P1
+ARM-103 | Arc : relâcher | - | 8 | 3D | P1
+ARM-104 | Arc : flèche en vol (sifflement) | - | 6 | 3D | P1
+ARM-105 | Arc : relâcher la tension sans tirer | - | 3 | 3D | P1
+ARM-106 | Arc : flèche ramassée | - | 4 | 3D | P1
+ARM-107 | Harpon : tir | - | 6 | 3D | P1
+ARM-108 | Harpon : rechargement | - | 4 | 3D | P1
+ARM-109 | Harpon : harpon en vol (air) | - | 3 | 3D | P1
+ARM-110 | Harpon : harpon sous l'eau | - | 4 | 3D | P1
+ARM-111 | Harpon : câble qui se déroule / ramené | - | 4 | 3D | P1
+ARM-112 | Lance-flammes : allumage de la veilleuse | - | 3 | 3D | P1
+ARM-113 | Lance-flammes : flamme (boucle) | - | 3 | 3D | P1
+ARM-114 | Lance-flammes : début de jet | - | 3 | 3D | P1
+ARM-115 | Lance-flammes : fin de jet | - | 3 | 3D | P1
+ARM-116 | Lance-flammes : réservoir presque vide | - | 2 | 3D | P1
+ARM-117 | Lance-flammes : plus de carburant | - | 2 | 3D | P1
+ARM-118 | Lance-flammes : ennemi en feu | - | 6 | 3D | P1
+ARM-119 | Impact de balle : chair | - | 8 | 3D | P1
+ARM-120 | Impact de flèche / carreau : chair | - | 6 | 3D | P1
+ARM-121 | Impact de balle : bois | - | 8 | 3D | P1
+ARM-122 | Impact de flèche / carreau : bois | - | 6 | 3D | P1
+ARM-123 | Impact de balle : terre | - | 8 | 3D | P1
+ARM-124 | Impact de flèche / carreau : terre | - | 6 | 3D | P1
+ARM-125 | Impact de balle : pierre | - | 8 | 3D | P1
+ARM-126 | Impact de flèche / carreau : pierre | - | 6 | 3D | P1
+ARM-127 | Impact de balle : métal | - | 8 | 3D | P1
+ARM-128 | Impact de flèche / carreau : métal | - | 6 | 3D | P1
+ARM-129 | Impact de balle : eau | - | 8 | 3D | P1
+ARM-130 | Impact de flèche / carreau : eau | - | 6 | 3D | P1
+ARM-131 | Impact de balle : feuillage | - | 8 | 3D | P1
+ARM-132 | Impact de flèche / carreau : feuillage | - | 6 | 3D | P1
+ARM-133 | Impact de balle : verre | - | 8 | 3D | P1
+ARM-134 | Impact de flèche / carreau : verre | - | 6 | 3D | P1
+ARM-135 | Impact de balle : os / armure de bois (mutant) | - | 8 | 3D | P1
+ARM-136 | Impact de flèche / carreau : os / armure de bois (mutant) | - | 6 | 3D | P1
+ARM-137 | Balle qui siffle près de la tête (whiz-by) | - | 8 | 3D | P1
+ARM-138 | Ricochet | - | 8 | 3D | P1
+ARM-139 | Explosion (bidon, piège, grenade) | proche et lointaine | 8 | 3D | P2
+ARM-140 | Débris après explosion | - | 6 | 3D | P2
+
+##############################################################################
+# ANI — Animaux sauvages
+##############################################################################
+ANI-001 | Capybara : idle (couinements) | - | 6 | 3D | P1
+ANI-002 | Capybara : broute | - | 6 | 3D | P1
+ANI-003 | Capybara : alerte (aboiement) | - | 6 | 3D | P1
+ANI-004 | Capybara : fuite | - | 6 | 3D | P1
+ANI-005 | Capybara : douleur | - | 6 | 3D | P1
+ANI-006 | Capybara : mort | - | 6 | 3D | P1
+ANI-007 | Capybara : pas | - | 6 | 3D | P1
+ANI-008 | Capybara : plonge / nage | - | 6 | 3D | P1
+ANI-009 | Pécari : grognements de troupeau | - | 6 | 3D | P1
+ANI-010 | Pécari : claquement de dents (menace) | - | 6 | 3D | P1
+ANI-011 | Pécari : charge | - | 6 | 3D | P1
+ANI-012 | Pécari : attaque (morsure) | - | 6 | 3D | P1
+ANI-013 | Pécari : douleur | - | 6 | 3D | P1
+ANI-014 | Pécari : mort | - | 6 | 3D | P1
+ANI-015 | Pécari : pas du troupeau | - | 6 | 3D | P1
+ANI-016 | Pécari : fouille le sol | - | 6 | 3D | P1
+ANI-017 | Pécari : fuite | - | 6 | 3D | P1
+ANI-018 | Tapir : sifflement d'appel | - | 6 | 3D | P1
+ANI-019 | Tapir : souffle | - | 6 | 3D | P1
+ANI-020 | Tapir : broute | - | 6 | 3D | P1
+ANI-021 | Tapir : alerte | - | 6 | 3D | P1
+ANI-022 | Tapir : fuite dans les buissons | - | 6 | 3D | P1
+ANI-023 | Tapir : douleur | - | 6 | 3D | P1
+ANI-024 | Tapir : mort | - | 6 | 3D | P1
+ANI-025 | Tapir : pas lourds | - | 6 | 3D | P1
+ANI-026 | Tapir : dans l'eau | - | 6 | 3D | P1
+ANI-027 | Caïman : grognement grave | - | 6 | 3D | P1
+ANI-028 | Caïman : sifflement de menace | - | 6 | 3D | P1
+ANI-029 | Caïman : claquement de mâchoire | - | 6 | 3D | P1
+ANI-030 | Caïman : attaque depuis l'eau | - | 6 | 3D | P1
+ANI-031 | Caïman : roulade (death roll) | - | 6 | 3D | P1
+ANI-032 | Caïman : glisse dans l'eau | - | 6 | 3D | P1
+ANI-033 | Caïman : pas sur la berge | - | 6 | 3D | P1
+ANI-034 | Caïman : douleur | - | 6 | 3D | P1
+ANI-035 | Caïman : mort | - | 6 | 3D | P1
+ANI-036 | Jaguar : grognement sourd | - | 6 | 3D | P1
+ANI-037 | Jaguar : toux de chasse (sawing) | - | 6 | 3D | P1
+ANI-038 | Jaguar : feulement de menace | - | 6 | 3D | P1
+ANI-039 | Jaguar : rugissement court d'attaque | - | 6 | 3D | P1
+ANI-040 | Jaguar : bond | - | 6 | 3D | P1
+ANI-041 | Jaguar : griffes | - | 6 | 3D | P1
+ANI-042 | Jaguar : douleur | - | 6 | 3D | P1
+ANI-043 | Jaguar : mort | - | 6 | 3D | P1
+ANI-044 | Jaguar : pas feutrés | - | 6 | 3D | P1
+ANI-045 | Jaguar : lappe l'eau | - | 6 | 3D | P1
+ANI-046 | Jaguar : ronronnement / respiration | - | 6 | 3D | P1
+ANI-047 | Singe hurleur : hurlement de groupe (loin) | - | 6 | 3D | P1
+ANI-048 | Singe hurleur : hurlement proche | - | 6 | 3D | P1
+ANI-049 | Singe hurleur : cri d'alerte | - | 6 | 3D | P1
+ANI-050 | Singe hurleur : branches secouées | - | 6 | 3D | P1
+ANI-051 | Singe hurleur : chute de fruit lancé | - | 6 | 3D | P1
+ANI-052 | Singe hurleur : douleur | - | 6 | 3D | P1
+ANI-053 | Singe hurleur : mort | - | 6 | 3D | P1
+ANI-054 | Singe capucin : pépiements | - | 6 | 3D | P2
+ANI-055 | Singe capucin : cris d'alerte | - | 6 | 3D | P2
+ANI-056 | Singe capucin : dispute | - | 6 | 3D | P2
+ANI-057 | Singe capucin : saut de branche | - | 6 | 3D | P2
+ANI-058 | Singe capucin : jet d'objet | - | 6 | 3D | P2
+ANI-059 | Singe capucin : douleur | - | 6 | 3D | P2
+ANI-060 | Singe capucin : mort | - | 6 | 3D | P2
+ANI-061 | Paresseux : sifflement aigu | - | 6 | 3D | P2
+ANI-062 | Paresseux : branche qui grince | - | 6 | 3D | P2
+ANI-063 | Paresseux : chute | - | 6 | 3D | P2
+ANI-064 | Paresseux : mort | - | 6 | 3D | P2
+ANI-065 | Tatou : fouissage | - | 6 | 3D | P2
+ANI-066 | Tatou : course | - | 6 | 3D | P2
+ANI-067 | Tatou : grognement | - | 6 | 3D | P2
+ANI-068 | Tatou : mort | - | 6 | 3D | P2
+ANI-069 | Agouti : cri d'alarme | - | 6 | 3D | P2
+ANI-070 | Agouti : course | - | 6 | 3D | P2
+ANI-071 | Agouti : ronge une noix | - | 6 | 3D | P2
+ANI-072 | Agouti : mort | - | 6 | 3D | P2
+ANI-073 | Loutre géante : cris de groupe | - | 6 | 3D | P2
+ANI-074 | Loutre géante : plonge | - | 6 | 3D | P2
+ANI-075 | Loutre géante : mange du poisson | - | 6 | 3D | P2
+ANI-076 | Loutre géante : menace | - | 6 | 3D | P2
+ANI-077 | Loutre géante : mort | - | 6 | 3D | P2
+ANI-078 | Anaconda : sifflement | - | 6 | 3D | P2
+ANI-079 | Anaconda : glisse au sol | - | 6 | 3D | P2
+ANI-080 | Anaconda : glisse dans l'eau | - | 6 | 3D | P2
+ANI-081 | Anaconda : constriction (os qui craquent) | - | 6 | 3D | P2
+ANI-082 | Anaconda : attaque | - | 6 | 3D | P2
+ANI-083 | Anaconda : mort | - | 6 | 3D | P2
+ANI-084 | Serpent venimeux : sifflement | - | 6 | 3D | P1
+ANI-085 | Serpent venimeux : glissement dans les feuilles | - | 6 | 3D | P1
+ANI-086 | Serpent venimeux : frappe | - | 6 | 3D | P1
+ANI-087 | Serpent venimeux : mort | - | 6 | 3D | P1
+ANI-088 | Tortue : plouf | - | 6 | 3D | P2
+ANI-089 | Tortue : carapace qui cogne | - | 6 | 3D | P2
+ANI-090 | Iguane : course dans les feuilles | - | 6 | 3D | P2
+ANI-091 | Iguane : plouf | - | 6 | 3D | P2
+ANI-092 | Iguane : sifflement | - | 6 | 3D | P2
+ANI-093 | Ara : cri en vol | - | 6 | 3D | P1
+ANI-094 | Ara : cri perché | - | 6 | 3D | P1
+ANI-095 | Ara : battements d'ailes | - | 6 | 3D | P1
+ANI-096 | Ara : couple qui discute | - | 6 | 3D | P1
+ANI-097 | Ara : mort | - | 6 | 3D | P1
+ANI-098 | Toucan : appel croassant | - | 6 | 3D | P1
+ANI-099 | Toucan : claquement de bec | - | 6 | 3D | P1
+ANI-100 | Toucan : vol | - | 6 | 3D | P1
+ANI-101 | Hoazin : râle | - | 6 | 3D | P2
+ANI-102 | Hoazin : battements maladroits | - | 6 | 3D | P2
+ANI-103 | Harpie (aigle) : cri | - | 6 | 3D | P2
+ANI-104 | Harpie (aigle) : piqué | - | 6 | 3D | P2
+ANI-105 | Harpie (aigle) : ailes | - | 6 | 3D | P2
+ANI-106 | Urubu (vautour) : battements | - | 6 | 3D | P2
+ANI-107 | Urubu (vautour) : dispute sur carcasse | - | 6 | 3D | P2
+ANI-108 | Chouette / hibou : hululement | - | 6 | 3D | P2
+ANI-109 | Chouette / hibou : cri strident | - | 6 | 3D | P2
+ANI-110 | Chouette / hibou : vol silencieux | - | 6 | 3D | P2
+ANI-111 | Engoulevent : chant nocturne | - | 6 | 3D | P2
+ANI-112 | Colibri : bourdonnement d'ailes | - | 6 | 3D | P2
+ANI-113 | Colibri : pépiement | - | 6 | 3D | P2
+ANI-114 | Oiseau tinamou : chant flûté du soir | - | 6 | 3D | P2
+ANI-115 | Grenouilles (6 espèces) : chant | - | 6 | 3D | P1
+ANI-116 | Grenouilles (6 espèces) : chœur | - | 6 | 3D | P1
+ANI-117 | Grenouilles (6 espèces) : plouf | - | 6 | 3D | P1
+ANI-118 | Crapaud buffle : chant | - | 6 | 3D | P2
+ANI-119 | Crapaud buffle : pas | - | 6 | 3D | P2
+ANI-120 | Chauve-souris : colonie (boucle) | - | 6 | 3D | P2
+ANI-121 | Chauve-souris : envol de masse | - | 6 | 3D | P2
+ANI-122 | Chauve-souris : passage proche | - | 6 | 3D | P2
+ANI-123 | Piranhas : frénésie dans l'eau | - | 6 | 3D | P2
+ANI-124 | Piranhas : morsure | - | 6 | 3D | P2
+ANI-125 | Poissons : saut | - | 6 | 3D | P2
+ANI-126 | Poissons : frétillement (pêché) | - | 6 | 3D | P2
+ANI-127 | Dauphin de rivière : souffle | - | 6 | 3D | P2
+ANI-128 | Dauphin de rivière : plongeon | - | 6 | 3D | P2
+ANI-129 | Insectes : guêpes / abeilles : nid (boucle) | - | 6 | 3D | P2
+ANI-130 | Insectes : guêpes / abeilles : essaim attaque | - | 6 | 3D | P2
+ANI-131 | Insectes : guêpes / abeilles : piqûre | - | 6 | 3D | P2
+ANI-132 | Insectes : fourmis légionnaires : grouillement (boucle) | - | 6 | 3D | P2
+ANI-133 | Insectes : scarabée / blatte : grouillement | - | 6 | 3D | P2
+ANI-134 | Insectes : scarabée / blatte : vol bourdonnant | - | 6 | 3D | P2
+ANI-135 | Insectes : cigales : chant montant | - | 6 | 3D | P2
+ANI-136 | Insectes : cigales : chant (boucle) | - | 6 | 3D | P2
+ANI-137 | Insectes : grillons / sauterelles : chant (boucle) | - | 6 | 3D | P2
+ANI-138 | Insectes : grillons / sauterelles : saut | - | 6 | 3D | P2
+ANI-139 | Mygale : pattes sur le sol | - | 6 | 3D | P2
+ANI-140 | Mygale : sifflement | - | 6 | 3D | P2
+ANI-141 | Animal touché par une flèche / balle (générique petit, moyen, gros) | - | 18 | 3D | P1
+ANI-142 | Corps d'animal qui tombe (petit, moyen, gros) | - | 18 | 3D | P1
+ANI-143 | Animal pris dans un piège | - | 6 | 3D | P2
+
+##############################################################################
+# MUT — Mutants (voix humaines déformées, pas de rugissements)
+##############################################################################
+MUT-001 | Souriant : présence / respiration (boucle) | - | 3 | 3D | P1
+MUT-002 | Souriant : idle : murmures et chuchotements | - | 10 | 3D | P1
+MUT-003 | Souriant : idle : rire étouffé | - | 6 | 3D | P1
+MUT-004 | Souriant : repère le joueur | - | 6 | 3D | P1
+MUT-005 | Souriant : approche | - | 6 | 3D | P1
+MUT-006 | Souriant : attaque | - | 10 | 3D | P1
+MUT-007 | Souriant : coup qui touche | - | 8 | 3D | P1
+MUT-008 | Souriant : coup raté | - | 6 | 3D | P1
+MUT-009 | Souriant : douleur | - | 10 | 3D | P1
+MUT-010 | Souriant : mort | - | 6 | 3D | P1
+MUT-011 | Souriant : corps qui tombe | - | 4 | 3D | P1
+MUT-012 | Souriant : os qui craquent en bougeant | - | 10 | 3D | P1
+MUT-013 | Souriant : chair / sang en mouvement | - | 8 | 3D | P1
+MUT-014 | Souriant : pas sur terre | - | 8 | 3D | P1
+MUT-015 | Souriant : pas sur roche | - | 8 | 3D | P1
+MUT-016 | Souriant : pas sur bois | - | 6 | 3D | P1
+MUT-017 | Souriant : passage dans les buissons | - | 6 | 3D | P1
+MUT-018 | Souriant : fuite | - | 4 | 3D | P1
+MUT-019 | Souriant : imitation de voix de joueur (habillage) | - | 6 | 3D | P1
+MUT-020 | Souriant : stinger de première rencontre | - | 2 | 3D | P1
+MUT-021 | Entrelacs : présence / respiration (boucle) | - | 3 | 3D | P1
+MUT-022 | Entrelacs : idle : murmures et chuchotements | - | 10 | 3D | P1
+MUT-023 | Entrelacs : idle : rire étouffé | - | 6 | 3D | P1
+MUT-024 | Entrelacs : repère le joueur | - | 6 | 3D | P1
+MUT-025 | Entrelacs : approche | - | 6 | 3D | P1
+MUT-026 | Entrelacs : attaque | - | 10 | 3D | P1
+MUT-027 | Entrelacs : coup qui touche | - | 8 | 3D | P1
+MUT-028 | Entrelacs : coup raté | - | 6 | 3D | P1
+MUT-029 | Entrelacs : douleur | - | 10 | 3D | P1
+MUT-030 | Entrelacs : mort | - | 6 | 3D | P1
+MUT-031 | Entrelacs : corps qui tombe | - | 4 | 3D | P1
+MUT-032 | Entrelacs : os qui craquent en bougeant | - | 10 | 3D | P1
+MUT-033 | Entrelacs : chair / sang en mouvement | - | 8 | 3D | P1
+MUT-034 | Entrelacs : pas sur terre | - | 8 | 3D | P1
+MUT-035 | Entrelacs : pas sur roche | - | 8 | 3D | P1
+MUT-036 | Entrelacs : pas sur bois | - | 6 | 3D | P1
+MUT-037 | Entrelacs : passage dans les buissons | - | 6 | 3D | P1
+MUT-038 | Entrelacs : fuite | - | 4 | 3D | P1
+MUT-039 | Entrelacs : imitation de voix de joueur (habillage) | - | 6 | 3D | P1
+MUT-040 | Entrelacs : stinger de première rencontre | - | 2 | 3D | P1
+MUT-041 | Souche : présence / respiration (boucle) | - | 3 | 3D | P1
+MUT-042 | Souche : idle : murmures et chuchotements | - | 10 | 3D | P1
+MUT-043 | Souche : idle : rire étouffé | - | 6 | 3D | P1
+MUT-044 | Souche : repère le joueur | - | 6 | 3D | P1
+MUT-045 | Souche : approche | - | 6 | 3D | P1
+MUT-046 | Souche : attaque | - | 10 | 3D | P1
+MUT-047 | Souche : coup qui touche | - | 8 | 3D | P1
+MUT-048 | Souche : coup raté | - | 6 | 3D | P1
+MUT-049 | Souche : douleur | - | 10 | 3D | P1
+MUT-050 | Souche : mort | - | 6 | 3D | P1
+MUT-051 | Souche : corps qui tombe | - | 4 | 3D | P1
+MUT-052 | Souche : os qui craquent en bougeant | - | 10 | 3D | P1
+MUT-053 | Souche : chair / sang en mouvement | - | 8 | 3D | P1
+MUT-054 | Souche : pas sur terre | - | 8 | 3D | P1
+MUT-055 | Souche : pas sur roche | - | 8 | 3D | P1
+MUT-056 | Souche : pas sur bois | - | 6 | 3D | P1
+MUT-057 | Souche : passage dans les buissons | - | 6 | 3D | P1
+MUT-058 | Souche : fuite | - | 4 | 3D | P1
+MUT-059 | Souche : imitation de voix de joueur (habillage) | - | 6 | 3D | P1
+MUT-060 | Souche : stinger de première rencontre | - | 2 | 3D | P1
+MUT-061 | Pendu : présence / respiration (boucle) | - | 3 | 3D | P1
+MUT-062 | Pendu : idle : murmures et chuchotements | - | 10 | 3D | P1
+MUT-063 | Pendu : idle : rire étouffé | - | 6 | 3D | P1
+MUT-064 | Pendu : repère le joueur | - | 6 | 3D | P1
+MUT-065 | Pendu : approche | - | 6 | 3D | P1
+MUT-066 | Pendu : attaque | - | 10 | 3D | P1
+MUT-067 | Pendu : coup qui touche | - | 8 | 3D | P1
+MUT-068 | Pendu : coup raté | - | 6 | 3D | P1
+MUT-069 | Pendu : douleur | - | 10 | 3D | P1
+MUT-070 | Pendu : mort | - | 6 | 3D | P1
+MUT-071 | Pendu : corps qui tombe | - | 4 | 3D | P1
+MUT-072 | Pendu : os qui craquent en bougeant | - | 10 | 3D | P1
+MUT-073 | Pendu : chair / sang en mouvement | - | 8 | 3D | P1
+MUT-074 | Pendu : pas sur terre | - | 8 | 3D | P1
+MUT-075 | Pendu : pas sur roche | - | 8 | 3D | P1
+MUT-076 | Pendu : pas sur bois | - | 6 | 3D | P1
+MUT-077 | Pendu : passage dans les buissons | - | 6 | 3D | P1
+MUT-078 | Pendu : fuite | - | 4 | 3D | P1
+MUT-079 | Pendu : imitation de voix de joueur (habillage) | - | 6 | 3D | P1
+MUT-080 | Pendu : stinger de première rencontre | - | 2 | 3D | P1
+MUT-081 | Souriant : silence total qui précède | - | 3 | 2D | P1
+MUT-082 | Souriant : cou qui s'étire / craque | - | 8 | 3D | P1
+MUT-083 | Souriant : course éclair quand on détourne le regard | - | 6 | 3D | P1
+MUT-084 | Souriant : sourire (bruit humide de lèvres) | - | 6 | 3D | P1
+MUT-085 | Entrelacs : pattes de tarentule sur sol | - | 10 | 3D | P1
+MUT-086 | Entrelacs : pattes sur mur | - | 10 | 3D | P1
+MUT-087 | Entrelacs : pattes au plafond | - | 10 | 3D | P1
+MUT-088 | Entrelacs : chute du plafond | - | 4 | 3D | P1
+MUT-089 | Entrelacs : doigts qui claquent (bouche de doigts) | - | 8 | 3D | P1
+MUT-090 | Souche : bois et racines qui craquent | - | 10 | 3D | P1
+MUT-091 | Souche : champignons / spores qui éclatent | - | 6 | 3D | P1
+MUT-092 | Souche : sort du sol | - | 4 | 3D | P1
+MUT-093 | Pendu : corde qui grince | boucle | 4 | 3D | P1
+MUT-094 | Pendu : balancement | - | 6 | 3D | P1
+MUT-095 | Pendu : se décroche | - | 4 | 3D | P1
+MUT-096 | Mutant supplémentaire n°1 (design à venir) : présence / respiration (boucle) | - | 3 | 3D | P3
+MUT-097 | Mutant supplémentaire n°1 (design à venir) : idle : murmures et chuchotements | - | 10 | 3D | P3
+MUT-098 | Mutant supplémentaire n°1 (design à venir) : idle : rire étouffé | - | 6 | 3D | P3
+MUT-099 | Mutant supplémentaire n°1 (design à venir) : repère le joueur | - | 6 | 3D | P3
+MUT-100 | Mutant supplémentaire n°1 (design à venir) : approche | - | 6 | 3D | P3
+MUT-101 | Mutant supplémentaire n°1 (design à venir) : attaque | - | 10 | 3D | P3
+MUT-102 | Mutant supplémentaire n°1 (design à venir) : coup qui touche | - | 8 | 3D | P3
+MUT-103 | Mutant supplémentaire n°1 (design à venir) : coup raté | - | 6 | 3D | P3
+MUT-104 | Mutant supplémentaire n°1 (design à venir) : douleur | - | 10 | 3D | P3
+MUT-105 | Mutant supplémentaire n°1 (design à venir) : mort | - | 6 | 3D | P3
+MUT-106 | Mutant supplémentaire n°1 (design à venir) : corps qui tombe | - | 4 | 3D | P3
+MUT-107 | Mutant supplémentaire n°1 (design à venir) : os qui craquent en bougeant | - | 10 | 3D | P3
+MUT-108 | Mutant supplémentaire n°1 (design à venir) : chair / sang en mouvement | - | 8 | 3D | P3
+MUT-109 | Mutant supplémentaire n°1 (design à venir) : pas sur terre | - | 8 | 3D | P3
+MUT-110 | Mutant supplémentaire n°1 (design à venir) : pas sur roche | - | 8 | 3D | P3
+MUT-111 | Mutant supplémentaire n°1 (design à venir) : pas sur bois | - | 6 | 3D | P3
+MUT-112 | Mutant supplémentaire n°1 (design à venir) : passage dans les buissons | - | 6 | 3D | P3
+MUT-113 | Mutant supplémentaire n°1 (design à venir) : fuite | - | 4 | 3D | P3
+MUT-114 | Mutant supplémentaire n°1 (design à venir) : imitation de voix de joueur (habillage) | - | 6 | 3D | P3
+MUT-115 | Mutant supplémentaire n°1 (design à venir) : stinger de première rencontre | - | 2 | 3D | P3
+MUT-116 | Mutant supplémentaire n°2 (design à venir) : présence / respiration (boucle) | - | 3 | 3D | P3
+MUT-117 | Mutant supplémentaire n°2 (design à venir) : idle : murmures et chuchotements | - | 10 | 3D | P3
+MUT-118 | Mutant supplémentaire n°2 (design à venir) : idle : rire étouffé | - | 6 | 3D | P3
+MUT-119 | Mutant supplémentaire n°2 (design à venir) : repère le joueur | - | 6 | 3D | P3
+MUT-120 | Mutant supplémentaire n°2 (design à venir) : approche | - | 6 | 3D | P3
+MUT-121 | Mutant supplémentaire n°2 (design à venir) : attaque | - | 10 | 3D | P3
+MUT-122 | Mutant supplémentaire n°2 (design à venir) : coup qui touche | - | 8 | 3D | P3
+MUT-123 | Mutant supplémentaire n°2 (design à venir) : coup raté | - | 6 | 3D | P3
+MUT-124 | Mutant supplémentaire n°2 (design à venir) : douleur | - | 10 | 3D | P3
+MUT-125 | Mutant supplémentaire n°2 (design à venir) : mort | - | 6 | 3D | P3
+MUT-126 | Mutant supplémentaire n°2 (design à venir) : corps qui tombe | - | 4 | 3D | P3
+MUT-127 | Mutant supplémentaire n°2 (design à venir) : os qui craquent en bougeant | - | 10 | 3D | P3
+MUT-128 | Mutant supplémentaire n°2 (design à venir) : chair / sang en mouvement | - | 8 | 3D | P3
+MUT-129 | Mutant supplémentaire n°2 (design à venir) : pas sur terre | - | 8 | 3D | P3
+MUT-130 | Mutant supplémentaire n°2 (design à venir) : pas sur roche | - | 8 | 3D | P3
+MUT-131 | Mutant supplémentaire n°2 (design à venir) : pas sur bois | - | 6 | 3D | P3
+MUT-132 | Mutant supplémentaire n°2 (design à venir) : passage dans les buissons | - | 6 | 3D | P3
+MUT-133 | Mutant supplémentaire n°2 (design à venir) : fuite | - | 4 | 3D | P3
+MUT-134 | Mutant supplémentaire n°2 (design à venir) : imitation de voix de joueur (habillage) | - | 6 | 3D | P3
+MUT-135 | Mutant supplémentaire n°2 (design à venir) : stinger de première rencontre | - | 2 | 3D | P3
+MUT-136 | Mutant supplémentaire n°3 (design à venir) : présence / respiration (boucle) | - | 3 | 3D | P3
+MUT-137 | Mutant supplémentaire n°3 (design à venir) : idle : murmures et chuchotements | - | 10 | 3D | P3
+MUT-138 | Mutant supplémentaire n°3 (design à venir) : idle : rire étouffé | - | 6 | 3D | P3
+MUT-139 | Mutant supplémentaire n°3 (design à venir) : repère le joueur | - | 6 | 3D | P3
+MUT-140 | Mutant supplémentaire n°3 (design à venir) : approche | - | 6 | 3D | P3
+MUT-141 | Mutant supplémentaire n°3 (design à venir) : attaque | - | 10 | 3D | P3
+MUT-142 | Mutant supplémentaire n°3 (design à venir) : coup qui touche | - | 8 | 3D | P3
+MUT-143 | Mutant supplémentaire n°3 (design à venir) : coup raté | - | 6 | 3D | P3
+MUT-144 | Mutant supplémentaire n°3 (design à venir) : douleur | - | 10 | 3D | P3
+MUT-145 | Mutant supplémentaire n°3 (design à venir) : mort | - | 6 | 3D | P3
+MUT-146 | Mutant supplémentaire n°3 (design à venir) : corps qui tombe | - | 4 | 3D | P3
+MUT-147 | Mutant supplémentaire n°3 (design à venir) : os qui craquent en bougeant | - | 10 | 3D | P3
+MUT-148 | Mutant supplémentaire n°3 (design à venir) : chair / sang en mouvement | - | 8 | 3D | P3
+MUT-149 | Mutant supplémentaire n°3 (design à venir) : pas sur terre | - | 8 | 3D | P3
+MUT-150 | Mutant supplémentaire n°3 (design à venir) : pas sur roche | - | 8 | 3D | P3
+MUT-151 | Mutant supplémentaire n°3 (design à venir) : pas sur bois | - | 6 | 3D | P3
+MUT-152 | Mutant supplémentaire n°3 (design à venir) : passage dans les buissons | - | 6 | 3D | P3
+MUT-153 | Mutant supplémentaire n°3 (design à venir) : fuite | - | 4 | 3D | P3
+MUT-154 | Mutant supplémentaire n°3 (design à venir) : imitation de voix de joueur (habillage) | - | 6 | 3D | P3
+MUT-155 | Mutant supplémentaire n°3 (design à venir) : stinger de première rencontre | - | 2 | 3D | P3
+MUT-156 | Mutant supplémentaire n°4 (design à venir) : présence / respiration (boucle) | - | 3 | 3D | P3
+MUT-157 | Mutant supplémentaire n°4 (design à venir) : idle : murmures et chuchotements | - | 10 | 3D | P3
+MUT-158 | Mutant supplémentaire n°4 (design à venir) : idle : rire étouffé | - | 6 | 3D | P3
+MUT-159 | Mutant supplémentaire n°4 (design à venir) : repère le joueur | - | 6 | 3D | P3
+MUT-160 | Mutant supplémentaire n°4 (design à venir) : approche | - | 6 | 3D | P3
+MUT-161 | Mutant supplémentaire n°4 (design à venir) : attaque | - | 10 | 3D | P3
+MUT-162 | Mutant supplémentaire n°4 (design à venir) : coup qui touche | - | 8 | 3D | P3
+MUT-163 | Mutant supplémentaire n°4 (design à venir) : coup raté | - | 6 | 3D | P3
+MUT-164 | Mutant supplémentaire n°4 (design à venir) : douleur | - | 10 | 3D | P3
+MUT-165 | Mutant supplémentaire n°4 (design à venir) : mort | - | 6 | 3D | P3
+MUT-166 | Mutant supplémentaire n°4 (design à venir) : corps qui tombe | - | 4 | 3D | P3
+MUT-167 | Mutant supplémentaire n°4 (design à venir) : os qui craquent en bougeant | - | 10 | 3D | P3
+MUT-168 | Mutant supplémentaire n°4 (design à venir) : chair / sang en mouvement | - | 8 | 3D | P3
+MUT-169 | Mutant supplémentaire n°4 (design à venir) : pas sur terre | - | 8 | 3D | P3
+MUT-170 | Mutant supplémentaire n°4 (design à venir) : pas sur roche | - | 8 | 3D | P3
+MUT-171 | Mutant supplémentaire n°4 (design à venir) : pas sur bois | - | 6 | 3D | P3
+MUT-172 | Mutant supplémentaire n°4 (design à venir) : passage dans les buissons | - | 6 | 3D | P3
+MUT-173 | Mutant supplémentaire n°4 (design à venir) : fuite | - | 4 | 3D | P3
+MUT-174 | Mutant supplémentaire n°4 (design à venir) : imitation de voix de joueur (habillage) | - | 6 | 3D | P3
+MUT-175 | Mutant supplémentaire n°4 (design à venir) : stinger de première rencontre | - | 2 | 3D | P3
+MUT-176 | Mutant supplémentaire n°5 (design à venir) : présence / respiration (boucle) | - | 3 | 3D | P3
+MUT-177 | Mutant supplémentaire n°5 (design à venir) : idle : murmures et chuchotements | - | 10 | 3D | P3
+MUT-178 | Mutant supplémentaire n°5 (design à venir) : idle : rire étouffé | - | 6 | 3D | P3
+MUT-179 | Mutant supplémentaire n°5 (design à venir) : repère le joueur | - | 6 | 3D | P3
+MUT-180 | Mutant supplémentaire n°5 (design à venir) : approche | - | 6 | 3D | P3
+MUT-181 | Mutant supplémentaire n°5 (design à venir) : attaque | - | 10 | 3D | P3
+MUT-182 | Mutant supplémentaire n°5 (design à venir) : coup qui touche | - | 8 | 3D | P3
+MUT-183 | Mutant supplémentaire n°5 (design à venir) : coup raté | - | 6 | 3D | P3
+MUT-184 | Mutant supplémentaire n°5 (design à venir) : douleur | - | 10 | 3D | P3
+MUT-185 | Mutant supplémentaire n°5 (design à venir) : mort | - | 6 | 3D | P3
+MUT-186 | Mutant supplémentaire n°5 (design à venir) : corps qui tombe | - | 4 | 3D | P3
+MUT-187 | Mutant supplémentaire n°5 (design à venir) : os qui craquent en bougeant | - | 10 | 3D | P3
+MUT-188 | Mutant supplémentaire n°5 (design à venir) : chair / sang en mouvement | - | 8 | 3D | P3
+MUT-189 | Mutant supplémentaire n°5 (design à venir) : pas sur terre | - | 8 | 3D | P3
+MUT-190 | Mutant supplémentaire n°5 (design à venir) : pas sur roche | - | 8 | 3D | P3
+MUT-191 | Mutant supplémentaire n°5 (design à venir) : pas sur bois | - | 6 | 3D | P3
+MUT-192 | Mutant supplémentaire n°5 (design à venir) : passage dans les buissons | - | 6 | 3D | P3
+MUT-193 | Mutant supplémentaire n°5 (design à venir) : fuite | - | 4 | 3D | P3
+MUT-194 | Mutant supplémentaire n°5 (design à venir) : imitation de voix de joueur (habillage) | - | 6 | 3D | P3
+MUT-195 | Mutant supplémentaire n°5 (design à venir) : stinger de première rencontre | - | 2 | 3D | P3
+MUT-196 | Mutant supplémentaire n°6 (design à venir) : présence / respiration (boucle) | - | 3 | 3D | P3
+MUT-197 | Mutant supplémentaire n°6 (design à venir) : idle : murmures et chuchotements | - | 10 | 3D | P3
+MUT-198 | Mutant supplémentaire n°6 (design à venir) : idle : rire étouffé | - | 6 | 3D | P3
+MUT-199 | Mutant supplémentaire n°6 (design à venir) : repère le joueur | - | 6 | 3D | P3
+MUT-200 | Mutant supplémentaire n°6 (design à venir) : approche | - | 6 | 3D | P3
+MUT-201 | Mutant supplémentaire n°6 (design à venir) : attaque | - | 10 | 3D | P3
+MUT-202 | Mutant supplémentaire n°6 (design à venir) : coup qui touche | - | 8 | 3D | P3
+MUT-203 | Mutant supplémentaire n°6 (design à venir) : coup raté | - | 6 | 3D | P3
+MUT-204 | Mutant supplémentaire n°6 (design à venir) : douleur | - | 10 | 3D | P3
+MUT-205 | Mutant supplémentaire n°6 (design à venir) : mort | - | 6 | 3D | P3
+MUT-206 | Mutant supplémentaire n°6 (design à venir) : corps qui tombe | - | 4 | 3D | P3
+MUT-207 | Mutant supplémentaire n°6 (design à venir) : os qui craquent en bougeant | - | 10 | 3D | P3
+MUT-208 | Mutant supplémentaire n°6 (design à venir) : chair / sang en mouvement | - | 8 | 3D | P3
+MUT-209 | Mutant supplémentaire n°6 (design à venir) : pas sur terre | - | 8 | 3D | P3
+MUT-210 | Mutant supplémentaire n°6 (design à venir) : pas sur roche | - | 8 | 3D | P3
+MUT-211 | Mutant supplémentaire n°6 (design à venir) : pas sur bois | - | 6 | 3D | P3
+MUT-212 | Mutant supplémentaire n°6 (design à venir) : passage dans les buissons | - | 6 | 3D | P3
+MUT-213 | Mutant supplémentaire n°6 (design à venir) : fuite | - | 4 | 3D | P3
+MUT-214 | Mutant supplémentaire n°6 (design à venir) : imitation de voix de joueur (habillage) | - | 6 | 3D | P3
+MUT-215 | Mutant supplémentaire n°6 (design à venir) : stinger de première rencontre | - | 2 | 3D | P3
+MUT-216 | Mutant supplémentaire n°7 (design à venir) : présence / respiration (boucle) | - | 3 | 3D | P3
+MUT-217 | Mutant supplémentaire n°7 (design à venir) : idle : murmures et chuchotements | - | 10 | 3D | P3
+MUT-218 | Mutant supplémentaire n°7 (design à venir) : idle : rire étouffé | - | 6 | 3D | P3
+MUT-219 | Mutant supplémentaire n°7 (design à venir) : repère le joueur | - | 6 | 3D | P3
+MUT-220 | Mutant supplémentaire n°7 (design à venir) : approche | - | 6 | 3D | P3
+MUT-221 | Mutant supplémentaire n°7 (design à venir) : attaque | - | 10 | 3D | P3
+MUT-222 | Mutant supplémentaire n°7 (design à venir) : coup qui touche | - | 8 | 3D | P3
+MUT-223 | Mutant supplémentaire n°7 (design à venir) : coup raté | - | 6 | 3D | P3
+MUT-224 | Mutant supplémentaire n°7 (design à venir) : douleur | - | 10 | 3D | P3
+MUT-225 | Mutant supplémentaire n°7 (design à venir) : mort | - | 6 | 3D | P3
+MUT-226 | Mutant supplémentaire n°7 (design à venir) : corps qui tombe | - | 4 | 3D | P3
+MUT-227 | Mutant supplémentaire n°7 (design à venir) : os qui craquent en bougeant | - | 10 | 3D | P3
+MUT-228 | Mutant supplémentaire n°7 (design à venir) : chair / sang en mouvement | - | 8 | 3D | P3
+MUT-229 | Mutant supplémentaire n°7 (design à venir) : pas sur terre | - | 8 | 3D | P3
+MUT-230 | Mutant supplémentaire n°7 (design à venir) : pas sur roche | - | 8 | 3D | P3
+MUT-231 | Mutant supplémentaire n°7 (design à venir) : pas sur bois | - | 6 | 3D | P3
+MUT-232 | Mutant supplémentaire n°7 (design à venir) : passage dans les buissons | - | 6 | 3D | P3
+MUT-233 | Mutant supplémentaire n°7 (design à venir) : fuite | - | 4 | 3D | P3
+MUT-234 | Mutant supplémentaire n°7 (design à venir) : imitation de voix de joueur (habillage) | - | 6 | 3D | P3
+MUT-235 | Mutant supplémentaire n°7 (design à venir) : stinger de première rencontre | - | 2 | 3D | P3
+MUT-236 | Mutant supplémentaire n°8 (design à venir) : présence / respiration (boucle) | - | 3 | 3D | P3
+MUT-237 | Mutant supplémentaire n°8 (design à venir) : idle : murmures et chuchotements | - | 10 | 3D | P3
+MUT-238 | Mutant supplémentaire n°8 (design à venir) : idle : rire étouffé | - | 6 | 3D | P3
+MUT-239 | Mutant supplémentaire n°8 (design à venir) : repère le joueur | - | 6 | 3D | P3
+MUT-240 | Mutant supplémentaire n°8 (design à venir) : approche | - | 6 | 3D | P3
+MUT-241 | Mutant supplémentaire n°8 (design à venir) : attaque | - | 10 | 3D | P3
+MUT-242 | Mutant supplémentaire n°8 (design à venir) : coup qui touche | - | 8 | 3D | P3
+MUT-243 | Mutant supplémentaire n°8 (design à venir) : coup raté | - | 6 | 3D | P3
+MUT-244 | Mutant supplémentaire n°8 (design à venir) : douleur | - | 10 | 3D | P3
+MUT-245 | Mutant supplémentaire n°8 (design à venir) : mort | - | 6 | 3D | P3
+MUT-246 | Mutant supplémentaire n°8 (design à venir) : corps qui tombe | - | 4 | 3D | P3
+MUT-247 | Mutant supplémentaire n°8 (design à venir) : os qui craquent en bougeant | - | 10 | 3D | P3
+MUT-248 | Mutant supplémentaire n°8 (design à venir) : chair / sang en mouvement | - | 8 | 3D | P3
+MUT-249 | Mutant supplémentaire n°8 (design à venir) : pas sur terre | - | 8 | 3D | P3
+MUT-250 | Mutant supplémentaire n°8 (design à venir) : pas sur roche | - | 8 | 3D | P3
+MUT-251 | Mutant supplémentaire n°8 (design à venir) : pas sur bois | - | 6 | 3D | P3
+MUT-252 | Mutant supplémentaire n°8 (design à venir) : passage dans les buissons | - | 6 | 3D | P3
+MUT-253 | Mutant supplémentaire n°8 (design à venir) : fuite | - | 4 | 3D | P3
+MUT-254 | Mutant supplémentaire n°8 (design à venir) : imitation de voix de joueur (habillage) | - | 6 | 3D | P3
+MUT-255 | Mutant supplémentaire n°8 (design à venir) : stinger de première rencontre | - | 2 | 3D | P3
+MUT-256 | Voix imitée : traitement des phrases des joueurs (variantes de distorsion) | système, pas des fichiers fixes | 12 | 3D | P2
+
+##############################################################################
+# BRU — Clan des Brûlés (langue inventée)
+##############################################################################
+BRU-001 | Brûlé homme 1 : alerte | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-002 | Brûlé homme 1 : appel au groupe | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-003 | Brûlé homme 1 : attaque (cri de guerre) | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-004 | Brûlé homme 1 : douleur | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-005 | Brûlé homme 1 : mort | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-006 | Brûlé homme 1 : fuite | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-007 | Brûlé homme 1 : conversation au camp | langue inventée, à enregistrer par les amis | 12 | 3D | P2
+BRU-008 | Brûlé homme 1 : chant rituel | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-009 | Brûlé homme 1 : murmure | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-010 | Brûlé homme 1 : menace / avertissement | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-011 | Brûlé homme 1 : rire | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-012 | Brûlé homme 1 : deuil | langue inventée, à enregistrer par les amis | 3 | 3D | P2
+BRU-013 | Brûlé homme 2 : alerte | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-014 | Brûlé homme 2 : appel au groupe | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-015 | Brûlé homme 2 : attaque (cri de guerre) | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-016 | Brûlé homme 2 : douleur | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-017 | Brûlé homme 2 : mort | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-018 | Brûlé homme 2 : fuite | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-019 | Brûlé homme 2 : conversation au camp | langue inventée, à enregistrer par les amis | 12 | 3D | P2
+BRU-020 | Brûlé homme 2 : chant rituel | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-021 | Brûlé homme 2 : murmure | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-022 | Brûlé homme 2 : menace / avertissement | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-023 | Brûlé homme 2 : rire | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-024 | Brûlé homme 2 : deuil | langue inventée, à enregistrer par les amis | 3 | 3D | P2
+BRU-025 | Brûlé homme 3 : alerte | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-026 | Brûlé homme 3 : appel au groupe | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-027 | Brûlé homme 3 : attaque (cri de guerre) | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-028 | Brûlé homme 3 : douleur | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-029 | Brûlé homme 3 : mort | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-030 | Brûlé homme 3 : fuite | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-031 | Brûlé homme 3 : conversation au camp | langue inventée, à enregistrer par les amis | 12 | 3D | P2
+BRU-032 | Brûlé homme 3 : chant rituel | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-033 | Brûlé homme 3 : murmure | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-034 | Brûlé homme 3 : menace / avertissement | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-035 | Brûlé homme 3 : rire | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-036 | Brûlé homme 3 : deuil | langue inventée, à enregistrer par les amis | 3 | 3D | P2
+BRU-037 | Brûlé femme 1 : alerte | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-038 | Brûlé femme 1 : appel au groupe | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-039 | Brûlé femme 1 : attaque (cri de guerre) | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-040 | Brûlé femme 1 : douleur | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-041 | Brûlé femme 1 : mort | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-042 | Brûlé femme 1 : fuite | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-043 | Brûlé femme 1 : conversation au camp | langue inventée, à enregistrer par les amis | 12 | 3D | P2
+BRU-044 | Brûlé femme 1 : chant rituel | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-045 | Brûlé femme 1 : murmure | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-046 | Brûlé femme 1 : menace / avertissement | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-047 | Brûlé femme 1 : rire | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-048 | Brûlé femme 1 : deuil | langue inventée, à enregistrer par les amis | 3 | 3D | P2
+BRU-049 | Brûlé femme 2 : alerte | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-050 | Brûlé femme 2 : appel au groupe | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-051 | Brûlé femme 2 : attaque (cri de guerre) | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-052 | Brûlé femme 2 : douleur | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-053 | Brûlé femme 2 : mort | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-054 | Brûlé femme 2 : fuite | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-055 | Brûlé femme 2 : conversation au camp | langue inventée, à enregistrer par les amis | 12 | 3D | P2
+BRU-056 | Brûlé femme 2 : chant rituel | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-057 | Brûlé femme 2 : murmure | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-058 | Brûlé femme 2 : menace / avertissement | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-059 | Brûlé femme 2 : rire | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-060 | Brûlé femme 2 : deuil | langue inventée, à enregistrer par les amis | 3 | 3D | P2
+BRU-061 | Brûlé ancien : alerte | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-062 | Brûlé ancien : appel au groupe | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-063 | Brûlé ancien : attaque (cri de guerre) | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-064 | Brûlé ancien : douleur | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-065 | Brûlé ancien : mort | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-066 | Brûlé ancien : fuite | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-067 | Brûlé ancien : conversation au camp | langue inventée, à enregistrer par les amis | 12 | 3D | P2
+BRU-068 | Brûlé ancien : chant rituel | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-069 | Brûlé ancien : murmure | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-070 | Brûlé ancien : menace / avertissement | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-071 | Brûlé ancien : rire | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-072 | Brûlé ancien : deuil | langue inventée, à enregistrer par les amis | 3 | 3D | P2
+BRU-073 | Brûlé jeune : alerte | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-074 | Brûlé jeune : appel au groupe | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-075 | Brûlé jeune : attaque (cri de guerre) | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-076 | Brûlé jeune : douleur | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-077 | Brûlé jeune : mort | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-078 | Brûlé jeune : fuite | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-079 | Brûlé jeune : conversation au camp | langue inventée, à enregistrer par les amis | 12 | 3D | P2
+BRU-080 | Brûlé jeune : chant rituel | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-081 | Brûlé jeune : murmure | langue inventée, à enregistrer par les amis | 6 | 3D | P2
+BRU-082 | Brûlé jeune : menace / avertissement | langue inventée, à enregistrer par les amis | 8 | 3D | P2
+BRU-083 | Brûlé jeune : rire | langue inventée, à enregistrer par les amis | 4 | 3D | P2
+BRU-084 | Brûlé jeune : deuil | langue inventée, à enregistrer par les amis | 3 | 3D | P2
+BRU-085 | Brûlés : masque en bois qui cogne | - | 6 | 3D | P2
+BRU-086 | Brûlés : bandages de cendre (frottement) | - | 6 | 3D | P2
+BRU-087 | Brûlés : tambour du camp | - | 6 | 3D | P2
+BRU-088 | Brûlés : flûte / instrument | - | 4 | 3D | P2
+BRU-089 | Brûlés : armes primitives : lance, massue, sarbacane | - | 18 | 3D | P2
+BRU-090 | Brûlés : sarbacane : souffle + dard | - | 6 | 3D | P2
+BRU-091 | Brûlés : feu rituel | - | 3 | 3D | P2
+BRU-092 | Brûlés : piège des Brûlés déclenché | - | 4 | 3D | P2
+
+##############################################################################
+# LIEU — Lieux, mécanismes et objets du monde
+##############################################################################
+LIEU-001 | Bunker : porte blindée qui s'ouvre | - | 3 | 3D | P2
+LIEU-002 | Bunker : porte qui se ferme | - | 3 | 3D | P2
+LIEU-003 | Bunker : clavier à code (touche) | - | 12 | 3D | P2
+LIEU-004 | Bunker : code correct | - | 2 | 3D | P2
+LIEU-005 | Bunker : code faux | - | 2 | 3D | P2
+LIEU-006 | Bunker : ventilation (boucle) | - | 2 | 3D | P2
+LIEU-007 | Bunker : néons qui bourdonnent | - | 3 | 3D | P2
+LIEU-008 | Bunker : néon qui clignote | - | 4 | 3D | P2
+LIEU-009 | Bunker : générateur démarre | - | 3 | 3D | P2
+LIEU-010 | Bunker : générateur (boucle) | - | 2 | 3D | P2
+LIEU-011 | Bunker : alarme | - | 2 | 3D | P2
+LIEU-012 | Bunker : ordinateur ancien (démarrage, ventilateur) | - | 4 | 3D | P2
+LIEU-013 | Bunker : terminal (frappe clavier) | - | 8 | 3D | P2
+LIEU-014 | Bunker : imprimante / télex | - | 3 | 3D | P2
+LIEU-015 | Bunker : radio qui grésille | - | 4 | 3D | P2
+LIEU-016 | Bunker : casier métallique | - | 6 | 3D | P2
+LIEU-017 | Bunker : armurerie (râtelier) | - | 4 | 3D | P2
+LIEU-018 | Bunker : écho des pas (couloir) | - | 3 | 3D | P2
+LIEU-019 | Labo : fioles qui tintent | - | 8 | 3D | P2
+LIEU-020 | Labo : verre qui se brise | - | 8 | 3D | P2
+LIEU-021 | Labo : frigo / chambre froide | - | 3 | 3D | P2
+LIEU-022 | Labo : liquide qui bouillonne | - | 3 | 3D | P2
+LIEU-023 | Labo : moniteur bip | - | 4 | 3D | P2
+LIEU-024 | Labo : porte coulissante | - | 3 | 3D | P2
+LIEU-025 | Labo : tiroir métallique | - | 6 | 3D | P2
+LIEU-026 | Village : plancher qui grince | - | 8 | 3D | P2
+LIEU-027 | Village : porte en bois | - | 6 | 3D | P2
+LIEU-028 | Village : volet qui claque | - | 6 | 3D | P2
+LIEU-029 | Village : pilotis qui craquent | - | 6 | 3D | P2
+LIEU-030 | Mission : cloche de l'église | - | 3 | 3D | P2
+LIEU-031 | Mission : bancs en bois | - | 4 | 3D | P2
+LIEU-032 | Mission : porte de l'église | - | 3 | 3D | P2
+LIEU-033 | Cimetière de bateaux : métal tordu | - | 8 | 3D | P2
+LIEU-034 | Cimetière de bateaux : coque qui cogne | - | 6 | 3D | P2
+LIEU-035 | Camp : toile de tente au vent | - | 4 | 3D | P2
+LIEU-036 | Camp : fermeture éclair de tente | - | 4 | 3D | P2
+LIEU-037 | Coffre en bois : ouvrir / fermer | - | 6 | 3D | P2
+LIEU-038 | Caisse militaire : ouvrir | - | 4 | 3D | P2
+LIEU-039 | Cadenas : forcer | - | 4 | 3D | P2
+LIEU-040 | Casier rouillé : ouvrir | - | 4 | 3D | P2
+LIEU-041 | Jerrican : verser | - | 4 | 3D | P2
+LIEU-042 | Mirador : échelle | - | 4 | 3D | P2
+LIEU-043 | Hangar : porte roulante | - | 3 | 3D | P2
+LIEU-044 | Deltaplane : déplier | - | 2 | 3D | P2
+LIEU-045 | Deltaplane : vent en vol (boucle) | - | 3 | 3D | P2
+LIEU-046 | Deltaplane : virage / toile qui claque | - | 6 | 3D | P2
+LIEU-047 | Deltaplane : atterrissage | - | 4 | 3D | P2
+LIEU-048 | Deltaplane : crash | - | 3 | 3D | P2
+LIEU-049 | Barque : rame dans l'eau | - | 8 | 3D | P2
+LIEU-050 | Barque : coque qui cogne | - | 6 | 3D | P2
+LIEU-051 | Barque : monter / descendre | - | 4 | 3D | P2
+LIEU-052 | Bac (ferry) : câble et poulie | - | 4 | 3D | P2
+LIEU-053 | Bac : grincement | - | 4 | 3D | P2
+LIEU-054 | Barque échouée (départ) : grincement | - | 4 | 3D | P2
+LIEU-055 | Grotte finale : mécanisme des 4 pièces (pièce insérée) | - | 4 | 3D | P2
+LIEU-056 | Grotte finale : pierre qui roule | - | 3 | 3D | P2
+LIEU-057 | Grotte finale : engrenages | - | 3 | 3D | P2
+LIEU-058 | Grotte finale : porte qui s'ouvre | - | 2 | 3D | P2
+LIEU-059 | Grotte : éboulement | - | 4 | 3D | P2
+LIEU-060 | Grotte : passage étroit (frottement) | - | 6 | 3D | P2
+LIEU-061 | Grotte : checkpoint atteint | - | 2 | 3D | P2
+LIEU-062 | Grotte : réveil pendu (liane qui grince) | - | 3 | 3D | P2
+LIEU-063 | Grotte : liane coupée + chute | - | 3 | 3D | P2
+LIEU-064 | Grotte : eau qui monte | - | 2 | 3D | P2
+
+##############################################################################
+# MUS — Musique
+##############################################################################
+MUS-001 | Stinger : découverte d'un lieu | - | 6 | 2D | P1
+MUS-002 | Stinger : objet clé trouvé | - | 4 | 2D | P1
+MUS-003 | Stinger : mutant aperçu | - | 6 | 2D | P1
+MUS-004 | Stinger : danger proche | - | 6 | 2D | P1
+MUS-005 | Stinger : début de combat | - | 4 | 2D | P1
+MUS-006 | Stinger : fin de combat (victoire) | - | 4 | 2D | P1
+MUS-007 | Stinger : mort du joueur | - | 3 | 2D | P1
+MUS-008 | Stinger : réveil / respawn | - | 3 | 2D | P1
+MUS-009 | Stinger : construction terminée | - | 3 | 2D | P1
+MUS-010 | Stinger : compétence gagnée | - | 3 | 2D | P1
+MUS-011 | Stinger : aube | - | 3 | 2D | P1
+MUS-012 | Stinger : crépuscule | - | 3 | 2D | P1
+MUS-013 | Stinger : entrée dans une grotte | - | 3 | 2D | P1
+MUS-014 | Stinger : code de bunker accepté | - | 2 | 2D | P1
+MUS-015 | Stinger : pièce finale trouvée | - | 4 | 2D | P1
+MUS-016 | Musique : exploration jour (calme) | pistes en couches (stems) | 8 | 2D | P2
+MUS-017 | Musique : exploration nuit (tension) | pistes en couches (stems) | 8 | 2D | P2
+MUS-018 | Musique : grotte (oppressant) | pistes en couches (stems) | 6 | 2D | P2
+MUS-019 | Musique : bunker | pistes en couches (stems) | 4 | 2D | P2
+MUS-020 | Musique : labo scientifique | pistes en couches (stems) | 4 | 2D | P2
+MUS-021 | Musique : village abandonné | pistes en couches (stems) | 4 | 2D | P2
+MUS-022 | Musique : combat faune | pistes en couches (stems) | 4 | 2D | P2
+MUS-023 | Musique : combat mutants (3 intensités en couches) | pistes en couches (stems) | 12 | 2D | P2
+MUS-024 | Musique : combat Brûlés | pistes en couches (stems) | 6 | 2D | P2
+MUS-025 | Musique : boss / mutant majeur | pistes en couches (stems) | 6 | 2D | P2
+MUS-026 | Musique : menu principal | pistes en couches (stems) | 2 | 2D | P2
+MUS-027 | Musique : écran de chargement | pistes en couches (stems) | 3 | 2D | P2
+MUS-028 | Musique : générique de fin | pistes en couches (stems) | 2 | 2D | P2
+MUS-029 | Musique : cinématique d'ouverture | pistes en couches (stems) | 1 | 2D | P2
+MUS-030 | Musique : séquence de poursuite scénarisée | pistes en couches (stems) | 4 | 2D | P2
+
+##############################################################################
+# UI — Interface et coop
+##############################################################################
+UI-001 | Interface : survol bouton | - | 4 | 2D | P1
+UI-002 | Interface : clic | - | 4 | 2D | P1
+UI-003 | Interface : retour / annuler | - | 3 | 2D | P1
+UI-004 | Interface : changer d'onglet | - | 3 | 2D | P1
+UI-005 | Interface : curseur / slider | - | 2 | 2D | P1
+UI-006 | Interface : ouvrir menu pause | - | 2 | 2D | P1
+UI-007 | Interface : fermer menu | - | 2 | 2D | P1
+UI-008 | Interface : notification | - | 4 | 2D | P1
+UI-009 | Interface : objectif mis à jour | - | 3 | 2D | P1
+UI-010 | Interface : journal : nouvelle entrée | - | 3 | 2D | P1
+UI-011 | Interface : sauvegarde en cours | - | 2 | 2D | P1
+UI-012 | Interface : chargement terminé | - | 2 | 2D | P1
+UI-013 | Interface : erreur / refus | - | 4 | 2D | P1
+UI-014 | Interface : compétence : point dépensé | - | 3 | 2D | P1
+UI-015 | Interface : compétence : niveau atteint | - | 3 | 2D | P1
+UI-016 | Interface : faim / soif : alerte | - | 4 | 2D | P1
+UI-017 | Interface : santé basse : alerte | - | 3 | 2D | P1
+UI-018 | Interface : endurance vide | - | 3 | 2D | P1
+UI-019 | Interface : objet cassé : alerte | - | 2 | 2D | P1
+UI-020 | Interface : inventaire plein / trop lourd | - | 2 | 2D | P1
+UI-021 | Interface : carte : marqueur posé | - | 3 | 2D | P1
+UI-022 | Interface : carte : ouvrir / fermer | - | 4 | 2D | P1
+UI-023 | Interface : aide F1 : ouvrir | - | 2 | 2D | P1
+UI-024 | Interface : coop : joueur rejoint | - | 2 | 2D | P1
+UI-025 | Interface : coop : joueur quitte | - | 2 | 2D | P1
+UI-026 | Interface : coop : ping | - | 4 | 2D | P1
+UI-027 | Interface : coop : joueur à terre | - | 3 | 2D | P1
+UI-028 | Interface : coop : réanimation en cours (boucle) | - | 2 | 2D | P1
+UI-029 | Interface : coop : réanimation réussie | - | 2 | 2D | P1
+UI-030 | Interface : coop : donner un objet | - | 3 | 2D | P1
+UI-031 | Interface : chat texte : message | - | 2 | 2D | P1
+UI-032 | Interface : succès / découverte de POI | - | 3 | 2D | P1
+UI-033 | Interface : écran de mort | - | 2 | 2D | P1
+UI-034 | Interface : écran titre | - | 2 | 2D | P1

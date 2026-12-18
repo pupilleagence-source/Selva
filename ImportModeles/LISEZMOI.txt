@@ -1,0 +1,76 @@
+IMPORT AUTOMATIQUE DES MODÈLES 3D, PERSONNAGES, ANIMATIONS ET TEXTURES DE SELVA
+
+1. Dépose tes fichiers dans ce dossier (ou dans un sous-dossier par modèle, avec ses textures).
+   Formats lus : fbx, glb, gltf, obj, blend (modèles et animations) ; png, jpg, tga, tif, exr, bmp, psd (textures).
+2. Ferme Unreal s'il est ouvert sur ce projet (enregistre avant).
+3. Double-clique sur ImporterModeles.bat. L'import se fait sans fenêtre, en une à trois minutes.
+4. Lis rapport_import.txt : un paragraphe par fichier, qui dit ce qu'il est devenu, où il est rangé
+   dans l'éditeur et où tu le verras en jeu.
+   - Les fichiers importés sont rangés dans _faits\<date>\.
+   - Ceux que l'outil n'a pas pu placer vont dans _a_verifier\, avec la raison dans _a_verifier\A_LIRE.txt.
+     L'outil n'invente jamais de place : en cas de doute, le fichier attend là.
+
+
+COMMENT NOMMER UN FICHIER
+
+A) POUR REMPLACER UN ÉLÉMENT DU JEU : donne au fichier son nom exact.
+   Il est remplacé sur place, le jeu l'utilise tout de suite, sans rien rebrancher.
+      SM_GpsTripo.fbx            remplace le modèle du GPS tenu en main
+      SM_Rock01_Moss.fbx         remplace le rocher ramassable
+      T_GpsTripo_BaseColor.png   remplace la texture de couleur du GPS
+      MM_Jump.fbx                remplace l'animation de saut du personnage
+   Animations du personnage que le jeu joue aujourd'hui (nom à donner au fichier) :
+      MM_Walk_Fwd (marche), MM_Run_Fwd (course), MM_Walk_InPlace (marche sur place),
+      MM_Jump (saut), MM_Fall_Loop (chute)
+   Pour savoir à l'avance ce que l'import ferait, sans rien modifier :
+      double-clique sur EssaiSansRienModifier.bat
+   Bon à savoir :
+   - Si le fichier n'a pas de texture, le modèle remplacé garde l'habillage de l'ancien.
+   - L'ancienne version est toujours gardée dans _sauvegardes\.
+   - Le personnage du joueur (SK_Survival_Character) ne peut être remplacé que par un modèle
+     qui a le même squelette (mannequin Unreal 5), sinon toutes ses animations casseraient.
+
+B) POUR AJOUTER UN NOUVEL ÉLÉMENT : commence le nom par son genre.
+      SM_Nom   objet ou décor fixe (caisse, rocher, arbre...)    -> Content > Importes > Objets
+      SK_Nom   personnage ou créature avec squelette             -> Content > Importes > Personnages
+      A_Nom    animation pour notre personnage                   -> Content > Importes > Animations
+      T_Nom_BaseColor, T_Nom_Normal...  jeu de textures          -> Content > Importes > Textures (+ un matériau MI_Nom)
+   Sans préfixe, l'outil regarde le contenu du fichier (squelette, animation, maillage) et te dit ce qu'il a choisi.
+   Un nouvel élément n'apparaît pas tout seul en jeu : il est prêt dans l'éditeur, dis-moi où le mettre.
+
+LES TEXTURES D'UN MODÈLE
+   Pose-les à côté du modèle avec le même nom, suivi du genre de carte :
+      SM_Caisse.fbx
+      SM_Caisse_BaseColor.png   (couleur ; aussi Albedo, Diffuse, Color)
+      SM_Caisse_Normal.png      (relief)
+      SM_Caisse_Roughness.png   (rugosité)
+      SM_Caisse_Metallic.png    (métal)
+      SM_Caisse_AO.png          (occlusion)
+      SM_Caisse_ORM.png         (occlusion + rugosité + métal dans une seule image : elle est découpée)
+   L'outil crée le matériau et le pose sur le modèle.
+
+LES ANIMATIONS
+   - Faites pour le mannequin Unreal 5 (même squelette que notre personnage) : importées telles quelles.
+   - Faites pour un autre squelette (Mixamo, mannequin Unreal 4, autre personnage...) : l'outil les recible
+     automatiquement sur notre personnage (bras, jambes, dos et tête mis en correspondance).
+     Le fichier peut contenir le personnage ou seulement le squelette animé.
+   - Une animation de l'éditeur se regarde en double-cliquant dessus dans Content > Importes > Animations.
+
+
+SOURCE ET LICENCE
+
+Pose à côté de chaque fichier un petit fichier texte du même nom, par exemple SM_Caisse.txt,
+avec la source et la licence (« Fab, gratuit, licence Standard », « Sketchfab par X, CC-BY »...).
+Elle est recopiée dans ASSETS.md. Sans ce fichier, la ligne porte « à préciser par Hugo ».
+
+
+SI QUELQUE CHOSE NE VA PAS
+
+Pour défaire le dernier import (les anciennes versions reviennent, les nouveaux éléments sont effacés,
+tes fichiers reviennent dans ce dossier) : ferme Unreal, puis double-clique sur AnnulerDernierImport.bat.
+On peut le relancer pour remonter import par import.
+
+Commandes équivalentes (PowerShell, depuis le dossier du projet) :
+      python -I Tools\ImportAuto\importer.py
+      python -I Tools\ImportAuto\importer.py --essai
+      python -I Tools\ImportAuto\importer.py --annuler

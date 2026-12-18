@@ -1,0 +1,14 @@
+# sorties regenerees par gen_relief.py
+*.r16
+apercu_*.png
+controle_*.png
+classes_*.png
+ile_biomes.png
+depart_zone.npz
+depart_zone.json
+depart_instances.json
+depart_points.json
+depart_masques.png
+depart_eau.json
+depart_vues.txt
+depart_paroi.json

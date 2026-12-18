@@ -1,0 +1,47 @@
+﻿IMPORT AUTOMATIQUE DES SONS DE SELVA
+
+1. Dépose tes fichiers son dans ce dossier (wav, mp3, ogg, flac, aiff ou m4a).
+2. Ferme Unreal s'il est ouvert sur ce projet.
+3. Double-clique sur ImporterSons.bat. L'import se fait sans fenêtre, en une à deux minutes.
+4. Lis rapport_import.txt : une ligne par fichier, qui dit ce qu'il est devenu dans le jeu et où tu l'entendras.
+   - Les fichiers importés sont rangés dans _faits\<date>\.
+   - Les fichiers que l'outil n'a pas pu placer vont dans _a_verifier\, avec la raison dans _a_verifier\A_LIRE.txt.
+     L'outil n'invente jamais de place : si le jeu n'a pas encore ce son, le fichier attend là.
+
+COMMENT NOMMER UN FICHIER
+
+La référence est la liste liste-sons-selva.txt (aussi dans Tools\Sons\). Mets le code, puis le nom de la liste,
+puis un numéro de variante, par exemple :
+      AMB-014 - Ambiance clairière (jour) - 01.wav
+      PAS-025 - Pas marche sur herbe courte - 02.mp3
+      ANI-038 - Jaguar feulement de menace - 01.ogg   (Windows interdit « : » dans les noms : enlève-les)
+
+L'outil vérifie que le code et le nom vont ensemble. S'ils ne vont pas ensemble, il se fie au nom et te le dit ;
+s'il ne sait pas lequel croire, il met le fichier dans _a_verifier.
+Le nom seul suffit aussi (« Ambiance clairière (jour) - 01.wav »), s'il est assez proche de la liste.
+
+Deux autres façons, pour aller vite :
+- REMPLACER un fichier précis du jeu : son nom exact, par exemple S_Pas_Herbe_03.wav
+- AJOUTER une variante à un son du jeu : le nom du son du jeu, puis ce que tu veux, par exemple
+      Pas.Herbe - pas dans la mousse.wav
+
+Bon à savoir : le jeu a pour l'instant moins de sons que la liste. Par exemple, une ambiance de clairière
+devient une variante de l'ambiance de jungle générale ; le rapport le précise à chaque fois.
+
+SOURCE ET LICENCE
+
+Pour chaque son, pose à côté un petit fichier texte du même nom, par exemple
+      AMB-014 - Ambiance clairière (jour) - 01.txt
+avec la source et la licence (« Freesound #12345 par X, CC0 », « Sonniss GDC 2024 »...).
+Elle est recopiée dans ASSETS.md. Sans ce fichier, la ligne porte « à préciser par Hugo ».
+
+Ce que fait l'outil : conversion en wav (mono pour les sons dans le monde, stéréo pour les ambiances de fond),
+silences du début et de la fin coupés et niveau harmonisé pour les sons courts, mise à jour du registre des sons,
+puis import dans Unreal.
+
+Si quelque chose se passe mal, l'outil l'écrit en clair et laisse tes fichiers dans ce dossier.
+
+Commande équivalente (PowerShell, depuis le dossier Selva-sons) :
+      python -I Tools\Sons\importer_sons.py
+Essai sans rien modifier :
+      python -I Tools\Sons\importer_sons.py --essai
