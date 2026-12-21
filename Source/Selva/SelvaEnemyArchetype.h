@@ -101,7 +101,7 @@ public:
 	/** Fiche du Greffé provisoire, définie en code (utilisée quand aucun asset n'est donné). */
 	static USelvaEnemyArchetype* GetDefaultGreffe();
 
-	/** Fiches définies en code : « greffe », « veilleur », « souriant », « entrelacs », « souche », « couronne »... Null si inconnu. */
+	/** Fiches définies en code : « greffe », « veilleur », « souriant », « entrelacs », « souche », « couronne »..., « enracine » (humain, pas un mutant). Null si inconnu. */
 	static USelvaEnemyArchetype* GetBuiltIn(FName Id);
 
 	/** Nom de la fiche en code (vide pour un asset). */
@@ -243,6 +243,8 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Selva|Ennemi|Comportement") TObjectPtr<UStateTree> StateTree;
 
 	// --- Sons signature (provisoires, vides par défaut) ------------------------------------------
+	/** Humain silencieux (Enracinés) : aucune voix de mutant (souffles, rires, chuchotements, cris). */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Selva|Ennemi|Sons") bool bSilent = false;
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Selva|Ennemi|Sons") TObjectPtr<USoundBase> AlertSound;
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Selva|Ennemi|Sons") TObjectPtr<USoundBase> AttackSound;
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Selva|Ennemi|Sons") TObjectPtr<USoundBase> HurtSound;

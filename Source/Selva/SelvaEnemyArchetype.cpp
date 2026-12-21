@@ -512,6 +512,33 @@ namespace
 		return A;
 	}
 
+	/** Enraciné : un humain qui vit avec la forêt (clan, acte 1). Pas un mutant : pas de racines, pas de lampe,
+	 *  aucune voix. Pour l'instant il ne sert qu'aux silhouettes de la première nuit (USelvaFirstNight), qui
+	 *  observent le camp sans attaquer. Corps provisoire : le mannequin en vêtements de terre et de mousse. */
+	USelvaEnemyArchetype* MakeEnracine()
+	{
+		USelvaEnemyArchetype* A = NewType(TEXT("enracine"), NSLOCTEXT("Selva", "Enracine", "Enraciné"));
+		A->MaxHealth = 80.f;
+		A->Height = 176.f;
+		A->BodyWidthScale = 0.95f;
+		A->WalkSpeed = 110.f;              // pas posés, sans bruit
+		A->RunSpeed = 420.f;
+		A->WanderPause = FVector2D(6.f, 14.f); // reste longtemps immobile
+		A->WalkPlayRate = 1.f;             // gestes humains, pas ceux d'un mutant
+		A->SightRadius = 3500.f;
+		A->LoseSightRadius = 4500.f;
+		A->LampReaction = ESelvaLightReaction::Indifferent; // une lampe ne l'attire pas
+		A->TorchReaction = ESelvaLightReaction::BacksAway;
+		A->FireReaction = ESelvaLightReaction::Avoids;      // au bord de la lumière, jamais dedans
+		A->FireProwlMargin = 400.f;
+		A->bSilent = true;
+		A->MinSurfaceTier = 1;             // sans effet : il vit en surface, il ne sort pas des grottes
+		A->BodyColor = FLinearColor(0.09f, 0.1f, 0.06f);
+		// Capuche de feuilles et de mousse (forme provisoire), légèrement plus large que la tête.
+		A->Shapes.Add(MakeShape(ESelvaShapeKind::Sphere, FVector(-3.f, 0.f, 80.f), FRotator::ZeroRotator, FVector(0.27f, 0.25f, 0.3f), FLinearColor(0.07f, 0.09f, 0.05f)));
+		return A;
+	}
+
 	USelvaEnemyArchetype* MakeNoye()
 	{
 		USelvaEnemyArchetype* A = NewType(TEXT("noye"), NSLOCTEXT("Selva", "Noye", "Noyé"));
@@ -618,6 +645,10 @@ USelvaEnemyArchetype* USelvaEnemyArchetype::GetBuiltIn(FName Id)
 	else if (Id == TEXT("noye"))
 	{
 		Made = MakeNoye();
+	}
+	else if (Id == TEXT("enracine"))
+	{
+		Made = MakeEnracine();
 	}
 	if (Made)
 	{

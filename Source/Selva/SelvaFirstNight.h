@@ -1,18 +1,22 @@
 // Selva - première nuit (scénario public de l'acte 1 : « des silhouettes observent le camp sans attaquer »).
 // Hôte uniquement.
 //
+// Les silhouettes sont des ENRACINÉS (humains liés à la forêt, silencieux, qui observent longtemps), pas des
+// mutants : pendant les ~15 premières heures, aucun mutant ne vit en surface (paliers de sortie, lot 8).
+//
 // Sur une carte de partie normale (Selva.AI.DirectorCartes, L_Ile par défaut), la nuit du jour 1 :
-//   - quand la nuit tombe (obscurité >= 60 %), un premier groupe de 2 Greffés (3 à partir de 2 joueurs)
+//   - quand la nuit tombe (obscurité >= 60 %), un premier groupe de 2 Enracinés (3 à partir de 2 joueurs)
 //     apparaît hors de vue à 35-50 m du camp, puis s'arrête à 28 m pour l'observer (USelvaSquad,
 //     mode « silhouettes ») ; un 2e groupe vient d'un autre côté à partir de 3 joueurs ;
 //   - le camp = le feu de camp allumé le plus proche des joueurs (à 40 m au plus), sinon le milieu du groupe ;
-//   - elles ne frappent jamais : un joueur à moins de 14 m ou un coup les fait reculer à 45 m, elles
+//   - ils ne frappent jamais : un joueur à moins de 14 m ou un coup les fait reculer à 45 m, ils
 //     reviennent ensuite d'un peu plus loin sur le cercle ;
-//   - toutes les 35 à 80 s, des coups sur du bois ou un chuchotement viennent de l'une d'elles ; à moins
-//     de 60 m de G1, une fois sur deux, le son vient de la bouche de la grotte ; une seule fois dans la
-//     nuit, la forêt imite une voix de joueur (voix volées, si un joueur a accepté) ;
+//   - ils ne disent rien (aucune voix de mutant) ; toutes les 35 à 80 s, une branche craque près de l'un
+//     d'eux ; à moins de 60 m de G1, une fois sur deux, ce sont des coups ou des voix qui montent de la
+//     bouche de la grotte (scénario : « ce qui monte des grottes ») ;
 //   - pendant toute la nuit, le directeur ne lance aucune attaque ;
-//   - à l'aube (jour 2), elles partent ; chacune disparaît une fois hors de vue et loin de tous.
+//   - à l'aube (jour 2), ils partent ; chacun disparaît une fois hors de vue et loin de tous. En partant,
+//     ils laissent de petits objets près des couchages (sinon près du feu) et déplacent un objet du camp.
 //
 // Réglages et tests : Selva.PremiereNuit 0|1, Selva.PremiereNuit.Go / .Stop / .Etat,
 // Selva mutanttest 9. Voir specs/premiere-nuit.md.
@@ -61,6 +65,11 @@ public:
 	void GetWatchers(TArray<ASelvaEnemyCharacter*>& Out) const;
 	int32 GetSquadsSpawned() const { return SquadsSpawned; }
 	int32 GetSoundsPlayed() const { return SoundsPlayed; }
+	/** Objets laissés à l'aube près des couchages ou du feu (tag « SelvaPremiereNuitDepot »). */
+	int32 GetGiftsLeft() const { return GiftsLeft; }
+	/** Vrai si un objet du camp a été déplacé à l'aube. */
+	bool HasMovedObject() const { return bMovedObject; }
+	static const FName GiftTag;
 
 	/** Tests et essais : commence tout de suite, quelle que soit l'heure et la carte. */
 	void ForceStart();
@@ -85,6 +94,9 @@ private:
 	void GetPlayerPawns(TArray<APawn*>& Out) const;
 	bool IsSeenByAnyPlayer(const AActor* Actor) const;
 	FName KnockKey() const;
+	/** À l'aube : petits objets près des couchages (sinon du feu) et un objet du camp déplacé. */
+	void LeaveSigns();
+	bool GroundPoint(const FVector& Near, FVector& Out) const;
 
 	UPROPERTY(Transient)
 	TArray<TObjectPtr<USelvaSquad>> WatchSquads;
@@ -93,12 +105,12 @@ private:
 	FVector Focus = FVector::ZeroVector;
 	bool bFocusIsFire = false;
 	bool bForced = false;
-	bool bVoiceDone = false;
+	bool bMovedObject = false;
 	float ThinkLeft = 0.f;
 	float StageTime = 0.f;
 	float NextSpawnIn = 0.f;
 	float NextSoundIn = 0.f;
 	int32 SquadsSpawned = 0;
 	int32 SoundsPlayed = 0;
-	int32 VoiceTries = 0;
+	int32 GiftsLeft = 0;
 };

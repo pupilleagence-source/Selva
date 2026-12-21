@@ -1169,6 +1169,11 @@ void USelvaAudioSubsystem::UpdateCreatureVoices(float DeltaTime, const FVector& 
 		{
 			continue;
 		}
+		// Enracinés : des humains silencieux, aucune voix de mutant.
+		if (const USelvaEnemyArchetype* Arch = Enemy->GetArchetype(); Arch && Arch->bSilent)
+		{
+			continue;
+		}
 		const float Dist = FVector::Dist(Enemy->GetActorLocation(), Listener);
 		FVoiceState& V = Voices.FindOrAdd(Enemy);
 		const FName StateName = Enemy->GetStateTag().GetTagName();

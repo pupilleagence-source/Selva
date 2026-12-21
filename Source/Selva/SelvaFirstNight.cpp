@@ -1,4 +1,4 @@
-// Selva - première nuit : des silhouettes observent le camp sans attaquer (voir SelvaFirstNight.h).
+// Selva - première nuit : des Enracinés observent le camp sans attaquer (voir SelvaFirstNight.h).
 
 #include "SelvaFirstNight.h"
 
@@ -9,16 +9,21 @@
 #include "Selva.h"
 #include "SelvaAITypes.h"
 #include "SelvaAudio.h"
+#include "SelvaBuildSite.h"
 #include "SelvaCaveActors.h"
 #include "SelvaEnemyAIController.h"
+#include "SelvaEnemyArchetype.h"
 #include "SelvaEnemyCharacter.h"
 #include "SelvaEnemyDirector.h"
 #include "SelvaGameState.h"
 #include "SelvaLightSubsystem.h"
 #include "SelvaSquad.h"
-#include "SelvaVoice.h"
+#include "SelvaItemDefinition.h"
+#include "SelvaItemPickup.h"
+#include "SelvaStructureRecipe.h"
 
 bool USelvaFirstNight::bFastForTest = false;
+const FName USelvaFirstNight::GiftTag(TEXT("SelvaPremiereNuitDepot"));
 
 namespace
 {
@@ -40,8 +45,16 @@ namespace
 	constexpr float FNLeaveMaxSeconds = 240.f;
 	/** Clé du registre des sons pour les coups sur le bois (à remplir avec un son de banque gratuite), sinon un craquement. */
 	const FName FNKnockSoundKey(TEXT("Nuit.CoupsBois"));
-	const FName FNKnockFallbackKey(TEXT("Amb.Craquement"));
-	const FName FNWhisperKey(TEXT("Mutant.Chuchote"));
+	const FName FNCrackKey(TEXT("Amb.Craquement"));
+	/** Voix qui montent de la bouche de G1 (scénario : « des coups et des voix sortent des bouches de grotte »). */
+	const FName FNCaveVoiceKey(TEXT("Mutant.Chuchote"));
+	/** Fiche des silhouettes : des Enracinés (humains), pas des mutants. */
+	const FName FNWatcherType(TEXT("enracine"));
+	/** Objets laissés à l'aube : près des couchages à 40 m du camp au plus (2 au plus), sinon près du feu. */
+	constexpr float FNBedSearch = 4000.f;
+	constexpr int32 FNMaxBedsGifted = 2;
+	/** Objet du camp déplacé à l'aube : un objet au sol à moins de 15 m du camp, posé 3 à 6 m plus loin. */
+	constexpr float FNMoveSearch = 1500.f;
 
 	USelvaFirstNight* FindFirstNight(UWorld* World)
 	{
@@ -257,7 +270,7 @@ bool USelvaFirstNight::SpawnWatchers()
 		return false;
 	}
 	TArray<ASelvaEnemyCharacter*> Spawned;
-	ASelvaEnemyCharacter::SpawnGroup(GetWorld(), Point, Allowed, nullptr, 100.f, 400.f, &Spawned);
+	ASelvaEnemyCharacter::SpawnGroup(GetWorld(), Point, Allowed, USelvaEnemyArchetype::GetBuiltIn(FNWatcherType), 100.f, 400.f, &Spawned);
 
 	// SpawnGroup forme le groupe (directeur) ; on le passe en silhouettes tout de suite, avant leur première réflexion.
 	USelvaSquad* Squad = nullptr;
@@ -272,7 +285,7 @@ bool USelvaFirstNight::SpawnWatchers()
 	}
 	if (!Squad)
 	{
-		// Un mutant seul chasserait : on n'en garde aucun.
+		// Seul, un Enraciné chasserait (cerveau commun des ennemis) : on n'en garde aucun.
 		for (ASelvaEnemyCharacter* Enemy : Spawned)
 		{
 			if (Enemy)
@@ -294,7 +307,7 @@ bool USelvaFirstNight::SpawnWatchers()
 FName USelvaFirstNight::KnockKey() const
 {
 	const USelvaAudioSubsystem* Audio = USelvaAudioSubsystem::Get(this);
-	return (Audio && Audio->Find(FNKnockSoundKey)) ? FNKnockSoundKey : FNKnockFallbackKey;
+	return (Audio && Audio->Find(FNKnockSoundKey)) ? FNKnockSoundKey : FNCrackKey;
 }
 
 void USelvaFirstNight::TickSounds(float Step)
@@ -314,7 +327,7 @@ void USelvaFirstNight::TickSounds(float Step)
 	const ASelvaEnemyCharacter* From = Watchers[FMath::RandRange(0, Watchers.Num() - 1)];
 	FVector Where = From->GetActorLocation();
 
-	// Près de G1, une fois sur deux, le bruit vient du noir de la grotte.
+	// Près de G1, une fois sur deux, ce sont des coups ou des voix qui montent du noir de la grotte.
 	TArray<APawn*> Players;
 	GetPlayerPawns(Players);
 	if (const ASelvaCavePortal* G1 = ASelvaCavePortal::Find(GetWorld(), TEXT("G1")))
@@ -326,39 +339,117 @@ void USelvaFirstNight::TickSounds(float Step)
 		}
 		if (bNearG1 && FMath::RandBool())
 		{
-			Where = G1->GetActorLocation();
+			const bool bKnock = FMath::FRand() < 0.6f;
+			const FName Key = bKnock ? KnockKey() : FNCaveVoiceKey;
+			SelvaSound::PlayAtAll(this, Key, G1->GetActorLocation() + FVector(0.f, 0.f, 60.f), nullptr, bKnock ? 1.f : 0.7f);
+			UE_LOG(LogSelva, Log, TEXT("[PremiereNuit] %s depuis la bouche de G1 (%s)"), bKnock ? TEXT("coups") : TEXT("voix"), *Key.ToString());
+			++SoundsPlayed;
+			return;
 		}
 	}
 
-	if (FMath::FRand() < 0.55f)
-	{
-		// Coups sur un tronc : un peu à côté, à hauteur d'homme.
-		const FVector Side = FRotator(0.f, FMath::FRandRange(0.f, 360.f), 0.f).Vector() * FMath::FRandRange(100.f, 300.f);
-		const FName Key = KnockKey();
-		SelvaSound::PlayAtAll(this, Key, Where + Side + FVector(0.f, 0.f, 60.f));
-		UE_LOG(LogSelva, Log, TEXT("[PremiereNuit] coups sur le bois (%s)"), *Key.ToString());
-	}
-	else
-	{
-		SelvaSound::PlayAtAll(this, FNWhisperKey, Where + FVector(0.f, 0.f, 60.f), nullptr, 0.8f);
-		UE_LOG(LogSelva, Log, TEXT("[PremiereNuit] chuchotement"));
-	}
+	// Les Enracinés ne disent rien : seulement une branche qui craque sous un pied, un peu à côté de l'un d'eux.
+	const FVector Side = FRotator(0.f, FMath::FRandRange(0.f, 360.f), 0.f).Vector() * FMath::FRandRange(100.f, 300.f);
+	SelvaSound::PlayAtAll(this, FNCrackKey, Where + Side + FVector(0.f, 0.f, 20.f), nullptr, 0.8f);
+	UE_LOG(LogSelva, Log, TEXT("[PremiereNuit] une branche craque près de %s"), *From->GetName());
 	++SoundsPlayed;
+}
 
-	// Une seule fois dans la nuit, au bout de 2 min : la forêt imite une voix (seulement si un joueur a accepté).
-	if (!bVoiceDone && StageTime >= (bFastForTest ? 8.f : 120.f))
+bool USelvaFirstNight::GroundPoint(const FVector& Near, FVector& Out) const
+{
+	FHitResult Hit;
+	FCollisionQueryParams Params(SCENE_QUERY_STAT(SelvaFirstNightGround), false);
+	if (GetWorld()->LineTraceSingleByChannel(Hit, Near + FVector(0.f, 0.f, 200.f), Near - FVector(0.f, 0.f, 500.f), ECC_WorldStatic, Params))
 	{
-		if (USelvaStolenVoiceSubsystem* Voices = USelvaStolenVoiceSubsystem::Get(this))
+		Out = Hit.ImpactPoint;
+		return true;
+	}
+	return false;
+}
+
+void USelvaFirstNight::LeaveSigns()
+{
+	UWorld* World = GetWorld();
+	// 1. Couchages terminés autour du camp (les plus proches d'abord), sinon le feu ou le milieu du groupe.
+	TArray<const ASelvaBuildSite*> Beds;
+	for (TActorIterator<ASelvaBuildSite> It(World); It; ++It)
+	{
+		const ASelvaBuildSite* Site = *It;
+		if (Site && !Site->IsPreview() && !Site->IsRemoved() && Site->IsComplete()
+			&& Site->GetActiveFunction() == ESelvaStructureFunction::Bed
+			&& FVector::Dist2D(Site->GetActorLocation(), Focus) < FNBedSearch)
 		{
-			bVoiceDone = Voices->TryImitation(TEXT("première nuit"));
-		}
-		// Pas encore de voix enregistrée : on réessaie aux sons suivants, 5 fois au plus.
-		bVoiceDone |= ++VoiceTries >= 5;
-		if (bVoiceDone)
-		{
-			UE_LOG(LogSelva, Log, TEXT("[PremiereNuit] imitation de voix : %s"), VoiceTries >= 5 ? TEXT("faite ou abandonnée (aucune voix gardée)") : TEXT("jouée"));
+			Beds.Add(Site);
 		}
 	}
+	Beds.Sort([this](const ASelvaBuildSite& A, const ASelvaBuildSite& B)
+	{
+		return FVector::DistSquared2D(A.GetActorLocation(), Focus) < FVector::DistSquared2D(B.GetActorLocation(), Focus);
+	});
+	TArray<FVector> Spots;
+	for (int32 i = 0; i < Beds.Num() && i < FNMaxBedsGifted; ++i)
+	{
+		// À la tête du couchage, sur le côté : on le voit en se levant.
+		Spots.Add(Beds[i]->GetActorLocation() + Beds[i]->GetActorRightVector() * 90.f);
+	}
+	if (Spots.Num() == 0)
+	{
+		Spots.Add(Focus + FRotator(0.f, FMath::FRandRange(0.f, 360.f), 0.f).Vector() * 250.f);
+	}
+
+	// 2. Un os, et trois cailloux posés en ligne à côté : rien d'utile, quelqu'un est venu.
+	for (const FVector& Spot : Spots)
+	{
+		FVector Ground;
+		if (!GroundPoint(Spot, Ground))
+		{
+			continue;
+		}
+		const float Yaw = FMath::FRandRange(0.f, 360.f);
+		const FVector Along = FRotator(0.f, Yaw, 0.f).Vector();
+		if (ASelvaItemPickup* Bone = ASelvaItemPickup::SpawnPickup(World, SelvaItems::Ids::Bone, 1, Ground, Yaw))
+		{
+			Bone->Tags.Add(GiftTag);
+			++GiftsLeft;
+		}
+		for (int32 k = 0; k < 3; ++k)
+		{
+			FVector PebbleGround;
+			if (GroundPoint(Ground + FVector(0.f, 0.f, 50.f) + Along.RotateAngleAxis(90.f, FVector::UpVector) * 35.f + Along * (float(k - 1) * 18.f), PebbleGround))
+			{
+				if (ASelvaItemPickup* Pebble = ASelvaItemPickup::SpawnPickup(World, SelvaItems::Ids::Pebble, 1, PebbleGround, Yaw))
+				{
+					Pebble->Tags.Add(GiftTag);
+					++GiftsLeft;
+				}
+			}
+		}
+	}
+
+	// 3. Un objet du camp a bougé : un objet au sol près du camp, reposé 3 à 6 m plus loin.
+	TArray<ASelvaItemPickup*> Loose;
+	for (TActorIterator<ASelvaItemPickup> It(World); It; ++It)
+	{
+		ASelvaItemPickup* Item = *It;
+		if (Item && !Item->IsBag() && !Item->ActorHasTag(GiftTag) && FVector::Dist2D(Item->GetActorLocation(), Focus) < FNMoveSearch)
+		{
+			Loose.Add(Item);
+		}
+	}
+	if (Loose.Num() > 0)
+	{
+		ASelvaItemPickup* Item = Loose[FMath::RandRange(0, Loose.Num() - 1)];
+		const FVector From = Item->GetActorLocation();
+		FVector To;
+		if (GroundPoint(From + FRotator(0.f, FMath::FRandRange(0.f, 360.f), 0.f).Vector() * FMath::FRandRange(300.f, 600.f), To))
+		{
+			Item->SetActorLocation(To + FVector(0.f, 0.f, 5.f), false, nullptr, ETeleportType::TeleportPhysics);
+			bMovedObject = true;
+			UE_LOG(LogSelva, Log, TEXT("[PremiereNuit] %s déplacé de %.1f m"), *Item->GetName(), FVector::Dist(From, To) / 100.f);
+		}
+	}
+	UE_LOG(LogSelva, Log, TEXT("[PremiereNuit] signes laissés : %d objet(s) près de %d %s, objet du camp déplacé : %s"),
+		GiftsLeft, Spots.Num(), Beds.Num() > 0 ? TEXT("couchage(s)") : TEXT("feu / camp"), bMovedObject ? TEXT("oui") : TEXT("non (aucun objet au sol)"));
 }
 
 bool USelvaFirstNight::IsSeenByAnyPlayer(const AActor* Actor) const
@@ -520,6 +611,10 @@ void USelvaFirstNight::ForceLeave(const TCHAR* Why)
 	Stage = ESelvaFirstNightStage::Leaving;
 	StageTime = 0.f;
 	UE_LOG(LogSelva, Log, TEXT("[PremiereNuit] %s : les silhouettes partent"), Why);
+	if (SquadsSpawned > 0)
+	{
+		LeaveSigns();
+	}
 }
 
 void USelvaFirstNight::Reset()
@@ -533,22 +628,22 @@ void USelvaFirstNight::Reset()
 	WatchSquads.Reset();
 	Stage = ESelvaFirstNightStage::Waiting;
 	bForced = false;
-	bVoiceDone = false;
+	bMovedObject = false;
 	StageTime = 0.f;
 	NextSpawnIn = 0.f;
 	NextSoundIn = 0.f;
 	SquadsSpawned = 0;
 	SoundsPlayed = 0;
-	VoiceTries = 0;
+	GiftsLeft = 0;
 }
 
 void USelvaFirstNight::LogState() const
 {
 	TArray<ASelvaEnemyCharacter*> Watchers;
 	GetWatchers(Watchers);
-	UE_LOG(LogSelva, Log, TEXT("[PremiereNuit] %s (%.0f s), camp %s %s, %d silhouette(s), %d groupe(s) apparus, %d son(s), voix %s, active ici %d"),
+	UE_LOG(LogSelva, Log, TEXT("[PremiereNuit] %s (%.0f s), camp %s %s, %d silhouette(s), %d groupe(s) apparus, %d son(s), %d objet(s) laissé(s), objet déplacé %d, active ici %d"),
 		StageName(Stage), StageTime, bFocusIsFire ? TEXT("feu") : TEXT("groupe"), *Focus.ToCompactString(), Watchers.Num(), SquadsSpawned,
-		SoundsPlayed, bVoiceDone ? TEXT("faite") : TEXT("pas encore"), IsEnabledHere() ? 1 : 0);
+		SoundsPlayed, GiftsLeft, bMovedObject ? 1 : 0, IsEnabledHere() ? 1 : 0);
 	for (const USelvaSquad* Squad : WatchSquads)
 	{
 		if (Squad)

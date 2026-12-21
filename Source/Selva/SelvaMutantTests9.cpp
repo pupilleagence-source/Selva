@@ -1,10 +1,12 @@
 // Selva - test du lot 9 (première nuit et base attaquée) : Selva mutanttest 9 (~80 s).
 //
 // Première nuit, lancée à la main avec des délais courts, autour d'un feu de camp fictif posé devant l'hôte :
-//   - le camp observé est le feu ; un groupe de silhouettes apparaît et vient se tenir à ~28 m ;
+//   - le camp observé est le feu ; un groupe de silhouettes (des Enracinés, humains silencieux, pas des
+//     mutants) apparaît et vient se tenir à ~28 m ;
 //   - pendant 25 s : aucune ne frappe, l'hôte n'est pas blessé, le directeur reste au calme, des sons jouent ;
 //   - l'hôte s'approche à 9 m de l'une d'elles : son groupe recule ;
-//   - l'aube (forcée) : elles partent et disparaissent.
+//   - l'aube (forcée) : elles partent et disparaissent, en laissant des objets près du feu (pas de couchage
+//     dans le test) et en déplaçant un bâton posé près du feu.
 // Base attaquée : un mur terminé entre l'hôte et un Greffé (forêt qui a appris les bases) : le Greffé
 // frappe le mur, qui perd des points de vie.
 
@@ -19,10 +21,13 @@
 #include "SelvaCharacter.h"
 #include "SelvaDownedComponent.h"
 #include "SelvaEnemyAIController.h"
+#include "SelvaEnemyArchetype.h"
 #include "SelvaEnemyCharacter.h"
 #include "SelvaEnemyDirector.h"
 #include "SelvaFirstNight.h"
 #include "SelvaForestMemory.h"
+#include "SelvaItemDefinition.h"
+#include "SelvaItemPickup.h"
 #include "SelvaLightSubsystem.h"
 #include "SelvaSquad.h"
 #include "SelvaStructureState.h"
@@ -125,6 +130,13 @@ namespace SelvaMutantTests
 				bAllWatchOnly &= Squad && Squad->IsWatchOnly();
 			}
 			R->Check(Watchers.Num() >= 2 && bAllWatchOnly, FString::Printf(TEXT("un groupe de silhouettes est apparu (%d)"), Watchers.Num()));
+			bool bAllEnracines = Watchers.Num() > 0;
+			for (const ASelvaEnemyCharacter* E : Watchers)
+			{
+				const USelvaEnemyArchetype* A = E->GetArchetype();
+				bAllEnracines &= A && A->BuiltInId == TEXT("enracine") && A->bSilent;
+			}
+			R->Check(bAllEnracines, TEXT("les silhouettes sont des Enracinés silencieux, pas des mutants"));
 			R->Check(USelvaFirstNight::IsHoldingDirector(W), TEXT("le directeur ne lance pas d'attaque pendant la première nuit"));
 		});
 		for (float Poll = 5.5f; Poll < 30.f; Poll += 0.5f)
@@ -164,7 +176,7 @@ namespace SelvaMutantTests
 			R->Check(Watchers.Num() > 0 && InPlace == Watchers.Num(), FString::Printf(TEXT("elles se tiennent à 20-38 m du camp (%d/%d)"), InPlace, Watchers.Num()));
 			const USelvaEnemyDirector* Director = USelvaEnemyDirector::Get(W);
 			R->Check(Director && Director->GetPhase() == ESelvaTensionPhase::Calm, TEXT("la tension reste au calme"));
-			R->Check(FN && FN->GetSoundsPlayed() >= 2, FString::Printf(TEXT("coups et chuchotements joués (%d)"), FN ? FN->GetSoundsPlayed() : 0));
+			R->Check(FN && FN->GetSoundsPlayed() >= 2, FString::Printf(TEXT("bruits de nuit joués (%d)"), FN ? FN->GetSoundsPlayed() : 0));
 			// L'hôte va vers l'une d'elles, à 9 m.
 			if (Watchers.Num() > 0)
 			{
@@ -181,14 +193,19 @@ namespace SelvaMutantTests
 			R->Check(Squad && Squad->GetWatchRetreats() >= 1, TEXT("un joueur qui s'approche les fait reculer"));
 			R->Host()->SetActorLocation(S->Home, false, nullptr, ETeleportType::TeleportPhysics);
 		});
-		R->At(38.f, [W]()
+		R->At(38.f, [S, W]()
 		{
+			// Un bâton laissé près du feu : un Enraciné le déplacera en partant.
+			if (ASelvaItemPickup* Stick = ASelvaItemPickup::SpawnPickup(W, SelvaItems::Ids::Stick, 1, S->Fire + FVector(300.f, 0.f, 100.f), 0.f))
+			{
+				Stick->Tags.Add(TEXT("SelvaDebug"));
+			}
 			if (USelvaFirstNight* FN = USelvaFirstNight::Get(W))
 			{
 				FN->ForceLeave(TEXT("aube du test"));
 			}
 		});
-		R->At(47.f, [R, W]()
+		R->At(47.f, [R, S, W]()
 		{
 			const USelvaFirstNight* FN = USelvaFirstNight::Get(W);
 			TArray<ASelvaEnemyCharacter*> Watchers;
@@ -198,6 +215,22 @@ namespace SelvaMutantTests
 			}
 			R->Check(FN && FN->GetStage() == ESelvaFirstNightStage::Done && Watchers.Num() == 0, TEXT("à l'aube, les silhouettes partent"));
 			R->Check(!USelvaFirstNight::IsHoldingDirector(W), TEXT("après la première nuit, le directeur reprend la main"));
+			int32 GiftsNearFire = 0;
+			for (TActorIterator<ASelvaItemPickup> It(W); It; ++It)
+			{
+				if (It->ActorHasTag(USelvaFirstNight::GiftTag))
+				{
+					GiftsNearFire += FVector::Dist2D(It->GetActorLocation(), S->Fire) < 400.f ? 1 : 0;
+					It->Destroy();
+				}
+				else if (It->ActorHasTag(TEXT("SelvaDebug")))
+				{
+					It->Destroy();
+				}
+			}
+			R->Check(FN && FN->GetGiftsLeft() >= 1 && GiftsNearFire >= 1,
+				FString::Printf(TEXT("à l'aube, de petits objets sont laissés près du feu (%d)"), GiftsNearFire));
+			R->Check(FN && FN->HasMovedObject(), TEXT("à l'aube, un objet du camp a été déplacé"));
 		});
 
 		// --- Base attaquée -------------------------------------------------------------------
