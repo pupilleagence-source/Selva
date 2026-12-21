@@ -33,6 +33,7 @@
 #include "SelvaSquad.h"
 #include "SelvaEnemyAIController.generated.h"
 
+class ASelvaBuildSite;
 class ASelvaEnemyCharacter;
 class UAISenseConfig_Damage;
 class UAISenseConfig_Hearing;
@@ -343,6 +344,8 @@ private:
 	// Lot 8 : barricades (Blindé, Souche ; Greffés une fois la base apprise)
 	float BarricadeClock = 0.f;
 	bool TickBarricade(float DeltaSeconds);
+	// Base attaquée : construction terminée des joueurs (mur, portail, porte...) entre lui et sa proie.
+	ASelvaBuildSite* FindBlockingStructure(const FVector& From, const FVector& Toward, FVector& OutHitPoint) const;
 	// Noyé (SelvaEnemyDrowned.cpp)
 	enum class EDrownPhase : uint8 { Unset, Floating, Swimming, Holding, Ashore, Free };
 	EDrownPhase DrownPhase = EDrownPhase::Unset;

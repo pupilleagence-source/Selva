@@ -48,4 +48,5 @@ namespace SelvaMutantTests
 	void StartLot6(ASelvaCharacter* Caller);
 	void StartLot7(ASelvaCharacter* Caller, const FString& Only);
 	void StartLot8(ASelvaCharacter* Caller);
+	void StartLot9(ASelvaCharacter* Caller);
 }

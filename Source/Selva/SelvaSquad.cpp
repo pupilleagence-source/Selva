@@ -4,10 +4,12 @@
 
 #include "Engine/World.h"
 #include "GameFramework/Pawn.h"
+#include "GameFramework/PlayerController.h"
 #include "Selva.h"
 #include "SelvaAITypes.h"
 #include "SelvaEnemyAIController.h"
 #include "SelvaEnemyCharacter.h"
+#include "SelvaHealthComponent.h"
 
 namespace
 {
@@ -18,6 +20,7 @@ namespace
 	constexpr float RetreatDistance = 4500.f;
 	constexpr float ForgetAfter = 10.f;       // proie perdue de vue par tout le groupe depuis 10 s
 	constexpr double StrikeTokenLife = 2.5;
+	constexpr float WatchLookoutRadius = 3300.f; // silhouettes : le Guetteur reste un peu plus loin
 }
 
 const TCHAR* USelvaSquad::TacticName(ESelvaSquadTactic T)
@@ -383,6 +386,12 @@ void USelvaSquad::Tick(float DeltaSeconds, ESelvaTensionPhase Phase, int32 Playe
 		AssignRoles();
 	}
 
+	if (bWatchOnly)
+	{
+		TickWatch(DeltaSeconds, PlayerCount);
+		return;
+	}
+
 	UpdateTarget(PlayerCount);
 	TacticTime += DeltaSeconds;
 	CooldownLeft -= DeltaSeconds;
@@ -490,6 +499,123 @@ void USelvaSquad::Tick(float DeltaSeconds, ESelvaTensionPhase Phase, int32 Playe
 
 FString USelvaSquad::Describe() const
 {
-	return FString::Printf(TEXT("G%d %s, %d/%d vivants, proie %s, %d frappeurs max"), Id, TacticName(Tactic), NumAlive(), InitialCount,
+	return FString::Printf(TEXT("G%d %s%s, %d/%d vivants, proie %s, %d frappeurs max"), Id, TacticName(Tactic),
+		bWatchOnly ? (bWatchLeaving ? TEXT(" (silhouettes, départ)") : TEXT(" (silhouettes)")) : TEXT(""), NumAlive(), InitialCount,
 		*GetNameSafe(Target.Get()), MaxStrikeTokens);
+}
+
+// ------------------------------------------------------------------------------------------
+// Silhouettes de la première nuit
+// ------------------------------------------------------------------------------------------
+
+void USelvaSquad::SetWatchOnly(const FVector& Focus)
+{
+	bWatchOnly = true;
+	bWatchLeaving = false;
+	bForced = true;
+	WatchFocus = Focus;
+	TargetLocation = Focus;
+	LastWatchHealth = -1.f;
+	StrikeTokens.Reset();
+	SetTactic(ESelvaSquadTactic::Observe, TEXT("silhouettes : observent le camp"));
+	// Places calculées tout de suite : les membres lisent leur ordre avant le prochain passage du groupe.
+	ComputeSlots(WatchRadius, WatchLookoutRadius);
+}
+
+void USelvaSquad::LeaveForGood()
+{
+	if (!bWatchOnly || bWatchLeaving)
+	{
+		return;
+	}
+	bWatchLeaving = true;
+	if (Tactic == ESelvaSquadTactic::Retreat)
+	{
+		// Déjà en repli : ils y restent, sans retour.
+		CooldownLeft = 1.e9f;
+		UE_LOG(LogSelva, Log, TEXT("[Groupe] G%d silhouettes : partent pour de bon"), Id);
+		return;
+	}
+	TargetLocation = WatchFocus;
+	SetTactic(ESelvaSquadTactic::Retreat, TEXT("silhouettes : fin de la nuit"));
+}
+
+void USelvaSquad::TickWatch(float DeltaSeconds, int32 PlayerCount)
+{
+	// La proie ne sert qu'à la regarder : les places se prennent autour du camp.
+	UpdateTarget(PlayerCount);
+	TargetLocation = WatchFocus;
+	TacticTime += DeltaSeconds;
+	CooldownLeft -= DeltaSeconds;
+
+	// Touché (ou un membre tué) : la vie totale du groupe baisse.
+	float HealthSum = 0.f;
+	for (const FMember& M : Members)
+	{
+		const ASelvaEnemyAIController* AI = GetController(M);
+		const ASelvaEnemyCharacter* Enemy = AI ? AI->GetEnemy() : nullptr;
+		if (const USelvaHealthComponent* Health = Enemy ? Enemy->GetHealth() : nullptr)
+		{
+			HealthSum += Health->GetHealth();
+		}
+	}
+	const bool bHurt = LastWatchHealth >= 0.f && HealthSum < LastWatchHealth - 0.5f;
+	LastWatchHealth = HealthSum;
+
+	// Un joueur qui s'approche trop : ils se dérobent (on ne les voit jamais de près la première nuit).
+	bool bApproached = false;
+	for (FConstPlayerControllerIterator It = GetWorld()->GetPlayerControllerIterator(); It && !bApproached; ++It)
+	{
+		const APawn* Player = It->Get() ? It->Get()->GetPawn() : nullptr;
+		if (!SelvaAI::IsLivingPlayerPawn(Player))
+		{
+			continue;
+		}
+		for (const FMember& M : Members)
+		{
+			const ASelvaEnemyAIController* AI = GetController(M);
+			if (AI && AI->GetPawn() && FVector::Dist2D(AI->GetPawn()->GetActorLocation(), Player->GetActorLocation()) < WatchTooClose)
+			{
+				bApproached = true;
+				break;
+			}
+		}
+	}
+
+	if (Tactic == ESelvaSquadTactic::Retreat)
+	{
+		bool bAllArrived = true;
+		for (const FMember& M : Members)
+		{
+			if (const ASelvaEnemyAIController* AI = GetController(M))
+			{
+				bAllArrived &= FVector::Dist2D(AI->GetPawn()->GetActorLocation(), RetreatPoint) < 600.f;
+			}
+		}
+		if (!bRetreatHolding && ((bAllArrived && TacticTime > 3.f) || TacticTime > 15.f))
+		{
+			bRetreatHolding = true;
+			CooldownLeft = bWatchLeaving ? 1.e9f : FMath::FRandRange(40.f, 80.f);
+		}
+		if (bRetreatHolding && CooldownLeft <= 0.f && !bWatchLeaving)
+		{
+			SetTactic(ESelvaSquadTactic::Observe, TEXT("silhouettes : reviennent observer"));
+			// Un peu plus loin sur le cercle (pas assez pour traverser le camp en revenant).
+			const float Shift = FMath::DegreesToRadians(FMath::FRandRange(35.f, 55.f)) * (FMath::RandBool() ? 1.f : -1.f);
+			AssignRingAngles(Shift);
+			ComputeSlots(WatchRadius, WatchLookoutRadius);
+		}
+		return;
+	}
+
+	if (Tactic != ESelvaSquadTactic::Observe)
+	{
+		SetTactic(ESelvaSquadTactic::Observe, TEXT("silhouettes"));
+	}
+	ComputeSlots(WatchRadius, WatchLookoutRadius);
+	if (bHurt || bApproached)
+	{
+		++WatchRetreats;
+		SetTactic(ESelvaSquadTactic::Retreat, bHurt ? TEXT("silhouettes : touchées") : TEXT("silhouettes : joueur trop près"));
+	}
 }
