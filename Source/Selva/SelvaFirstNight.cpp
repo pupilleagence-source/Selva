@@ -397,7 +397,7 @@ void USelvaFirstNight::LeaveSigns()
 		Spots.Add(Focus + FRotator(0.f, FMath::FRandRange(0.f, 360.f), 0.f).Vector() * 250.f);
 	}
 
-	// 2. Un os, et trois cailloux posés en ligne à côté : rien d'utile, quelqu'un est venu.
+	// 2. Un bout de corde nouée et trois cailloux en ligne à côté : quelqu'un est venu (règle d'image des clans : ni os, ni plumes).
 	for (const FVector& Spot : Spots)
 	{
 		FVector Ground;
@@ -407,9 +407,9 @@ void USelvaFirstNight::LeaveSigns()
 		}
 		const float Yaw = FMath::FRandRange(0.f, 360.f);
 		const FVector Along = FRotator(0.f, Yaw, 0.f).Vector();
-		if (ASelvaItemPickup* Bone = ASelvaItemPickup::SpawnPickup(World, SelvaItems::Ids::Bone, 1, Ground, Yaw))
+		if (ASelvaItemPickup* Rope = ASelvaItemPickup::SpawnPickup(World, SelvaItems::Ids::Rope, 1, Ground, Yaw))
 		{
-			Bone->Tags.Add(GiftTag);
+			Rope->Tags.Add(GiftTag);
 			++GiftsLeft;
 		}
 		for (int32 k = 0; k < 3; ++k)

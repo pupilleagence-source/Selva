@@ -32,7 +32,7 @@ et à jouer une première nuit sur L_Ile avant toute fusion.
 - Pas d'imitation de voix cette nuit-là (les mutants imitent plus tard ; retiré le 21/12).
 - Pendant toute la nuit, le directeur ne lance aucune attaque. À l'aube (jour 2), ils partent et
   disparaissent une fois hors de vue et à plus de 30 m de tous (4 min au plus).
-- En partant, ils laissent des signes : un os et trois cailloux en ligne à la tête des 2 couchages
+- En partant, ils laissent des signes : une corde et trois cailloux en ligne à la tête des 2 couchages
   terminés les plus proches du camp (à 40 m au plus ; sans couchage, à 2,5 m du feu), et un objet posé au
   sol à moins de 15 m du camp est déplacé de 3 à 6 m.
 - Partie reprise après la première nuit, ou nuit passée à dormir : rien ne se passe.
