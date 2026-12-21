@@ -523,6 +523,12 @@ void USelvaSaveSubsystem::InitFromOptions(const FString& Options)
 	PlayTimeAtLoad = LoadedSave->PlayTimeSeconds;
 }
 
+double USelvaSaveSubsystem::GetPlayTimeSeconds() const
+{
+	// Avant le début de la partie (chargement), seul le temps des sauvegardes précédentes compte.
+	return SessionStartRealTime > 0.0 ? PlayTimeAtLoad + (FPlatformTime::Seconds() - SessionStartRealTime) : PlayTimeAtLoad;
+}
+
 void USelvaSaveSubsystem::OnGameStarted()
 {
 	SessionStartRealTime = FPlatformTime::Seconds();

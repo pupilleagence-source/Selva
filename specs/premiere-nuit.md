@@ -8,7 +8,11 @@ et à jouer une première nuit sur L_Ile avant toute fusion.
 ### 1. Mutants en partie normale
 - Sur les cartes listées dans `Selva.AI.DirectorCartes` (par défaut `L_Ile`), le directeur des mutants
   tourne sans option de lancement. Ailleurs (G1, bac à sable, cartes d'essai), rien ne change.
-- Les règles existantes restent : sur l'île, aucun mutant avant le palier 1 (15 h de jeu), budget de 6 à 8.
+- Sur l'île, aucun mutant avant le palier 1, budget de 6 à 8.
+- Paliers de sortie (décision de Hugo, 21/12) : ils comptent les **vraies heures jouées** (15, 25, 35, 45 h
+  réelles, sauvegardes comprises), plus les heures de l'horloge du jeu (qui faisaient sortir les mutants dès
+  l'aube du jour 2, ~35 min réelles). `Selva.Surface.Horloge 1` revient à l'horloge ; `Selva.Surface.Hours <h>`
+  impose des heures pour les essais.
 - Couper : `-SelvaNoDirector` au lancement ou `Selva.AI.Director 0` (coupe aussi la première nuit).
   Forcer partout : `Selva.AI.Director 1` ou `-SelvaDirector` (comme avant).
 

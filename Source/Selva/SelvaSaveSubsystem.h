@@ -42,6 +42,9 @@ class SELVA_API USelvaSaveSubsystem : public UWorldSubsystem
 public:
 	static USelvaSaveSubsystem* Get(const UObject* WorldContextObject);
 
+	/** Temps réel joué dans cette partie (s), sauvegardes précédentes comprises (paliers de sortie des mutants). */
+	double GetPlayTimeSeconds() const;
+
 	virtual bool DoesSupportWorldType(const EWorldType::Type WorldType) const override;
 	virtual void Deinitialize() override;
 

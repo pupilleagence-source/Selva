@@ -227,9 +227,12 @@ void ASelvaCaveThreshold::BeginPlay()
 
 float ASelvaCaveThreshold::TestHoursOverride = -1.f;
 
+static TAutoConsoleVariable<int32> CVarSurfaceGameClock(TEXT("Selva.Surface.Horloge"), 0,
+	TEXT("Paliers de sortie des mutants : 0 = vraies heures jouées (défaut, 15/25/35/45 h réelles), 1 = heures de l'horloge du jeu."));
+
 static FAutoConsoleCommandWithWorldAndArgs GSelvaSurfaceHoursCmd(
 	TEXT("Selva.Surface.Hours"),
-	TEXT("Selva.Surface.Hours <h> : impose les heures de jeu des paliers de sortie (-1 = vraies heures)."),
+	TEXT("Selva.Surface.Hours <h> : impose les heures jouées des paliers de sortie (-1 = vraies heures jouées)."),
 	FConsoleCommandWithWorldAndArgsDelegate::CreateLambda([](const TArray<FString>& Args, UWorld* World)
 	{
 		ASelvaCaveThreshold::TestHoursOverride = Args.Num() > 0 ? FCString::Atof(*Args[0]) : -1.f;
@@ -244,6 +247,13 @@ float ASelvaCaveThreshold::GetPlayHours(const UObject* WorldContext)
 		return TestHoursOverride;
 	}
 	const UWorld* World = WorldContext ? WorldContext->GetWorld() : nullptr;
+	// Décision de Hugo (21/12) : les paliers comptent les VRAIES heures jouées (15 h réelles avant le premier
+	// mutant en surface), pas les heures de l'horloge du jeu. Selva.Surface.Horloge 1 revient à l'horloge.
+	if (CVarSurfaceGameClock.GetValueOnGameThread() == 0)
+	{
+		const USelvaSaveSubsystem* Save = World ? USelvaSaveSubsystem::Get(World) : nullptr;
+		return Save ? float(Save->GetPlayTimeSeconds() / 3600.0) : 0.f;
+	}
 	const ASelvaGameState* GS = World ? World->GetGameState<ASelvaGameState>() : nullptr;
 	return GS ? FMath::Max(0.f, float(GS->GetTotalGameHours()) - GS->StartHour) : 0.f;
 }
