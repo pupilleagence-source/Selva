@@ -474,6 +474,11 @@ ESelvaAIStep ASelvaEnemyAIController::TickSquadOrder(float DeltaSeconds)
 		{
 			FaceTowards(T->GetActorLocation(), DeltaSeconds);
 		}
+		else if (S->IsWatchOnly())
+		{
+			// Silhouettes sans joueur en vue : elles fixent le camp.
+			FaceTowards(S->GetWatchFocus(), DeltaSeconds);
+		}
 	}
 	return ESelvaAIStep::Running;
 }

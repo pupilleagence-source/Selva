@@ -8,8 +8,11 @@
 //     replient à la détente.
 //   - Budget : 6 mutants actifs à 1 ou 2 joueurs, +1 par joueur en plus, 8 au plus.
 //   - Jeton « impressionnant » : un seul Veilleur, Souriant, Blindé... vivant à la fois.
-//   - Apparitions automatiques (désactivées par défaut : Selva.AI.Director 1 ou -SelvaDirector) :
-//     un groupe de 3 + 1 par joueur, hors de la vue de tous les joueurs, à 40-60 m.
+//   - Apparitions automatiques : un groupe de 3 + 1 par joueur, hors de la vue de tous les joueurs,
+//     à 40-60 m. Actives d'office sur les cartes de partie normale (Selva.AI.DirectorCartes, L_Ile par
+//     défaut) ; ailleurs avec Selva.AI.Director 1 ou -SelvaDirector. Coupées partout avec
+//     Selva.AI.Director 0 ou -SelvaNoDirector. Sur l'île : rien avant le palier 1, rien pendant la
+//     première nuit (USelvaFirstNight : des silhouettes observent le camp sans attaquer).
 //   - Coop : taille des groupes, frappeurs simultanés, durée du pic suivent le nombre de joueurs.
 
 #pragma once
@@ -60,8 +63,14 @@ public:
 	void LogState() const;
 	static const TCHAR* PhaseName(ESelvaTensionPhase P);
 
-	/** Apparitions automatiques (Selva.AI.Director). */
+	/** Apparitions automatiques forcées sur toutes les cartes (Selva.AI.Director 1, -SelvaDirector). */
 	static bool bAutoSpawn;
+	/** Apparitions automatiques coupées partout, cartes de partie normale comprises (Selva.AI.Director 0, -SelvaNoDirector). */
+	static bool bAutoSpawnOff;
+	/** Carte de partie normale (liste Selva.AI.DirectorCartes) : le directeur y fait apparaître des mutants sans option. */
+	static bool IsDirectorMap(const UWorld* World);
+	/** Les apparitions automatiques tournent-elles sur cette carte ? */
+	bool IsAutoSpawnActive() const;
 	/** Durées du cycle divisées par 4 (tests). */
 	static bool bFastCycle;
 
@@ -86,4 +95,6 @@ private:
 	float SpawnLeft = 10.f;
 	int32 NextSquadId = 1;
 	bool bPhaseHeld = false;
+	/** IsDirectorMap de ce monde, calculé une fois. */
+	mutable int8 DirectorMapCache = -1;
 };

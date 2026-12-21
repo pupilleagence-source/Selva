@@ -21,10 +21,13 @@
 #include "Engine/World.h"
 #include "EngineUtils.h"
 #include "GameFramework/CharacterMovementComponent.h"
+#include "GameFramework/DamageType.h"
 #include "GameFramework/PlayerController.h"
+#include "HAL/IConsoleManager.h"
 #include "Kismet/GameplayStatics.h"
 #include "Selva.h"
 #include "SelvaBestiaryActors.h"
+#include "SelvaBuildSite.h"
 #include "SelvaCaveActors.h"
 #include "SelvaForestMemory.h"
 #include "SelvaEnemyArchetype.h"
@@ -34,6 +37,14 @@
 
 namespace
 {
+	TAutoConsoleVariable<int32> CVarBaseAttack(TEXT("Selva.AI.BaseAttack"), 1,
+		TEXT("1 : les mutants qui frappent les barricades frappent aussi les constructions des joueurs qui les séparent de leur proie (murs, portails, portes). 0 : jamais."));
+
+	/** Portée à laquelle un mutant voit une construction qui lui barre la route (cm, depuis son centre). */
+	constexpr float BaseAttackStructureReach = 220.f;
+	/** Au-delà de cette distance de sa proie, il ne s'acharne pas sur un mur. */
+	constexpr float BaseAttackStructureMaxTargetDistance = 3000.f;
+
 	void GetLivingPlayers(UWorld* World, TArray<ACharacter*>& Out)
 	{
 		for (FConstPlayerControllerIterator It = World->GetPlayerControllerIterator(); It; ++It)
@@ -109,6 +120,12 @@ bool ASelvaEnemyAIController::TickBarricade(float DeltaSeconds)
 	{
 		return false;
 	}
+	// Les silhouettes de la première nuit ne s'en prennent à rien.
+	if (Squad.IsValid() && Squad->IsWatchOnly())
+	{
+		BarricadeClock = 0.f;
+		return false;
+	}
 	// Qui frappe : les forts (Blindé, Souche) ; les autres une fois que la forêt a appris les bases.
 	float Damage = GetArchetype()->BarricadeDamage;
 	if (Damage <= 0.f)
@@ -134,14 +151,23 @@ bool ASelvaEnemyAIController::TickBarricade(float DeltaSeconds)
 			break;
 		}
 	}
-	if (!Barricade)
+	// Sinon, une construction des joueurs (mur, portail, porte...) qui lui barre la route vers sa proie.
+	ASelvaBuildSite* Structure = nullptr;
+	FVector StructurePoint = FVector::ZeroVector;
+	if (!Barricade && CVarBaseAttack.GetValueOnGameThread() != 0
+		&& FVector::Dist2D(MyLoc, T->GetActorLocation()) < BaseAttackStructureMaxTargetDistance)
+	{
+		Structure = FindBlockingStructure(MyLoc, T->GetActorLocation(), StructurePoint);
+	}
+	if (!Barricade && !Structure)
 	{
 		BarricadeClock = 0.f;
 		return false;
 	}
 	StopMoving();
 	SetState(TAG_SelvaAI_State_Strike);
-	FaceTowards(Barricade->GetActorLocation(), DeltaSeconds);
+	const FVector HitAt = Barricade ? Barricade->GetActorLocation() : StructurePoint;
+	FaceTowards(HitAt, DeltaSeconds);
 	BarricadeClock -= DeltaSeconds;
 	if (BarricadeClock <= 0.f)
 	{
@@ -150,10 +176,47 @@ bool ASelvaEnemyAIController::TickBarricade(float DeltaSeconds)
 		{
 			Enemy->PlayAttack();
 		}
-		SelvaAI::ReportNoise(Me, Barricade->GetActorLocation(), 1.f, TAG_SelvaNoise_Impact, 2500.f);
-		Barricade->ApplyWear(Damage, Me);
+		SelvaAI::ReportNoise(Me, HitAt, 1.f, TAG_SelvaNoise_Impact, 2500.f);
+		if (Barricade)
+		{
+			Barricade->ApplyWear(Damage, Me);
+		}
+		else
+		{
+			// Dégâts venus d'un contrôleur d'IA : la construction les prend (seuls les coups des joueurs sont ignorés).
+			UGameplayStatics::ApplyDamage(Structure, Damage, this, Me, UDamageType::StaticClass());
+		}
 	}
 	return true;
+}
+
+ASelvaBuildSite* ASelvaEnemyAIController::FindBlockingStructure(const FVector& From, const FVector& Toward, FVector& OutHitPoint) const
+{
+	const APawn* Me = GetPawn();
+	const FVector Dir = (Toward - From).GetSafeNormal2D();
+	if (!Me || Dir.IsNearlyZero())
+	{
+		return nullptr;
+	}
+	// À hauteur de poitrine, droit vers la proie : le premier obstacle rencontré.
+	const FVector Start = From + FVector(0.f, 0.f, 30.f);
+	const FVector End = Start + Dir * BaseAttackStructureReach;
+	FCollisionObjectQueryParams Objects;
+	Objects.AddObjectTypesToQuery(ECC_WorldStatic);
+	Objects.AddObjectTypesToQuery(ECC_WorldDynamic);
+	FCollisionQueryParams Params(SCENE_QUERY_STAT(SelvaStructureAttack), false, Me);
+	FHitResult Hit;
+	if (!GetWorld()->LineTraceSingleByObjectType(Hit, Start, End, Objects, Params))
+	{
+		return nullptr;
+	}
+	ASelvaBuildSite* Site = Cast<ASelvaBuildSite>(Hit.GetActor());
+	if (!Site || Site->IsPreview() || Site->IsRemoved() || !Site->IsComplete() || Site->IsPassThroughComponent(Hit.GetComponent()))
+	{
+		return nullptr;
+	}
+	OutHitPoint = Hit.ImpactPoint;
+	return Site;
 }
 
 // ------------------------------------------------------------------------------------------

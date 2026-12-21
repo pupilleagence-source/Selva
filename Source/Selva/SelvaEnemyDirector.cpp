@@ -5,18 +5,62 @@
 #include "Engine/World.h"
 #include "EngineUtils.h"
 #include "GameFramework/PlayerController.h"
+#include "HAL/IConsoleManager.h"
 #include "Selva.h"
 #include "SelvaAITypes.h"
 #include "SelvaEnemyArchetype.h"
 #include "SelvaCaveActors.h"
 #include "SelvaEnemyCharacter.h"
+#include "SelvaFirstNight.h"
 
 bool USelvaEnemyDirector::bAutoSpawn = false;
+bool USelvaEnemyDirector::bAutoSpawnOff = false;
 bool USelvaEnemyDirector::bFastCycle = false;
 
 namespace
 {
 	constexpr float SquadTickInterval = 0.25f;
+
+	TAutoConsoleVariable<FString> CVarDirectorMaps(TEXT("Selva.AI.DirectorCartes"), TEXT("L_Ile"),
+		TEXT("Cartes de partie normale où le directeur fait apparaître des mutants sans option de lancement (noms courts séparés par des virgules). Lu au premier passage du directeur sur la carte."));
+}
+
+bool USelvaEnemyDirector::IsDirectorMap(const UWorld* World)
+{
+	if (!World)
+	{
+		return false;
+	}
+	const FString Map = UWorld::RemovePIEPrefix(World->GetMapName());
+	TArray<FString> Maps;
+	CVarDirectorMaps.GetValueOnGameThread().ParseIntoArray(Maps, TEXT(","), true);
+	for (const FString& Entry : Maps)
+	{
+		if (Map.Equals(Entry.TrimStartAndEnd(), ESearchCase::IgnoreCase))
+		{
+			return true;
+		}
+	}
+	return false;
+}
+
+bool USelvaEnemyDirector::IsAutoSpawnActive() const
+{
+	if (bAutoSpawnOff)
+	{
+		return false;
+	}
+	if (bAutoSpawn)
+	{
+		return true;
+	}
+	if (DirectorMapCache < 0)
+	{
+		DirectorMapCache = IsDirectorMap(GetWorld()) ? 1 : 0;
+		UE_LOG(LogSelva, Log, TEXT("[Directeur] carte %s : apparitions automatiques %s"), *UWorld::RemovePIEPrefix(GetWorld()->GetMapName()),
+			DirectorMapCache ? TEXT("actives (partie normale)") : TEXT("coupées (Selva.AI.Director 1 pour les forcer)"));
+	}
+	return DirectorMapCache == 1;
 }
 
 USelvaEnemyDirector* USelvaEnemyDirector::Get(const UObject* WorldContext)
@@ -173,7 +217,8 @@ void USelvaEnemyDirector::TickCycle(float DeltaTime)
 	bool bAnySquadHunting = false;
 	for (const USelvaSquad* Squad : Squads)
 	{
-		bAnySquadHunting |= Squad && !Squad->IsEmpty() && Squad->GetTarget() != nullptr;
+		// Les silhouettes de la première nuit ne comptent pas : elles ne font monter aucune tension.
+		bAnySquadHunting |= Squad && !Squad->IsWatchOnly() && !Squad->IsEmpty() && Squad->GetTarget() != nullptr;
 	}
 
 	switch (Phase)
@@ -271,7 +316,16 @@ bool USelvaEnemyDirector::FindHiddenSpawnPoint(const FVector& Around, float MinD
 
 void USelvaEnemyDirector::TickAutoSpawn(float DeltaTime)
 {
-	if (!bAutoSpawn || (Phase != ESelvaTensionPhase::Calm && Phase != ESelvaTensionPhase::BuildUp))
+	if (Phase != ESelvaTensionPhase::Calm && Phase != ESelvaTensionPhase::BuildUp)
+	{
+		return;
+	}
+	if (!IsAutoSpawnActive())
+	{
+		return;
+	}
+	// Première nuit : des silhouettes observent le camp, personne n'attaque (scénario de l'acte 1).
+	if (USelvaFirstNight::IsHoldingDirector(this))
 	{
 		return;
 	}
@@ -340,7 +394,7 @@ void USelvaEnemyDirector::Tick(float DeltaTime)
 void USelvaEnemyDirector::LogState() const
 {
 	UE_LOG(LogSelva, Log, TEXT("[Directeur] phase %s (%.0f s), tension %.2f, %d actifs / %d, apparitions auto %d, impressionnant libre %d"),
-		PhaseName(Phase), PhaseTime, Tension, GetActiveCount(), GetBudget(), bAutoSpawn ? 1 : 0, IsImpressiveTokenFree() ? 1 : 0);
+		PhaseName(Phase), PhaseTime, Tension, GetActiveCount(), GetBudget(), IsAutoSpawnActive() ? 1 : 0, IsImpressiveTokenFree() ? 1 : 0);
 	for (const USelvaSquad* Squad : Squads)
 	{
 		if (Squad)

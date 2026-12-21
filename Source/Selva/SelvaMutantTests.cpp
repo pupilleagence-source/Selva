@@ -301,6 +301,7 @@ namespace SelvaMutantTests
 		else if (Lot == TEXT("6")) { StartLot6(Caller); }
 		else if (Lot == TEXT("7")) { StartLot7(Caller, Parts.Num() > 2 ? Parts[2] : FString()); }
 		else if (Lot == TEXT("8")) { StartLot8(Caller); }
+		else if (Lot == TEXT("9")) { StartLot9(Caller); }
 		else { UE_LOG(LogSelva, Warning, TEXT("[Test] mutanttest : lot inconnu %s"), *Lot); }
 		return true;
 	}

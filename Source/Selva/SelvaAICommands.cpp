@@ -182,10 +182,13 @@ namespace
 		}));
 
 	// --- Lot 3 : directeur et groupes -----------------------------------------------------
-	FAutoConsoleCommand DirectorCmd(TEXT("Selva.AI.Director"), TEXT("Selva.AI.Director [0|1] [fast] : apparitions automatiques du directeur (fast = cycle 4 fois plus court)"),
+	FAutoConsoleCommand DirectorCmd(TEXT("Selva.AI.Director"), TEXT("Selva.AI.Director [0|1] [fast] : apparitions automatiques du directeur, forcées partout (1) ou coupées partout, île comprise (0) ; fast = cycle 4 fois plus court"),
 		FConsoleCommandWithArgsDelegate::CreateLambda([](const TArray<FString>& Args)
 		{
-			USelvaEnemyDirector::bAutoSpawn = ParseToggle(Args, USelvaEnemyDirector::bAutoSpawn);
+			// 1 : partout ; 0 : nulle part, même sur les cartes de partie normale (Selva.AI.DirectorCartes).
+			const bool bOn = ParseToggle(Args, USelvaEnemyDirector::bAutoSpawn && !USelvaEnemyDirector::bAutoSpawnOff);
+			USelvaEnemyDirector::bAutoSpawn = bOn;
+			USelvaEnemyDirector::bAutoSpawnOff = !bOn;
 			USelvaEnemyDirector::bFastCycle = Args.Contains(TEXT("fast"));
 			UE_LOG(LogSelva, Log, TEXT("[Directeur] apparitions automatiques %d, cycle rapide %d"),
 				USelvaEnemyDirector::bAutoSpawn ? 1 : 0, USelvaEnemyDirector::bFastCycle ? 1 : 0);

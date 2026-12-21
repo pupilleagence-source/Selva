@@ -89,6 +89,12 @@ void ASelvaGameMode::BeginPlay()
 	{
 		Companions->StartGame(); // places libres tenues par des compagnons IA (specs/compagnons-ia.md)
 	}
+	// Sur les cartes de partie normale (L_Ile), le directeur des mutants tourne sans option ;
+	// -SelvaNoDirector le coupe (et la première nuit avec), par exemple pour les tests sur L_Ile.
+	if (FParse::Param(FCommandLine::Get(), TEXT("SelvaNoDirector")))
+	{
+		USelvaEnemyDirector::bAutoSpawnOff = true;
+	}
 #if !UE_BUILD_SHIPPING
 	// Test de l'IA en deux processus : -SelvaTestAI=N fait apparaître N mutants autour de l'hôte
 	// 10 s après le lancement (le temps qu'un invité se connecte). Options du lot 2 :

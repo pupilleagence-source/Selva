@@ -115,7 +115,8 @@ public:
 	float LiftAfterGameHours = 15.f;
 
 	// --- Paliers de sortie (lot 8) ------------------------------------------------------------
-	/** Heures de jeu depuis le début de la partie (ou l'heure imposée par les tests). */
+	/** Heures RÉELLES jouées depuis le début de la partie, sauvegardes comprises (ou l'heure imposée par les tests).
+	 *  Selva.Surface.Horloge 1 : heures de l'horloge du jeu à la place. */
 	static float GetPlayHours(const UObject* WorldContext);
 	/** Palier atteint : 0 (personne ne sort) à 4. */
 	static int32 GetSurfaceTier(const UObject* WorldContext);
@@ -123,7 +124,7 @@ public:
 	static bool CanReachSurface(const AActor* Enemy);
 	/** Carte de surface (pas une grotte) : les apparitions y suivent aussi les paliers. */
 	static bool IsSurfaceWorld(const UWorld* World);
-	/** Heures de jeu des paliers 1 à 4. */
+	/** Heures réelles jouées des paliers 1 à 4. */
 	static constexpr float TierHours[4] = { 15.f, 25.f, 35.f, 45.f };
 	/** Tests : heures de jeu imposées (négatif = vraies heures). Console Selva.Surface.Hours. */
 	static float TestHoursOverride;

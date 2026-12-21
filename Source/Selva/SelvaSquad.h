@@ -10,6 +10,10 @@
 //   Repli     : tout le groupe part ensemble à 45 m, puis attend avant de recommencer.
 // Le passage d'une tactique à l'autre dépend de la phase du directeur (USelvaEnemyDirector) :
 // pas d'encerclement au calme, pas d'attaque avant le pic, repli à la détente.
+//
+// Groupe « silhouettes » (SetWatchOnly, première nuit, USelvaFirstNight) : il ne fait qu'observer un
+// point (le camp) à 28 m, ne passe jamais à l'encerclement ni à l'attaque, recule à 45 m si un joueur
+// approche à moins de 14 m ou le touche, puis revient observer un peu plus loin sur le cercle.
 
 #pragma once
 
@@ -85,6 +89,22 @@ public:
 	/** Test : force une tactique. */
 	void ForceTactic(ESelvaSquadTactic NewTactic);
 
+	// --- Silhouettes (première nuit) -----------------------------------------------------------
+	/** Le groupe ne fait plus qu'observer Focus (le camp) : jamais d'encerclement ni d'attaque. */
+	void SetWatchOnly(const FVector& Focus);
+	bool IsWatchOnly() const { return bWatchOnly; }
+	FVector GetWatchFocus() const { return WatchFocus; }
+	/** Le camp a bougé (feu allumé, joueurs partis) : les places suivent. */
+	void SetWatchFocus(const FVector& Focus) { WatchFocus = Focus; }
+	/** Fin de la nuit : repli sans retour. */
+	void LeaveForGood();
+	bool IsLeavingForGood() const { return bWatchLeaving; }
+	/** Replis depuis le début (joueur trop près, coup reçu). */
+	int32 GetWatchRetreats() const { return WatchRetreats; }
+	/** Distance d'observation autour du camp et distance qui fait reculer (cm). */
+	static constexpr float WatchRadius = 2800.f;
+	static constexpr float WatchTooClose = 1400.f;
+
 	FString Describe() const;
 
 	static const TCHAR* TacticName(ESelvaSquadTactic T);
@@ -102,6 +122,7 @@ private:
 
 	void AssignRoles();
 	void UpdateTarget(int32 PlayerCount);
+	void TickWatch(float DeltaSeconds, int32 PlayerCount);
 	void SetTactic(ESelvaSquadTactic NewTactic, const TCHAR* Why);
 	void AssignRingAngles(float LeaderBias);
 	void ComputeSlots(float Radius, float LookoutRadius);
@@ -125,4 +146,11 @@ private:
 	TMap<TWeakObjectPtr<const ASelvaEnemyAIController>, double> StrikeTokens;
 	int32 MaxStrikeTokens = 2;
 	bool bForced = false;
+
+	// Silhouettes
+	bool bWatchOnly = false;
+	bool bWatchLeaving = false;
+	FVector WatchFocus = FVector::ZeroVector;
+	int32 WatchRetreats = 0;
+	float LastWatchHealth = -1.f;
 };
