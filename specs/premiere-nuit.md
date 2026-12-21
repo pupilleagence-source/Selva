@@ -44,9 +44,9 @@ et à jouer une première nuit sur L_Ile avant toute fusion.
 - Dégâts par le système existant (PV des constructions, destruction à 0, contenu qui tombe).
 - Couper : `Selva.AI.BaseAttack 0`.
 
-### Correction au passage
-- `USelvaSquad::Centroid` comptait chaque membre deux fois : le centre du groupe était à mi-chemin vers
-  l'origine de la carte. Ça faussait l'orientation des encerclements et la direction des replis.
+### Note
+- `USelvaSquad::Centroid` : le « membre compté deux fois » n'existait que dans l'instantané GitHub du 18/12.
+  Le main local était déjà juste ; une fois la PR reprise sur main, rien ne change là.
 
 ## Sons
 - Branche qui craque : `Amb.Craquement` (existant).
@@ -63,19 +63,23 @@ et à jouer une première nuit sur L_Ile avant toute fusion.
 - `Selva.AI.DirectorCartes L_Ile` : liste des cartes de partie normale (lue au premier passage du directeur).
 - `Selva.AI.BaseAttack 0|1`.
 
+## Fait sur le PC le 21/12 au soir (sans affichage)
+Reprise sur main local sans conflit (worktree `C:\Unreal Projects\Selva-premiere-nuit`), compilation 0 erreur,
+`mutanttest 9` 21/0 deux fois, lots 4 à 8 sans échec, première nuit lancée seule sur L_Ile. Reste : jouer avec affichage.
+
 ## À faire au retour du PC
 1. Compiler (éditeur fermé). Corriger les erreurs éventuelles : le code a été écrit sans compilateur.
 2. `Selva mutanttest 9` sur L_Sandbox ou L_Ile (~80 s) : 21 vérifications (Enracinés silencieux,
    distance, aucun coup, tension au calme, sons, recul, départ à l'aube, objets laissés, objet déplacé,
    mur frappé).
-3. Relancer `mutanttest 3` à `8` : le directeur et les groupes ont changé (centre du groupe corrigé).
+3. Relancer `mutanttest 4` à `8` (et le scénario de groupe du lot 3) : le directeur et les groupes ont changé.
 4. Jouer sur L_Ile : `Selva time 20:20`, allumer un feu, poser un couchage, attendre. Puis `Selva time 4:50`
    pour voir l'aube, et regarder près du couchage au réveil.
 5. Les lanceurs de tests qui tournent longtemps sur L_Ile peuvent ajouter `-SelvaNoDirector`.
 
 ## Fichiers
 `SelvaFirstNight.h/.cpp` (nouveau), `SelvaEnemyArchetype.h/.cpp` (fiche `enracine`, `bSilent`),
-`SelvaAudio.cpp` (pas de voix pour les fiches silencieuses), `SelvaSquad.h/.cpp` (mode silhouettes, centre corrigé),
+`SelvaAudio.cpp` (pas de voix pour les fiches silencieuses), `SelvaSquad.h/.cpp` (mode silhouettes),
 `SelvaEnemyDirector.h/.cpp` (cartes de partie normale, pause de la première nuit),
 `SelvaEnemyBestiary.cpp` + `SelvaEnemyAIController.h/.cpp` (constructions frappées, silhouettes qui
 fixent le camp), `SelvaAICommands.cpp`, `SelvaGameMode.cpp`, `SelvaMutantTests9.cpp` (test).
